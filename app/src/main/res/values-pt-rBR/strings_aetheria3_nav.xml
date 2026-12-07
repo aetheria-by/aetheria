@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Rótulos da navegação inferior da build de astronomia (1.7.0-aetheria.3). -->
+    <!-- "Umbral" e "Lume" são nomes próprios e reutilizam m_metric_moon / m_metric_sun. -->
+    <string name="a3nav_home">Início</string>
+    <!-- Legenda do herói do Céu quando nenhum planeta está acima do horizonte. -->
+    <string name="a3nav_sky_planets_none">nenhum planeta acima do horizonte</string>
+</resources>
