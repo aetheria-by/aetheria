@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Apontador do céu (Aetheria 3) -->
+    <!-- Título do cartão do apontador do céu na guia Umbral -->
+    <string name="a3ptr_title">Apontador do céu</string>
+    <!-- Rótulo: para onde o celular aponta -->
+    <string name="a3ptr_pointing_at">A apontar para</string>
+    <!-- Rótulo: altitude acima do horizonte -->
+    <string name="a3ptr_altitude">Altitude</string>
+    <!-- Rótulo: direção da bússola -->
+    <string name="a3ptr_direction">Direção</string>
+    <!-- Rótulo: melhor alvo para fotografar agora -->
+    <string name="a3ptr_best_target">Melhor alvo agora</string>
+    <!-- Rótulo: melhor hora para fotografar o melhor alvo -->
+    <string name="a3ptr_best_time">Melhor hora</string>
+    <!-- Mostrado quando o aparelho não tem sensores de bússola -->
+    <string name="a3ptr_no_compass">Bússola não disponível neste aparelho — o celular não tem sensor de rotação nem magnético.</string>
+    <!-- Mostrado enquanto espera a primeira leitura do sensor -->
+    <string name="a3ptr_waiting">Aponta o celular para o céu…</string>
+    <!-- Mostrado quando nenhum planeta, Lua ou núcleo da Via Láctea está na direção apontada -->
+    <string name="a3ptr_nothing_here">Nada de notável nesta direção</string>
+    <!-- Mostrado quando nenhum planeta, Lua ou núcleo da Via Láctea está acima do horizonte agora -->
+    <string name="a3ptr_no_target_now">Nenhum planeta, Lua ou núcleo da Via Láctea acima do horizonte agora</string>
+    <!-- Título da seção de orientação de foto -->
+    <string name="a3ptr_photo_heading">Orientação de foto</string>
+    <!-- Dica de foto. %1$s = direção ("NE 45°"), %2$d = altitude em graus, %3$s = melhor hora -->
+    <string name="a3ptr_photo_tip">Aponta o celular para %1$s, %2$d° acima do horizonte, por volta das %3$s. Segura firme ou apoia o celular e usa uma exposição longa.</string>
+    <!-- A Lua, como alvo do apontador do céu -->
+    <string name="a3ptr_moon">Lua</string>
+    <!-- A Via Láctea, como alvo do apontador do céu -->
+    <string name="a3ptr_milky_way">Via Láctea</string>
+
+</resources>
