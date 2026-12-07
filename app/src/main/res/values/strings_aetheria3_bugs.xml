@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bug fixes for build 1.7.0-aetheria.2 (a3bug_ prefix, do not reuse existing keys). -->
+    <!-- Stargazing sentence without the Milky Way, used when there is no Milky Way window tonight. -->
+    <string name="a3bug_star_clear_dark_no_mw">Clear skies and a dark moon — a great night to spot faint stars.</string>
+    <string name="a3bug_star_mostly_clear_dark_no_mw">Mostly clear skies and a dark moon — a great night to spot faint stars.</string>
+    <!-- Planets above the horizon, with names (Sky tile). -->
+    <string name="a3bug_planets_none">No planets above the horizon</string>
+    <string name="a3bug_planets_one">1 planet above the horizon: %1$s</string>
+    <string name="a3bug_planets_many">%1$d planets above the horizon: %2$s</string>
+    <string name="a3bug_planets_more">+%1$d more</string>
+</resources>
