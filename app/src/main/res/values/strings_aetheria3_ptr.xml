@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Sky pointer (Aetheria 3) -->
+    <!-- Title of the live sky-pointer card in Umbral -->
+    <string name="a3ptr_title">Sky pointer</string>
+    <!-- Label: where the phone is pointing -->
+    <string name="a3ptr_pointing_at">Pointing at</string>
+    <!-- Label: altitude above the horizon -->
+    <string name="a3ptr_altitude">Altitude</string>
+    <!-- Label: compass direction -->
+    <string name="a3ptr_direction">Direction</string>
+    <!-- Label: best photo target right now -->
+    <string name="a3ptr_best_target">Best target now</string>
+    <!-- Label: best time to photograph the best target -->
+    <string name="a3ptr_best_time">Best time</string>
+    <!-- Shown when the device has no compass sensors -->
+    <string name="a3ptr_no_compass">Compass not available on this device — the phone has no rotation or magnetic sensor.</string>
+    <!-- Shown while waiting for the first sensor reading -->
+    <string name="a3ptr_waiting">Point the phone at the sky…</string>
+    <!-- Shown when no planet, Moon or Milky Way core is in the pointing direction -->
+    <string name="a3ptr_nothing_here">Nothing notable in this direction</string>
+    <!-- Shown when no planet, Moon or Milky Way core is above the horizon right now -->
+    <string name="a3ptr_no_target_now">No planet, Moon or Milky Way core above the horizon right now</string>
+    <!-- Heading of the photo-guidance section -->
+    <string name="a3ptr_photo_heading">Photo guidance</string>
+    <!-- Photo tip. %1$s = direction ("NE 45°"), %2$d = altitude in degrees, %3$s = best time -->
+    <string name="a3ptr_photo_tip">Point the phone at %1$s, %2$d° above the horizon, around %3$s. Hold it steady or rest it on something and use a long exposure.</string>
+    <!-- The Moon, as a sky-pointer target -->
+    <string name="a3ptr_moon">Moon</string>
+    <!-- The Milky Way, as a sky-pointer target -->
+    <string name="a3ptr_milky_way">Milky Way</string>
+
+</resources>
