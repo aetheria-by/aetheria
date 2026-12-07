@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aetheria 1.7.0-aetheria.3: satélites, planejador de foto, alerta de orvalho, modo noturno vermelho. -->
+<resources>
+    <string name="a3feat_sat_title">Satélites</string>
+    <string name="a3feat_sat_loading">Carregando passagens…</string>
+    <string name="a3feat_sat_headline">%1$s · %2$s %3$s</string>
+    <string name="a3feat_sat_body">Passagens visíveis nas próximas 48 h · TLE: CelesTrak</string>
+    <string name="a3feat_sat_none">Sem passagens visíveis nas próximas 48 h</string>
+    <string name="a3feat_sat_offline">Offline — mostrando as últimas passagens salvas</string>
+    <string name="a3feat_sat_pass">%1$d° %2$s · %3$d min</string>
+    <string name="a3feat_sat_no_pass">Sem passagem visível nas próximas 48 h</string>
+    <string name="a3feat_sat_note">Uma passagem precisa de céu escuro, satélite iluminado pelo Sol e elevação acima de 10°. Horários locais. Dados orbitais (TLE): CelesTrak (celestrak.org), atualizados diariamente.</string>
+    <string name="a3feat_sat_offline_note">Sem conexão e sem dados orbitais salvos — as passagens aparecem quando você voltar a ficar online.</string>
+
+    <string name="a3feat_planner_title">Planejador de foto</string>
+    <string name="a3feat_planner_milky_way">Via Láctea</string>
+    <string name="a3feat_planner_moon">Lua</string>
+    <string name="a3feat_planner_loading">Procurando as melhores noites…</string>
+    <string name="a3feat_planner_none">Sem boa noite nos próximos 30 dias</string>
+    <string name="a3feat_planner_best_mw">Núcleo a %1$d° %2$s</string>
+    <string name="a3feat_planner_best_moon">Lua a %1$d° %2$s · %3$s iluminada</string>
+    <string name="a3feat_planner_best_planet">%1$s a %2$d° %3$s</string>
+    <string name="a3feat_planner_cloud">%1$d%% de nuvens</string>
+    <string name="a3feat_planner_no_cloud">sem previsão de nuvens</string>
+    <string name="a3feat_planner_note">A melhor noite primeiro, depois as seguintes. A pontuação usa a janela de observação, o luar e as nuvens quando há previsão.</string>
+    <string name="a3feat_planner_no_cloud_note">As nuvens só têm previsão para cerca de 16 dias; para além disso, as noites são ordenadas sem as nuvens.</string>
+
+    <string name="a3feat_al_type_dew_title">Orvalho na lente</string>
+    <string name="a3feat_al_type_dew_subtitle">Avisa quando o orvalho pode embaciar a lente</string>
+    <string name="a3feat_al_type_dew_desc">Avisa uma vez por noite quando a temperatura do ar fica a cerca de 2,5 °C do ponto de orvalho.</string>
+    <string name="a3feat_al_how_dew">Verificado a cada 15–30 minutos; avisa uma vez por noite quando a temperatura fica a cerca de 2,5 °C do ponto de orvalho.</string>
+    <string name="a3feat_dew_title">Risco de orvalho — ar a %1$s do ponto de orvalho</string>
+    <string name="a3feat_dew_text">É provável que se forme orvalho na lente a partir das %1$s desta noite.</string>
+    <string name="a3feat_dew_how">O orvalho forma-se quando a lente esfria até o ponto de orvalho. Evite com uma fita aquecedora, um para-sol, ou mantendo a lente tampada e guardada quando não estiver fotografando.</string>
+
+    <string name="a3feat_red_night">Modo noturno vermelho</string>
+    <string name="a3feat_red_night_sub">Tinge toda a tela de vermelho para preservar a visão noturna</string>
+</resources>
