@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aetheria 1.7.0-aetheria.3 features: satellites, photo planner, dew alert, red night mode. -->
+<resources>
+    <string name="a3feat_sat_title">Satellites</string>
+    <string name="a3feat_sat_loading">Loading passes…</string>
+    <string name="a3feat_sat_headline">%1$s · %2$s %3$s</string>
+    <string name="a3feat_sat_body">Visible passes in the next 48 h · TLE: CelesTrak</string>
+    <string name="a3feat_sat_none">No visible passes in the next 48 h</string>
+    <string name="a3feat_sat_offline">Offline — showing the last downloaded passes</string>
+    <string name="a3feat_sat_pass">%1$d° %2$s · %3$d min</string>
+    <string name="a3feat_sat_no_pass">No visible pass in the next 48 h</string>
+    <string name="a3feat_sat_note">A pass needs a dark sky, a sunlit satellite and elevation above 10°. Times are local. Orbital data (TLE): CelesTrak (celestrak.org), refreshed daily.</string>
+    <string name="a3feat_sat_offline_note">No connection and no saved orbital data — passes will appear when you are back online.</string>
+
+    <string name="a3feat_planner_title">Photo planner</string>
+    <string name="a3feat_planner_milky_way">Milky Way</string>
+    <string name="a3feat_planner_moon">Moon</string>
+    <string name="a3feat_planner_loading">Looking for the best nights…</string>
+    <string name="a3feat_planner_none">No good night in the next 30 days</string>
+    <string name="a3feat_planner_best_mw">Core at %1$d° %2$s</string>
+    <string name="a3feat_planner_best_moon">Moon at %1$d° %2$s · %3$s lit</string>
+    <string name="a3feat_planner_best_planet">%1$s at %2$d° %3$s</string>
+    <string name="a3feat_planner_cloud">%1$d%% clouds</string>
+    <string name="a3feat_planner_no_cloud">no cloud forecast</string>
+    <string name="a3feat_planner_note">Best night first, then the next best. Scores use the observing window, moonlight and cloud cover when a forecast exists.</string>
+    <string name="a3feat_planner_no_cloud_note">Cloud cover is only forecast about 16 days ahead; beyond that, nights are ranked without clouds.</string>
+
+    <string name="a3feat_al_type_dew_title">Dew on the lens</string>
+    <string name="a3feat_al_type_dew_subtitle">Warns when dew is likely to fog your lens</string>
+    <string name="a3feat_al_type_dew_desc">Notifies once per night when the air temperature gets within about 2.5 °C of the dew point.</string>
+    <string name="a3feat_al_how_dew">Checked every 15–30 minutes; notifies once per night when the temperature comes within about 2.5 °C of the dew point.</string>
+    <string name="a3feat_dew_title">Dew risk — air %1$s from the dew point</string>
+    <string name="a3feat_dew_text">Dew is likely on the lens from %1$s tonight.</string>
+    <string name="a3feat_dew_how">Dew forms when the lens cools to the dew point. Prevent it with a dew heater strip, a lens hood, or by keeping the lens capped and stored when you are not shooting.</string>
+
+    <string name="a3feat_red_night">Red night mode</string>
+    <string name="a3feat_red_night_sub">Tints the whole screen red to protect your night vision</string>
+</resources>
