@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Correções de erros da build 1.7.0-aetheria.2 (prefixo a3bug_, não reutilizar chaves existentes). -->
+    <!-- Frase de observação de estrelas sem a Via Láctea, usada quando não há janela da Via Láctea esta noite. -->
+    <string name="a3bug_star_clear_dark_no_mw">Céu limpo e lua escura — uma ótima noite para ver estrelas fracas.</string>
+    <string name="a3bug_star_mostly_clear_dark_no_mw">Céu predominantemente limpo e lua escura — uma ótima noite para ver estrelas fracas.</string>
+    <!-- Planetas acima do horizonte, com nomes (cartão Céu). -->
+    <string name="a3bug_planets_none">Nenhum planeta acima do horizonte</string>
+    <string name="a3bug_planets_one">1 planeta acima do horizonte: %1$s</string>
+    <string name="a3bug_planets_many">%1$d planetas acima do horizonte: %2$s</string>
+    <string name="a3bug_planets_more">+%1$d a mais</string>
+</resources>
