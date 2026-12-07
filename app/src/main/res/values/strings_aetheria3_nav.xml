@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bottom navigation labels for the astronomy-first build (1.7.0-aetheria.3). -->
+    <!-- "Umbral" and "Lume" are proper names and reuse m_metric_moon / m_metric_sun. -->
+    <string name="a3nav_home">Home</string>
+    <!-- Sky hero caption when no planet is above the horizon. -->
+    <string name="a3nav_sky_planets_none">no planets above the horizon</string>
+</resources>
