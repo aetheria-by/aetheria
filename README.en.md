@@ -5,85 +5,94 @@
 
 # Aetheria
 
-> **Aetheria** is an astronomy app for Android, rebuilt from
-> [Expressive Weather](https://github.com/visiuun/expressive-weather), by
-> [visiuun](https://github.com/visiuun). The top of the screen is the night sky — observation
-> score, Moon, best time, Milky Way window, planets, meteor showers,
-> aurora, eclipses and satellite passes — and the weather is only there as support
-> for watching the sky. No accounts, no adverts, no tracking, no Google Play Services.
-> The icon is the Aetheria logo (thin white circle and white crescent on black).
+> **Aetheria** is an astronomy app for Android, centred on the night: the top
+> of the screen is the sky — observing, the Moon, the Milky Way, planets, meteors,
+> aurora, eclipses and satellites — and the weather is only there to support
+> observing. No accounts, no adverts, no tracking, no Google Play Services.
 
-Current version: **13.8** · Package `dev.aetheria` · Android 7.0+
+Current version: **13.8.11 (alpha)** · Package `dev.aetheria` · Android 7.0+
 
 ## The app
 
-The home screen has only the most useful items from both sides of the sky, in 6 sections:
+The home screen brings together the essentials from both sides of the sky, in 6 sections:
 
 **Umbral (the night)**
-- **Milky Way tonight** — tonight's window, or "no window tonight" with the next date and times
-- **Stargazing today** — score from 0 to 100% with the Poor / Fair / Good / Excellent scale, cloud, moonlight and best time
+- **Milky Way tonight** — tonight's window, or "no Milky Way window tonight" with the next date and times
+- **Stargazing today** — score from 0 to 100% on the Poor / Fair / Good / Excellent scale, cloud, moonlight and best time
 - **Next 30 nights** — lunar calendar
 
 **Lume (the day)**
 - **Sun arc** — first light, sunrise, sunset and last light, with the length of the day
 - **Sun today** — sunset direction, solar noon, elevation, golden hour and blue hour
-- **Daylight** — change from yesterday, annual chart, longest and shortest day, solstice
+- **Daylight** — change from yesterday, yearly chart, longest and shortest day, solstice
 
-The **Umbral** and **Lume** tabs (bottom bar) bring the rest: sky pointer,
-visible planets, meteor showers, aurora and space weather, eclipses, satellites,
-photo planner and the observation support cards (cloud cover, precipitation,
-visibility, air quality, UV index, feels-like temperature, thermal comfort).
+The **Umbral** and **Lume** tabs (bottom bar) bring together the rest: full sky chart,
+astronomy events calendar, sky pointer, visible planets, meteor showers, aurora and space
+weather, eclipses, satellites, bright comets, Messier catalogue, object search, field-of-view
+simulator, observation diary and the observation-support cards (cloud cover, precipitation,
+visibility, air quality, UV index, feels-like temperature, thermal comfort, seeing and night clouds).
 
-## Astronomy functions
+## Astronomy features
 
-- **True astronomical night** — first and last light calculated from the Sun's elevation (−18°), not from fixed times
+- **Astronomical night** — first and last light calculated from the Sun's elevation (−18°), not fixed times
 - **Golden hour and blue hour** — from the Sun's elevation
 - **Milky Way window** — when the galactic core is above the horizon during astronomical night
 - **Visible planets** — Mercury to Saturn, from Keplerian elements (JPL), with altitude, direction, magnitude, rise and set
 - **Meteor showers** — 17 showers (IMO 2026), peak, ZHR, radiant, parent body and the Moon on the night of the peak
-- **Aurora and space weather** — Kp index in real time and a 3-day forecast (NOAA SWPC)
+- **Aurora and space weather** — Kp index in real time and 3-day forecast (NOAA SWPC)
 - **Eclipses** — 24 events 2026–2030 (Espenak/NASA), with visibility in Brazil
-- **Sky pointer** — point your phone at the sky and see what is in that direction (planets, Moon, Milky Way core), with direction, altitude and best time for a photo
+- **Sky pointer** — guided: the best visible target right now leads, with a direct instruction ("Point the phone at NNW 329°, 88° above the horizon") and a live arrow showing which way to turn and how far up or down; below it stays the list of what is in the direction the phone is pointing at (planets, Moon, Milky Way core, Messier objects and constellations), with direction, altitude, best time for a photo, equipment needed and photo tips
+- **Full sky chart** — a drawn, live celestial chart, only thin lines joining the stars, with labels, no figures and no background photo; stars, constellations, Messier objects, planets, the Moon and the Milky Way core, with −1 h / now / +1 h
+- **Astronomy events calendar** — eclipses, meteor showers, planet oppositions and conjunctions, Mercury and Venus elongations and ISS passes in one place, with reminders
+- **Bright comets** — when a comet is visible, where it is, its magnitude and best time (orbital elements from the JPL Small-Body Database)
+- **Full Messier catalogue** — all 110 objects with search and a filter by type (nebula, cluster, galaxy), magnitude, size, constellation and best season; tapping an object takes you to its guided pointer
+- **Object search** — search for any star, planet, Messier object or constellation and go straight to it, in the guided pointer or on the sky chart
+- **Field-of-view simulator** — telescope focal length and aperture and camera sensor, to see how each target frames and plan the photo
+- **Live ISS on the map** — the station's position in real time on the map, with its track, the day/night line and the next passes
+- **Hourly night clouds** — a chart of cloud cover through the astronomical night, to plan the outing
+- **Moonrise and moonset** — the Moon's rise and set times and the illuminated percentage, next to the lunar calendar
+- **Observation diary** — record what you saw, with date, place and notes, stored only on the device, with no account and no cloud
+- **Seeing forecast** — air steadiness for astrophotography tonight, from cloud cover, wind and humidity
 - **Satellite passes** — ISS, Tiangong and Hubble, with time, direction and elevation (TLEs from CelesTrak)
-- **Photo planner** — best night and time in the next 30 days for the Milky Way, the Moon or a planet
+- **Photo planner** — best night and time in the next 30 days for the Milky Way, Moon or a planet
 - **Dew alert** — warns when dew may fog the lens
 - **Red night mode** — preserves night vision
 
 ## Widgets
 
 Seven astronomy widgets on the home screen: stargazing, Moon, Milky Way,
-Sun arc, planets, ISS and satellites, and Umbral & Lume (Sun/Moon). Tap a widget
-to open the matching section in the app.
+Sun arc, planets, ISS and satellites, and Umbral & Lume (Sun/Moon). Tapping a widget
+opens the matching section in the app.
 
 ## Alerts and notifications
 
-All optional, in **Settings → Alerts and notifications**. Each alert has its
-own screen with settings, an explanation of how it works and a test button.
+All optional, in **Settings → Alerts and notifications**. Each alert has its own
+screen, with settings, an explanation of how it works and a test button.
 
 | Alert | What it does |
 |---|---|
 | **ISS** | Warns when a visible pass of the ISS, Tiangong or Hubble starts within the next hour |
-| **Meteor shower** | Warns on the day of the peak of a meteor shower |
-| **Eclipse** | Warns on the day before and on the day of an eclipse visible from Brazil |
-| **Aurora** | Watch when Kp reaches the threshold for your latitude |
+| **Meteor shower** | Warns on the day of a meteor shower's peak |
+| **Eclipse** | Warns on the eve and on the day of an eclipse visible from Brazil |
+| **Aurora** | Watches when the Kp reaches your latitude's threshold |
 | **Milky Way** | Warns when there is a Milky Way window tonight |
-| **Stargazing** | Warns when the night reaches the observation score you chose |
+| **Stargazing** | Warns when the night reaches the observing score you chose |
 | **Dew** | Warns when dew may fog the lens (at most once per night) |
 
 ## Appearance
 
-The design is the original creator's, modern and professional, with the
-Material 3 Expressive components: System / Light / Dark theme, OLED Black, colours from the
-wallpaper (Material You) or customised, rounded corners, filled cards.
-Default font Google Sans Flex; **Space Grotesk** as a secondary option; a
-reading option for dyslexia (OpenDyslexic) with wider spacing between letters and lines.
+Modern and professional appearance, using
+Material 3 Expressive components: System / Light / Dark theme, OLED black, colours
+from the wallpaper (Material You) or custom colours, rounded corners, filled cards.
+Three fonts: **Default** (Google Sans Flex), **Spatial** (Space Grotesk) and
+**Dyslexia** (OpenDyslexic, with extra letter and line spacing).
 
 ## Privacy
 
 - **No accounts, no adverts, no analytics, no tracking.**
 - Location is only used to calculate the sky and look up the place name.
 - **No Google Play Services**: location uses Android's `LocationManager`, and the app works on ROMs without Google (GrapheneOS, LineageOS, CalyxOS, /e/OS).
-- Network data goes only to:
+- The app only connects to:
   - [Open-Meteo](https://open-meteo.com) — forecast, air quality and place search (CC BY 4.0)
   - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) — place name
   - [NOAA SWPC](https://services.swpc.noaa.gov) — Kp index (public domain, US government)
@@ -92,15 +101,15 @@ reading option for dyslexia (OpenDyslexic) with wider spacing between letters an
 
 ## Install
 
-1. Open the **[latest release](https://github.com/aetheria-by/aetheria/releases/latest)** on your phone and download the file `aetheria-13.8.apk`.
+1. Open the **[13.8.11 release](https://github.com/aetheria-by/aetheria/releases/tag/13.8.11)** on your phone and download the file `aetheria-13.8.11.apk`.
 2. Open the downloaded file. If Android asks, allow the browser or the file manager to **install unknown apps**.
 3. Tap **Install**.
 
 ### Updates
 
 The app checks this repository's **Releases** when it opens (at most once every 6 hours)
-and offers new versions in a dialogue. Tap **Update** and Android asks you to
-confirm the installation. You can switch it off or check manually in
+and offers new versions in a dialogue. Tap **Update** and Android asks to
+confirm the installation. The check can be switched off or done manually in
 *Settings → Updates*. The check is a single anonymous request to GitHub's public
 API. Installing over the top only works if the new APK has the same signature
 as the installed one.
@@ -116,7 +125,7 @@ cd aetheria
 ./gradlew assembleRelease        # Windows: gradlew.bat assembleRelease
 ```
 
-The APK ends up in `app/build/outputs/apk/release/`. Or open the folder in
+The APK is in `app/build/outputs/apk/release/`. Or open the folder in
 **Android Studio** and press *Run*.
 
 If you do not have the Android SDK yet, install
@@ -133,17 +142,17 @@ project root (the file is ignored by git):
 
 ```properties
 storeFile=app/release.jks
-storePassword=sua-senha-do-keystore
-keyAlias=seu-alias
-keyPassword=sua-senha-da-chave
+storePassword=your-keystore-password
+keyAlias=your-alias
+keyPassword=your-key-password
 ```
 
 Or use the environment variables `SIGNING_STORE_FILE`, `SIGNING_STORE_PASSWORD`,
 `SIGNING_KEY_ALIAS` and `SIGNING_KEY_PASSWORD`.
 
-Note: Android only installs an update over an app if both were signed with
-the same key. Builds signed by you do not update the official release, and
-vice versa.
+Note: Android only installs an update over an app if both are signed
+with the same key. Builds signed by you do not update the official
+release, and vice versa.
 
 </details>
 
@@ -152,33 +161,33 @@ vice versa.
 
 ```
 app/src/main/java/dev/vis/weather/
-├── alerts/     motor de alertas, notificações, agendamento (WorkManager + alarmes exatos)
-├── data/       cliente Open-Meteo, modelos, astronomia (planetas, meteoros, eclipses,
-│               satélites, apontador do céu, planejador de foto), preferências, cache
-├── ui/         telas em Jetpack Compose: principal, Umbral, Lume, alertas, configurações
-│   ├── components/   gráficos, cartões, ícones, bússola, efeitos de sensor, linhas de configuração
-│   ├── detail/       telas de detalhe do Sol, da Lua e dos índices
-│   └── theme/        cor, tipografia
-└── widget/     widgets em Jetpack Glance, atualização em segundo plano, arte dos widgets
+├── alerts/     alert engine, notifications, scheduling (WorkManager + exact alarms)
+├── data/       Open-Meteo client, models, astronomy (planets, meteors, eclipses,
+│               satellites, sky pointer, photo planner), preferences, cache
+├── ui/         Jetpack Compose screens: main, Umbral, Lume, alerts, settings
+│   ├── components/   charts, cards, icons, compass, sensor effects, settings rows
+│   ├── detail/       detail screens for the Sun, the Moon and the indices
+│   └── theme/        colour, typography
+└── widget/     Jetpack Glance widgets, background updates, widget art
 ```
 
-Made with Kotlin, Jetpack Compose, Material 3 Expressive, Jetpack Glance and
-WorkManager. The only other library is the
-[material-color-utilities](https://github.com/jordond/MaterialKolor) for the colour
-schemes.
+Built with Kotlin, Jetpack Compose, Material 3 Expressive, Jetpack Glance and
+WorkManager. The only other library is
+[material-color-utilities](https://github.com/jordond/MaterialKolor) for the
+colour schemes.
 
 </details>
 
 ## Report a bug
 
 Open an [issue in this repository](https://github.com/aetheria-by/aetheria/issues).
-The app belongs to Aetheria; bugs are reported here, not in the original repository.
+Bugs are reported here, not in the original repository.
 
 ## Credits
 
-- This app is based on **Expressive Weather**, by **visiuun** —
-  [original repository](https://github.com/visiuun/expressive-weather).
-  Credit goes only to the original creator, exactly as he required in his licence.
+- This app is based on **Expressive Weather by visiuun** —
+  [original repository](https://github.com/visiuun/expressive-weather) — and
+  was modified by Aetheria.
 - Forecast and air quality by **[Open-Meteo.com](https://open-meteo.com)**, licence
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), from national
   weather services and Copernicus CAMS.
@@ -187,18 +196,24 @@ The app belongs to Aetheria; bugs are reported here, not in the original reposit
 - Space weather: **[NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov)**.
   Orbital elements: **[CelesTrak](https://celestrak.org)**. Eclipses: Fred Espenak /
   NASA GSFC catalogue. Meteor showers: International Meteor Organization (IMO).
+  Comets: orbital elements from the **[JPL Small-Body Database](https://ssd.jpl.nasa.gov/sbdb.cgi)**.
+  Messier catalogue: **[SEDS](https://messier.obspm.fr)**.
 - Fonts: **Google Sans Flex** and **Space Grotesk** (SIL Open Font License),
   **OpenDyslexic** (SIL OFL).
+- Sky chart: real photos of nebulae and galaxies from the
+  **[DESI Legacy Imaging Surveys](https://www.legacysurvey.org)**; the M87* photo from the
+  **[Event Horizon Telescope Collaboration](https://eventhorizontelescope.org)**; the Sun
+  texture from the **[NASA Solar Dynamics Observatory (SDO)](https://sdo.gsfc.nasa.gov)**;
+  confirmed planets from the **[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu)**.
 - Design, motion and colour from **Material 3 Expressive** (Google).
 
 ## Licence
 
 The code has two parts, under different licences — see the `NOTICE` file in the root:
 
-- **Original code** (Expressive Weather, by visiuun): **[CC BY-NC 4.0](LICENSE)** —
-  free to use, change, fork and share for **non-commercial** purposes, provided
-  credit is given as "Expressive Weather by visiuun" with a link to the original
-  repository, and provided you say what was changed.
+- **Original code**: **[CC BY-NC 4.0](LICENSE)** —
+  free to use, modify and share for **non-commercial** purposes, as long as
+  changes are indicated. The credit to the original author is in Credits, above.
 - **New Aetheria code** (astronomy functions and all modifications):
   **public domain**. Aetheria asks for no credit for anything.
 

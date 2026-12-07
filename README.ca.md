@@ -5,94 +5,102 @@
 
 # Aetheria
 
-> **Aetheria** és una aplicació d'astronomia per a Android, reconstruïda a partir de
-> [Expressive Weather](https://github.com/visiuun/expressive-weather), de
-> [visiuun](https://github.com/visiuun). La part superior de la pantalla és el cel nocturn — puntuació
-> d'observació, Lluna, millor hora, finestra de la Via Làctia, planetes, pluges de meteors,
-> aurora, eclipsis i passos de satèl·lits — i el clima queda només com a suport per a
-> observar el cel. Sense comptes, sense anuncis, sense seguiment, sense Google Play Services.
-> L'ícone és el logotip d'Aetheria (cercle prim blanc i creixent blanc sobre negre).
+> **Aetheria** és una aplicació d'astronomia per a Android, centrada en la nit: la
+> part superior de la pantalla és el cel — observació, Lluna, Via Làctia,
+> planetes, meteors, aurora, eclipsis i satèl·lits — i el clima només hi és com a suport per a observar. Sense comptes, sense anuncis, sense seguiment, sense Google Play Services.
 
-Versió actual: **13.8** · Paquet `dev.aetheria` · Android 7.0+
+Versió actual: **13.8.11 (alfa)** · Paquet `dev.aetheria` · Android 7.0+
 
 ## L'aplicació
 
-La pantalla inicial té només el més útil dels dos costats del cel, en 6 seccions:
+La pantalla inicial reuneix l'essencial dels dos costats del cel, en 6 seccions:
 
 **Umbral (la nit)**
-- **Via Làctia aquesta nit** — finestra d'aquesta nit, o "sense finestra aquesta nit" amb la pròxima data i hores
-- **Observació d'estrelles avui** — puntuació de 0 a 100% amb l'escala Dolenta / Acceptable / Bona / Excel·lent, núvols, claror de Lluna i millor hora
+- **Via Làctia aquesta nit** — la finestra d'aquesta nit, o "sense finestra de la Via Làctia aquesta nit" amb la pròxima data i hores
+- **Observació d'estrelles avui** — puntuació de 0 a 100% amb l'escala Dolenta / Raonable / Bona / Excel·lent, núvols, clar de lluna i millor hora
 - **Pròximes 30 nits** — calendari lunar
 
 **Lume (el dia)**
-- **Arc del Sol** — primera llum, sortida, posta i última llum, amb la durada del dia
+- **Arc del Sol** — primera llum, sortida, posta i darrera llum, amb la durada del dia
 - **Sol avui** — direcció de la posta de sol, migdia solar, elevació, hora daurada i hora blava
 - **Llum del dia** — variació respecte a ahir, gràfic anual, dia més llarg i més curt, solstici
 
-Les pestanyes **Umbral** i **Lume** (barra inferior) porten la resta: apuntador del cel,
-planetes visibles, pluges de meteors, aurora i clima espacial, eclipsis, satèl·lits,
-planificador de fotos i les targetes de suport a l'observació (nuvolositat, precipitació,
-visibilitat, qualitat de l'aire, índex UV, sensació tèrmica, confort tèrmic).
+Les pestanyes **Umbral** i **Lume** (barra inferior) reuneixen la resta: mapa complet del cel,
+calendari d'esdeveniments astronòmics, apuntador del cel, planetes visibles, pluges de meteors,
+aurora i clima espacial, eclipsis, satèl·lits, cometes brillants, catàleg Messier, cerca
+d'objectes, simulador de camp de visió, diari d'observació i les targetes de suport a
+l'observació (nuvolositat, precipitació, visibilitat, qualitat de l'aire, índex UV, sensació
+tèrmica, confort tèrmic, seeing i núvols de la nit).
 
 ## Funcions d'astronomia
 
-- **Nit astronòmica veritable** — primera i última llum calculades per l'elevació del Sol (−18°), no per horaris fixos
+- **Nit astronòmica** — primera i darrera llum calculades per l'elevació del Sol (−18°), no per horaris fixos
 - **Hora daurada i hora blava** — per l'elevació del Sol
 - **Finestra de la Via Làctia** — quan el nucli galàctic és per sobre de l'horitzó durant la nit astronòmica
-- **Planetes visibles** — Mercuri a Saturn, per elements keplerians (JPL), amb alçada, direcció, magnitud, sortida i posta
+- **Planetes visibles** — de Mercuri a Saturn, per elements keplerians (JPL), amb altura, direcció, magnitud, sortida i posta
 - **Pluges de meteors** — 17 pluges (IMO 2026), pic, ZHR, radiant, cos parental i la Lluna la nit del pic
 - **Aurora i clima espacial** — índex Kp en temps real i previsió de 3 dies (NOAA SWPC)
 - **Eclipsis** — 24 esdeveniments 2026–2030 (Espenak/NASA), amb visibilitat al Brasil
-- **Apuntador del cel** — apunta el mòbil cap al cel i veu què hi ha en aquella direcció (planetes, Lluna, nucli de la Via Làctia), amb direcció, alçada i millor hora per a la foto
-- **Passos de satèl·lits** — ISS, Tiangong i Hubble, amb hora, direcció i elevació (TLEs del CelesTrak)
-- **Planificador de fotos** — millor nit i hora en els pròxims 30 dies per a Via Làctia, Lluna o planeta
+- **Apuntador del cel** — guiat: el millor objectiu visible ara lidera, amb la instrucció directa («Apunta el mòbil cap a NNO 329°, 88° per sobre de l'horitzó») i una fletxa en directe que indica cap on girar i quant pujar o baixar; a sota queda la llista del que hi ha en la direcció cap on apunta el mòbil (planetes, Lluna, nucli de la Via Làctia, objectes de Messier i constel·lacions), amb direcció, altura, millor hora per a una foto, equip necessari i consells de foto
+- **Mapa complet del cel** — carta celeste dibuixada i en directe, només línies fines que uneixen les estrelles i rètols, sense figures ni foto de fons; estrelles, constel·lacions, objectes de Messier, planetes, Lluna i nucli de la Via Làctia, amb −1 h / ara / +1 h
+- **Calendari d'esdeveniments astronòmics** — eclipsis, pluges de meteors, oposicions i conjuncions de planetes, elongacions de Mercuri i Venus i passos de la ISS en un sol lloc, amb recordatoris
+- **Cometes brillants** — quan hi ha un cometa visible, on és, magnitud i millor hora (elements orbitals del JPL Small-Body Database)
+- **Catàleg Messier complet** — els 110 objectes amb cerca i filtre per tipus (nebulosa, cúmul, galàxia), magnitud, mida, constel·lació i millor època; tocar un objecte porta a l'apuntador guiat d'ell
+- **Cerca d'objectes** — cercar qualsevol estrella, planeta, objecte de Messier o constel·lació i anar-hi directament, a l'apuntador guiat o al mapa del cel
+- **Simulador de camp de visió** — distància focal i obertura del telescopi i sensor de la càmera, per veure l'enquadrament de cada objectiu i planificar la foto
+- **ISS en directe al mapa** — posició de l'estació en temps real al mapa, amb la trajectòria, la línia dia/nit i els pròxims passos
+- **Núvols hora a hora de la nit** — gràfic de la nuvolositat al llarg de la nit astronòmica, per planificar la sortida
+- **Sortida i posta de la Lluna** — hores de la sortida i de la posta de la Lluna i el percentatge il·luminat, junt amb el calendari lunar
+- **Diari d'observació** — registrar el que s'ha vist, amb data, lloc i notes, guardat només a l'aparell, sense compte ni núvol
+- **Previsió del seeing** — estabilitat de l'aire per a astrofotografia aquesta nit, a partir de nuvolositat, vent i humitat
+- **Passos de satèl·lits** — ISS, Tiangong i Hubble, amb hora, direcció i elevació (TLE de CelesTrak)
+- **Planificador de fotos** — millor nit i hora en els pròxims 30 dies per a la Via Làctia, la Lluna o un planeta
 - **Alerta de rosada** — avisa quan la rosada pot entelar la lent
 - **Mode nocturn vermell** — preserva la visió nocturna
 
 ## Ginys
 
 Set ginys astronòmics a la pantalla inicial: observació d'estrelles, Lluna, Via Làctia,
-arc del Sol, planetes, ISS i satèl·lits, i Umbral & Lume (Sol/Lluna). Toca un giny
-per obrir la secció corresponent a l'app.
+arc del Sol, planetes, ISS i satèl·lits, i Umbral & Lume (Sol/Lluna). Un toc en un giny
+obre la secció corresponent a l'app.
 
 ## Alertes i notificacions
 
 Tot opcional, a **Configuració → Alertes i notificacions**. Cada alerta té la seva
-pantalla amb configuració, explicació de com funciona i botó de prova.
+pantalla, amb configuració, explicació del funcionament i botó de prova.
 
 | Alerta | Què fa |
 |---|---|
-| **ISS** | Avisa quan comença un pas visible de la ISS, Tiangong o Hubble en la pròxima hora |
+| **ISS** | Avisa quan un pas visible de la ISS, de Tiangong o de Hubble comença dins la pròxima hora |
 | **Pluja de meteors** | Avisa el dia del pic d'una pluja de meteors |
 | **Eclipsi** | Avisa la vigília i el dia d'un eclipsi visible des del Brasil |
-| **Aurora** | Vigilància quan el Kp arriba al llindar de la teva latitud |
+| **Aurora** | Vigila quan el Kp arriba al llindar de la teva latitud |
 | **Via Làctia** | Avisa quan hi ha finestra de la Via Làctia aquesta nit |
 | **Observació d'estrelles** | Avisa quan la nit arriba a la puntuació d'observació que has triat |
-| **Rosada** | Avisa quan la rosada pot entelar la lent (com a màxim 1 cop per nit) |
+| **Rosada** | Avisa quan la rosada pot entelar la lent (com a màxim 1 vegada per nit) |
 
 ## Aparença
 
-El disseny és el del creador original, modern i professional, amb els components del
-Material 3 Expressive: tema Sistema / Clar / Fosc, Negre OLED, colors pel fons de
-pantalla (Material You) o personalitzats, cantonades arrodonides, targetes plenes.
-Font per defecte Google Sans Flex; **Space Grotesk** com a opció secundària; opció de
-lectura per a dislèxia (OpenDyslexic) amb més espai entre lletres i línies.
+Aparença moderna i professional, amb els components del
+Material 3 Expressive: tema Sistema / Clar / Fosc, Negre OLED, colors del fons
+(Material You) o personalitzats, cantonades arrodonides, targetes plenes.
+Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Grotesk) i **Dislèxia** (OpenDyslexic, amb més espai entre lletres i línies).
 
 ## Privacitat
 
 - **Sense comptes, sense anuncis, sense analítica, sense seguiment.**
-- La ubicació només serveix per calcular el cel i cercar el nom del lloc.
+- La ubicació només serveix per calcular el cel i obtenir el nom del lloc.
 - **Sense Google Play Services**: la ubicació utilitza el `LocationManager` d'Android, i l'app funciona en ROMs sense Google (GrapheneOS, LineageOS, CalyxOS, /e/OS).
-- Les dades de xarxa van només a:
+- L'aplicació només es connecta a:
   - [Open-Meteo](https://open-meteo.com) — previsió, qualitat de l'aire i cerca de llocs (CC BY 4.0)
   - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) — nom del lloc
   - [NOAA SWPC](https://services.swpc.noaa.gov) — índex Kp (domini públic, govern dels EUA)
-  - [CelesTrak](https://celestrak.org) — elements orbitals (TLEs) de satèl·lits
+  - [CelesTrak](https://celestrak.org) — elements orbitals (TLE) de satèl·lits
   - [GitHub](https://github.com/aetheria-by/aetheria/releases) — comprovació d'actualitzacions (es pot desactivar)
 
 ## Instal·lació
 
-1. Obre la **[darrera versió](https://github.com/aetheria-by/aetheria/releases/latest)** al mòbil i baixa el fitxer `aetheria-13.8.apk`.
+1. Obre la **[versió 13.8.11](https://github.com/aetheria-by/aetheria/releases/tag/13.8.11)** al mòbil i baixa el fitxer `aetheria-13.8.11.apk`.
 2. Obre el fitxer baixat. Si l'Android et pregunta, permet que el navegador o el gestor de fitxers **instal·li aplicacions desconegudes**.
 3. Toca **Instal·la**.
 
@@ -100,7 +108,7 @@ lectura per a dislèxia (OpenDyslexic) amb més espai entre lletres i línies.
 
 L'app comprova les **Releases** d'aquest repositori en obrir-la (com a màxim cada 6 hores)
 i ofereix les noves versions en una finestra. Toca **Actualitza** i l'Android demana
-confirmar la instal·lació. Es pot desactivar o comprovar manualment a
+confirmar la instal·lació. Es pot desactivar la comprovació o fer-la manualment a
 *Configuració → Actualitzacions*. La comprovació és una única petició anònima a l'API pública
 de GitHub. La instal·lació per sobre només funciona si l'APK nou té la mateixa signatura
 que l'instal·lat.
@@ -116,24 +124,21 @@ cd aetheria
 ./gradlew assembleRelease        # Windows: gradlew.bat assembleRelease
 ```
 
-L'APK queda a `app/build/outputs/apk/release/`. O obre la carpeta a
-**Android Studio** i prem *Run*.
+L'APK queda a `app/build/outputs/apk/release/`. O obre la carpeta a **Android Studio** i prem *Run*.
 
 Si encara no tens l'Android SDK, instal·la
 [Android Studio](https://developer.android.com/studio) o les eines de línia
 d'ordres una vegada i apunta `ANDROID_HOME` (o `sdk.dir` a `local.properties`) cap a
-ell. El Gradle baixa sol la versió de la plataforma que cal.
+ell. Gradle baixa pel seu compte la versió de la plataforma necessària.
 
 <details>
-<summary><b>Signa les teves pròpies compilacions de llançament</b></summary>
+<summary><b>Signar les teves pròpies compilacions de llançament</b></summary>
 
-Sense clau, les compilacions de llançament se signen amb la clau de depuració, cosa que serveix
-per provar. Per signar amb la teva pròpia clau, crea `keystore.properties` a l'arrel
-del projecte (el fitxer és ignorat pel git):
+Sense clau, les compilacions de llançament se signen amb la clau de depuració, cosa que serveix per provar. Per signar amb la teva pròpia clau, crea `keystore.properties` a l'arrel del projecte (el fitxer és ignorat pel git):
 
 ```properties
 storeFile=app/release.jks
-storePassword=la-teva-contrasenya-del-keystore
+storePassword=la-teva-contrasenya-del-magatzem
 keyAlias=el-teu-àlies
 keyPassword=la-teva-contrasenya-de-la-clau
 ```
@@ -152,18 +157,18 @@ oficial, i viceversa.
 
 ```
 app/src/main/java/dev/vis/weather/
-├── alerts/     motor d'alertes, notificacions, programació (WorkManager + alarmes exactes)
+├── alerts/     motor d'avisos, notificacions, programació (WorkManager + alarmes exactes)
 ├── data/       client Open-Meteo, models, astronomia (planetes, meteors, eclipsis,
 │               satèl·lits, apuntador del cel, planificador de fotos), preferències, memòria cau
-├── ui/         pantalles en Jetpack Compose: principal, Umbral, Lume, alertes, configuració
-│   ├── components/   gràfics, targetes, icones, brúixola, efectes de sensor, línies de configuració
+├── ui/         pantalles en Jetpack Compose: principal, Umbral, Lume, avisos, configuració
+│   ├── components/   gràfics, targetes, icones, brúixola, efectes del sensor, files de configuració
 │   ├── detail/       pantalles de detall del Sol, de la Lluna i dels índexs
 │   └── theme/        color, tipografia
 └── widget/     ginys en Jetpack Glance, actualització en segon pla, art dels ginys
 ```
 
 Fet amb Kotlin, Jetpack Compose, Material 3 Expressive, Jetpack Glance i
-WorkManager. L'única altra biblioteca és el
+WorkManager. L'única altra biblioteca és
 [material-color-utilities](https://github.com/jordond/MaterialKolor) per als esquemes
 de color.
 
@@ -172,13 +177,13 @@ de color.
 ## Informa d'un error
 
 Obre un [issue en aquest repositori](https://github.com/aetheria-by/aetheria/issues).
-L'app és d'Aetheria; els errors s'informen aquí, no al repositori original.
+Els errors s'informen aquí, no al repositori original.
 
 ## Crèdits
 
-- Aquesta app es basa en **Expressive Weather**, de **visiuun** —
-  [repositori original](https://github.com/visiuun/expressive-weather).
-  El crèdit és només del creador original, exactament com ell va exigir a la seva llicència.
+- Aquesta app es basa en **Expressive Weather by visiuun** —
+  [repositori original](https://github.com/visiuun/expressive-weather) — i ha estat
+  modificada per Aetheria.
 - Previsió i qualitat de l'aire per **[Open-Meteo.com](https://open-meteo.com)**, llicència
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), a partir de serveis
   meteorològics nacionals i del Copernicus CAMS.
@@ -187,18 +192,24 @@ L'app és d'Aetheria; els errors s'informen aquí, no al repositori original.
 - Clima espacial: **[NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov)**.
   Elements orbitals: **[CelesTrak](https://celestrak.org)**. Eclipsis: catàleg de
   Fred Espenak / NASA GSFC. Pluges de meteors: Organització Internacional de Meteors (IMO).
+  Cometes: elements orbitals del **[JPL Small-Body Database](https://ssd.jpl.nasa.gov/sbdb.cgi)**.
+  Catàleg Messier: **[SEDS](https://messier.obspm.fr)**.
 - Fonts: **Google Sans Flex** i **Space Grotesk** (SIL Open Font License),
   **OpenDyslexic** (SIL OFL).
+- Mapa del cel: fotos reals de nebuloses i galàxies dels
+  **[DESI Legacy Imaging Surveys](https://www.legacysurvey.org)**; foto de M87* de la
+  **[Event Horizon Telescope Collaboration](https://eventhorizontelescope.org)**; textura
+  del Sol de la **[NASA Solar Dynamics Observatory (SDO)](https://sdo.gsfc.nasa.gov)**;
+  planetes confirmats del **[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu)**.
 - Disseny, moviment i color del **Material 3 Expressive** (Google).
 
 ## Llicència
 
 El codi té dues parts, amb llicències diferents — vegeu el fitxer `NOTICE` a l'arrel:
 
-- **Codi original** (Expressive Weather, de visiuun): **[CC BY-NC 4.0](LICENSE)** —
-  lliure per utilitzar, canviar, bifurcar i compartir per a fins **no comercials**, sempre que
-  es doni crèdit amb "Expressive Weather by visiuun" i un enllaç al repositori
-  original, i es digui què s'ha canviat.
+- **Codi original**: **[CC BY-NC 4.0](LICENSE)** —
+  lliure per utilitzar, modificar i compartir per a fins **no comercials**, sempre que
+  es digui què s'ha canviat. El crèdit a l'autor original és a Crèdits, a dalt.
 - **Codi nou d'Aetheria** (funcions d'astronomia i totes les modificacions):
   **domini públic**. Aetheria no exigeix cap crèdit per res.
 

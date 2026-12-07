@@ -5,19 +5,16 @@
 
 # Aetheria
 
-> **Aetheria** é um aplicativo de astronomia para Android, reconstruído a partir do
-> [Expressive Weather](https://github.com/visiuun/expressive-weather), de
-> [visiuun](https://github.com/visiuun). O topo da tela é o céu noturno — escore de
-> observação, Lua, melhor hora, janela da Via Láctea, planetas, chuvas de meteoros,
-> aurora, eclipses e passagens de satélites — e o clima fica só como apoio para
-> observar o céu. Sem contas, sem anúncios, sem rastreamento, sem Google Play Services.
-> O ícone é a logomarca Aetheria (círculo fino branco e crescente branco sobre preto).
+> **Aetheria** é um aplicativo de astronomia para Android, centrado na noite: o topo
+> da tela é o céu — observação, Lua, Via Láctea, planetas, meteoros, aurora,
+> eclipses e satélites — e o clima fica como apoio para observar. Sem contas, sem
+> anúncios, sem rastreamento, sem Google Play Services.
 
-Versão atual: **13.8** · Pacote `dev.aetheria` · Android 7.0+
+Versão atual: **13.8.11 (alfa)** · Pacote `dev.aetheria` · Android 7.0+
 
 ## O aplicativo
 
-A tela inicial tem só o mais útil dos dois lados do céu, em 6 seções:
+A tela inicial reúne o essencial dos dois lados do céu, em 6 seções:
 
 **Umbral (a noite)**
 - **Via Láctea esta noite** — janela desta noite, ou "sem janela esta noite" com a próxima data e horas
@@ -29,21 +26,34 @@ A tela inicial tem só o mais útil dos dois lados do céu, em 6 seções:
 - **Sol hoje** — direção do pôr do sol, meio-dia solar, elevação, hora dourada e hora azul
 - **Luz do dia** — variação em relação a ontem, gráfico anual, dia mais longo e mais curto, solstício
 
-As guias **Umbral** e **Lume** (barra inferior) trazem o resto: apontador do céu,
-planetas visíveis, chuvas de meteoros, aurora e clima espacial, eclipses, satélites,
-planejador de foto e os cartões de apoio à observação (nebulosidade, precipitação,
-visibilidade, qualidade do ar, índice UV, sensação térmica, conforto térmico).
+As guias **Umbral** e **Lume** (barra inferior) reúnem o restante: mapa do céu,
+calendário de eventos, apontador do céu, planetas visíveis, chuvas de meteoros,
+aurora e clima espacial, eclipses, satélites, cometas, catálogo Messier, busca de
+objetos, simulador de campo de visão, diário de observação e os cartões de apoio
+à observação (nebulosidade, precipitação, visibilidade, qualidade do ar, índice UV,
+sensação térmica, conforto térmico, seeing e nuvens da noite).
 
 ## Funções de astronomia
 
-- **Noite astronômica verdadeira** — primeira e última luz calculadas pela elevação do Sol (−18°), não por horários fixos
+- **Noite astronômica** — primeira e última luz calculadas pela elevação do Sol (−18°), não por horários fixos
 - **Hora dourada e hora azul** — pela elevação do Sol
 - **Janela da Via Láctea** — quando o núcleo galáctico está acima do horizonte durante a noite astronômica
 - **Planetas visíveis** — Mercúrio a Saturno, por elementos keplerianos (JPL), com altura, direção, magnitude, nascer e pôr
 - **Chuvas de meteoros** — 17 chuvas (IMO 2026), pico, ZHR, radiante, corpo parental e a Lua na noite do pico
 - **Aurora e clima espacial** — índice Kp em tempo real e previsão de 3 dias (NOAA SWPC)
 - **Eclipses** — 24 eventos 2026–2030 (Espenak/NASA), com visibilidade no Brasil
-- **Apontador do céu** — aponta o celular para o céu e vê o que está naquela direção (planetas, Lua, núcleo da Via Láctea), com direção, altura e melhor hora para foto
+- **Apontador do céu** — guiado: o melhor alvo visível agora lidera, com a instrução direta ("Aponta o celular para NNO 329°, 88° acima do horizonte") e uma seta ao vivo que indica para onde virar e quanto subir ou descer; por baixo fica a lista do que está na direção para onde o celular aponta (planetas, Lua, núcleo da Via Láctea, objetos de Messier e constelações), com direção, altura, melhor hora para foto, equipamento necessário e dicas de foto
+- **Mapa do céu completo** — carta celeste desenhada e ao vivo, só linhas finas a ligar as estrelas e rótulos, sem figuras nem foto de fundo; estrelas, constelações, objetos de Messier, planetas, Lua e núcleo da Via Láctea, com −1 h / agora / +1 h
+- **Calendário de eventos astronômicos** — eclipses, chuvas de meteoros, oposições e conjunções de planetas, elongações de Mercúrio e Vênus e passagens da ISS num só lugar, com lembretes
+- **Cometas brilhantes** — quando há um cometa visível, onde está, magnitude e melhor hora (elementos orbitais do JPL Small-Body Database)
+- **Catálogo Messier completo** — os 110 objetos com busca e filtro por tipo (nebulosa, aglomerado, galáxia), magnitude, tamanho, constelação e melhor época; tocar num objeto leva ao apontador guiado dele
+- **Busca de objetos** — pesquisar qualquer estrela, planeta, objeto Messier ou constelação e ir direto para ele, no apontador guiado ou na carta do céu
+- **Simulador de campo de visão** — distância focal e abertura do telescópio e sensor da câmera, para ver o enquadramento de cada alvo e planear a foto
+- **ISS ao vivo no mapa** — posição da estação em tempo real no mapa, com a trajetória, a linha dia/noite e as próximas passagens
+- **Nuvens hora a hora da noite** — gráfico da nebulosidade ao longo da noite astronômica, para planear a saída
+- **Nascer e pôr da Lua** — horas do nascer e do pôr da Lua e a percentagem iluminada, junto ao calendário lunar
+- **Diário de observação** — registar o que se viu, com data, lugar e notas, guardado só no aparelho, sem conta nem nuvem
+- **Previsão de seeing** — estabilidade do ar para astrofotografia esta noite, a partir de nebulosidade, vento e humidade
 - **Passagens de satélites** — ISS, Tiangong e Hubble, com hora, direção e elevação (TLEs do CelesTrak)
 - **Planejador de foto** — melhor noite e hora nos próximos 30 dias para Via Láctea, Lua ou planeta
 - **Alerta de orvalho** — avisa quando o orvalho pode embaçar a lente
@@ -52,13 +62,13 @@ visibilidade, qualidade do ar, índice UV, sensação térmica, conforto térmic
 ## Widgets
 
 Sete widgets astronômicos na tela inicial: observação de estrelas, Lua, Via Láctea,
-arco do Sol, planetas, ISS e satélites, e Umbral & Lume (Sol/Lua). Toque num widget
-para abrir a seção correspondente no app.
+arco do Sol, planetas, ISS e satélites, e Umbral & Lume (Sol/Lua). Um toque num widget
+abre a seção correspondente no app.
 
 ## Alertas e notificações
 
-Tudo opcional, em **Configurações → Alertas e notificações**. Cada alerta tem sua
-tela com configurações, explicação de como funciona e botão de teste.
+Tudo opcional, em **Configurações → Alertas e notificações**. Cada alerta tem uma tela
+própria, com configurações, explicação do funcionamento e botão de teste.
 
 | Alerta | O que faz |
 |---|---|
@@ -72,18 +82,17 @@ tela com configurações, explicação de como funciona e botão de teste.
 
 ## Aparência
 
-O desenho é o do criador original, moderno e profissional, com os componentes do
-Material 3 Expressive: tema Sistema / Claro / Escuro, Preto OLED, cores pelo plano
+Aparência moderna e profissional, com os componentes do
+Material 3 Expressive: tema Sistema / Claro / Escuro, Preto OLED, cores do plano
 de fundo (Material You) ou personalizadas, cantos arredondados, cartões preenchidos.
-Fonte padrão Google Sans Flex; **Space Grotesk** como opção secundária; opção de
-leitura para dislexia (OpenDyslexic) com maior espaçamento entre letras e linhas.
+Três fontes: **Padrão** (Google Sans Flex), **Espacial** (Space Grotesk) e **Dislexia** (OpenDyslexic, com maior espaçamento entre letras e linhas).
 
 ## Privacidade
 
 - **Sem contas, sem anúncios, sem análise, sem rastreamento.**
-- A localização só serve para calcular o céu e buscar o nome do lugar.
+- A localização serve apenas para calcular o céu e obter o nome do lugar.
 - **Sem Google Play Services**: a localização usa o `LocationManager` do Android, e o app funciona em ROMs sem Google (GrapheneOS, LineageOS, CalyxOS, /e/OS).
-- Os dados de rede vão só para:
+- O aplicativo só se conecta a:
   - [Open-Meteo](https://open-meteo.com) — previsão, qualidade do ar e busca de lugares (CC BY 4.0)
   - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) — nome do lugar
   - [NOAA SWPC](https://services.swpc.noaa.gov) — índice Kp (domínio público, governo dos EUA)
@@ -92,7 +101,7 @@ leitura para dislexia (OpenDyslexic) com maior espaçamento entre letras e linha
 
 ## Instalar
 
-1. Abra a **[última release](https://github.com/aetheria-by/aetheria/releases/latest)** no celular e baixe o arquivo `aetheria-13.8.apk`.
+1. Abra a **[release 13.8.11](https://github.com/aetheria-by/aetheria/releases/tag/13.8.11)** no celular e baixe o arquivo `aetheria-13.8.11.apk`.
 2. Abra o arquivo baixado. Se o Android perguntar, permita que o navegador ou o gerenciador de arquivos **instale apps desconhecidos**.
 3. Toque em **Instalar**.
 
@@ -100,7 +109,7 @@ leitura para dislexia (OpenDyslexic) com maior espaçamento entre letras e linha
 
 O app verifica as **Releases** deste repositório ao abrir (no máximo a cada 6 horas)
 e oferece as novas versões numa janela. Toque em **Atualizar** e o Android pede para
-confirmar a instalação. Dá para desligar ou verificar manualmente em
+confirmar a instalação. É possível desligar a verificação ou fazê-la manualmente em
 *Configurações → Atualizações*. A verificação é um único pedido anônimo à API pública
 do GitHub. A instalação por cima só funciona se o APK novo tiver a mesma assinatura
 do instalado.
@@ -122,7 +131,7 @@ O APK fica em `app/build/outputs/apk/release/`. Ou abra a pasta no
 Se ainda não tiver o Android SDK, instale o
 [Android Studio](https://developer.android.com/studio) ou as ferramentas de linha
 de comando uma vez e aponte `ANDROID_HOME` (ou `sdk.dir` em `local.properties`) para
-ele. O Gradle baixa sozinho a versão da plataforma de que precisa.
+ele. O Gradle baixa por conta própria a versão da plataforma necessária.
 
 <details>
 <summary><b>Assinar suas próprias builds de release</b></summary>
@@ -172,13 +181,13 @@ de cor.
 ## Informar um bug
 
 Abra um [issue neste repositório](https://github.com/aetheria-by/aetheria/issues).
-O app é da Aetheria; os bugs se informam aqui, não no repositório original.
+Os bugs são informados aqui, não no repositório original.
 
 ## Créditos
 
-- Este app é baseado no **Expressive Weather**, de **visiuun** —
-  [repositório original](https://github.com/visiuun/expressive-weather).
-  O crédito é só do criador original, exatamente como ele exigiu na licença dele.
+- Este app é baseado no **Expressive Weather by visiuun** —
+  [repositório original](https://github.com/visiuun/expressive-weather) — e foi
+  modificado pela Aetheria.
 - Previsão e qualidade do ar por **[Open-Meteo.com](https://open-meteo.com)**, licença
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), a partir de serviços
   meteorológicos nacionais e do Copernicus CAMS.
@@ -187,18 +196,24 @@ O app é da Aetheria; os bugs se informam aqui, não no repositório original.
 - Clima espacial: **[NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov)**.
   Elementos orbitais: **[CelesTrak](https://celestrak.org)**. Eclipses: catálogo de
   Fred Espenak / NASA GSFC. Chuvas de meteoros: Organização Internacional de Meteoros (IMO).
+  Cometas: elementos orbitais do **[JPL Small-Body Database](https://ssd.jpl.nasa.gov/sbdb.cgi)**.
+  Catálogo Messier: **[SEDS](https://messier.obspm.fr)**.
 - Fontes: **Google Sans Flex** e **Space Grotesk** (SIL Open Font License),
   **OpenDyslexic** (SIL OFL).
+- Carta do céu: fotos reais de nebulosas e galáxias dos
+  **[DESI Legacy Imaging Surveys](https://www.legacysurvey.org)**; foto de M87* da
+  **[Event Horizon Telescope Collaboration](https://eventhorizontelescope.org)**; textura
+  do Sol da **[NASA Solar Dynamics Observatory (SDO)](https://sdo.gsfc.nasa.gov)**;
+  planetas confirmados do **[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu)**.
 - Desenho, movimento e cor do **Material 3 Expressive** (Google).
 
 ## Licença
 
 O código tem duas partes, com licenças diferentes — ver o arquivo `NOTICE` na raiz:
 
-- **Código original** (Expressive Weather, de visiuun): **[CC BY-NC 4.0](LICENSE)** —
-  livre para usar, mudar, bifurcar e partilhar para fins **não comerciais**, desde que
-  se dê crédito com "Expressive Weather by visiuun" e um link para o repositório
-  original, e se diga o que foi mudado.
+- **Código original**: **[CC BY-NC 4.0](LICENSE)** — livre para usar, modificar e
+  partilhar para fins **não comerciais**, desde que se indique o que foi alterado.
+  O crédito ao autor original está em Créditos, acima.
 - **Código novo da Aetheria** (funções de astronomia e todas as modificações):
   **domínio público**. A Aetheria não exige crédito algum por nada.
 
