@@ -101,7 +101,7 @@ Three fonts: **Default** (Google Sans Flex), **Spatial** (Space Grotesk) and
 
 ## Install
 
-1. Open the **[13.8.11 release](https://github.com/aetheria-by/aetheria/releases/tag/13.8.11)** on your phone and download the file `aetheria-13.8.11.apk`.
+1. Open the **[releases page](https://github.com/aetheria-by/aetheria/releases)** on your phone, choose a release and download its APK.
 2. Open the downloaded file. If Android asks, allow the browser or the file manager to **install unknown apps**.
 3. Tap **Install**.
 

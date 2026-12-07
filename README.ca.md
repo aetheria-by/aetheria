@@ -100,7 +100,7 @@ Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Gr
 
 ## Instal·lació
 
-1. Obre la **[versió 13.8.11](https://github.com/aetheria-by/aetheria/releases/tag/13.8.11)** al mòbil i baixa el fitxer `aetheria-13.8.11.apk`.
+1. Obre la **[llista de versions](https://github.com/aetheria-by/aetheria/releases)** al mòbil, tria una versió i baixa’n l’APK.
 2. Obre el fitxer baixat. Si l'Android et pregunta, permet que el navegador o el gestor de fitxers **instal·li aplicacions desconegudes**.
 3. Toca **Instal·la**.
 

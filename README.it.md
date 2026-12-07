@@ -101,7 +101,7 @@ Tre caratteri: **Predefinito** (Google Sans Flex), **Spaziale** (Space Grotesk) 
 
 ## Installare
 
-1. Apri la **[release 13.8.11](https://github.com/aetheria-by/aetheria/releases/tag/13.8.11)** sul telefono e scarica il file `aetheria-13.8.11.apk`.
+1. Apri la **[pagina delle release](https://github.com/aetheria-by/aetheria/releases)** sul telefono, scegli una versione e scarica il relativo APK.
 2. Apri il file scaricato. Se Android chiede, consenti al browser o al gestore di file di **installare app sconosciute**.
 3. Tocca **Installa**.
 
