@@ -9,7 +9,9 @@
 > part superior de la pantalla és el cel — observació, Lluna, Via Làctia,
 > planetes, meteors, aurora, eclipsis i satèl·lits — i el clima només hi és com a suport per a observar. Sense comptes, sense anuncis, sense seguiment, sense Google Play Services.
 
-Versió actual: **13.8.11 (alfa)** · Paquet `dev.aetheria` · Android 7.0+
+Versió actual: **13.8.13 (estable)** · Paquet `dev.aetheria` · Android 7.0+
+
+**Baixa:** [llista de versions](https://github.com/aetheria-by/aetheria/releases) — tria la versió i baixa l'APK.
 
 ## L'aplicació
 
@@ -100,7 +102,7 @@ Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Gr
 
 ## Instal·lació
 
-1. Obre la **[llista de versions](https://github.com/aetheria-by/aetheria/releases)** al mòbil, tria una versió i baixa’n l’APK.
+1. Obre la **[versió 13.8.13](https://github.com/aetheria-by/aetheria/releases/tag/13.8.13)** al mòbil i baixa el fitxer `aetheria-13.8.13.apk`.
 2. Obre el fitxer baixat. Si l'Android et pregunta, permet que el navegador o el gestor de fitxers **instal·li aplicacions desconegudes**.
 3. Toca **Instal·la**.
 
@@ -207,11 +209,11 @@ Els errors s'informen aquí, no al repositori original.
 
 El codi té dues parts, amb llicències diferents — vegeu el fitxer `NOTICE` a l'arrel:
 
+- **Codi nou d'Aetheria** (funcions d'astronomia i totes les modificacions):
+  **domini públic**. Aetheria no exigeix cap crèdit per res.
 - **Codi original**: **[CC BY-NC 4.0](LICENSE)** —
   lliure per utilitzar, modificar i compartir per a fins **no comercials**, sempre que
   es digui què s'ha canviat. El crèdit a l'autor original és a Crèdits, a dalt.
-- **Codi nou d'Aetheria** (funcions d'astronomia i totes les modificacions):
-  **domini públic**. Aetheria no exigeix cap crèdit per res.
 
 > No hi ha amo, no hi ha llicència a demanar. El que es va fer, es va fer per ser utilitzat.
 

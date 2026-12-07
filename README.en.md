@@ -10,7 +10,9 @@
 > aurora, eclipses and satellites — and the weather is only there to support
 > observing. No accounts, no adverts, no tracking, no Google Play Services.
 
-Current version: **13.8.11 (alpha)** · Package `dev.aetheria` · Android 7.0+
+Current version: **13.8.13 (stable)** · Package `dev.aetheria` · Android 7.0+
+
+**Download:** [releases list](https://github.com/aetheria-by/aetheria/releases) — pick a version and download the APK.
 
 ## The app
 
@@ -101,7 +103,7 @@ Three fonts: **Default** (Google Sans Flex), **Spatial** (Space Grotesk) and
 
 ## Install
 
-1. Open the **[releases page](https://github.com/aetheria-by/aetheria/releases)** on your phone, choose a release and download its APK.
+1. Open the **[13.8.13 release](https://github.com/aetheria-by/aetheria/releases/tag/13.8.13)** on your phone and download the file `aetheria-13.8.13.apk`.
 2. Open the downloaded file. If Android asks, allow the browser or the file manager to **install unknown apps**.
 3. Tap **Install**.
 
@@ -211,11 +213,11 @@ Bugs are reported here, not in the original repository.
 
 The code has two parts, under different licences — see the `NOTICE` file in the root:
 
+- **New Aetheria code** (astronomy functions and all modifications):
+  **public domain**. Aetheria asks for no credit for anything.
 - **Original code**: **[CC BY-NC 4.0](LICENSE)** —
   free to use, modify and share for **non-commercial** purposes, as long as
   changes are indicated. The credit to the original author is in Credits, above.
-- **New Aetheria code** (astronomy functions and all modifications):
-  **public domain**. Aetheria asks for no credit for anything.
 
 > There is no owner, no licence to ask for. What was made was made to be used.
 

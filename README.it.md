@@ -10,7 +10,9 @@
 > meteore, aurora, eclissi e satelliti — e il meteo resta solo un supporto per
 > osservare. Senza account, senza pubblicità, senza tracciamento, senza Google Play Services.
 
-Versione attuale: **13.8.11 (alfa)** · Pacchetto `dev.aetheria` · Android 7.0+
+Versione attuale: **13.8.13 (stabile)** · Pacchetto `dev.aetheria` · Android 7.0+
+
+**Scarica:** [elenco delle release](https://github.com/aetheria-by/aetheria/releases) — scegli la versione e scarica l'APK.
 
 ## L'app
 
@@ -101,7 +103,7 @@ Tre caratteri: **Predefinito** (Google Sans Flex), **Spaziale** (Space Grotesk) 
 
 ## Installare
 
-1. Apri la **[pagina delle release](https://github.com/aetheria-by/aetheria/releases)** sul telefono, scegli una versione e scarica il relativo APK.
+1. Apri la **[release 13.8.13](https://github.com/aetheria-by/aetheria/releases/tag/13.8.13)** sul telefono e scarica il file `aetheria-13.8.13.apk`.
 2. Apri il file scaricato. Se Android chiede, consenti al browser o al gestore di file di **installare app sconosciute**.
 3. Tocca **Installa**.
 
@@ -211,12 +213,12 @@ I bug si segnalano qui, non nel repository originale.
 
 Il codice ha due parti, con licenze diverse — vedi il file `NOTICE` nella radice:
 
+- **Codice nuovo di Aetheria** (funzioni di astronomia e tutte le modifiche):
+  **dominio pubblico**. Aetheria non richiede alcun credito per nulla.
 - **Codice originale**: **[CC BY-NC 4.0](LICENSE)** —
   libero da usare, modificare e condividere per fini **non commerciali**, purché
   si indichi che cosa è stato cambiato. Il credito all'autore originale è in
   Crediti, sopra.
-- **Codice nuovo di Aetheria** (funzioni di astronomia e tutte le modifiche):
-  **dominio pubblico**. Aetheria non richiede alcun credito per nulla.
 
 > Non c'è padrone, non c'è licenza da chiedere. Ciò che è stato fatto, è stato fatto per essere usato.
 
