@@ -10,7 +10,7 @@
 > aurora, eclipses and satellites — and the weather is only there to support
 > observing. No accounts, no adverts, no tracking, no Google Play Services.
 
-Current version: **13.8.113** · Package `dev.aetheria` · Android 7.0+
+In continuous development · Package `dev.aetheria` · Android 7.0+
 
 **Download:** [releases list](https://github.com/aetheria-by/aetheria/releases) — pick a version and download the APK.
 

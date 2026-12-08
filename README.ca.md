@@ -9,7 +9,7 @@
 > part superior de la pantalla és el cel — observació, Lluna, Via Làctia,
 > planetes, meteors, aurora, eclipsis i satèl·lits — i el clima només hi és com a suport per a observar. Sense comptes, sense anuncis, sense seguiment, sense Google Play Services.
 
-Versió actual: **13.8.113** · Paquet `dev.aetheria` · Android 7.0+
+En desenvolupament continu · Paquet `dev.aetheria` · Android 7.0+
 
 **Baixa:** [llista de versions](https://github.com/aetheria-by/aetheria/releases) — tria la versió i baixa l'APK.
 

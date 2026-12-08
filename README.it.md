@@ -10,7 +10,7 @@
 > meteore, aurora, eclissi e satelliti — e il meteo resta solo un supporto per
 > osservare. Senza account, senza pubblicità, senza tracciamento, senza Google Play Services.
 
-Versione attuale: **13.8.113** · Pacchetto `dev.aetheria` · Android 7.0+
+In continuo sviluppo · Pacchetto `dev.aetheria` · Android 7.0+
 
 **Scarica:** [elenco delle release](https://github.com/aetheria-by/aetheria/releases) — scegli la versione e scarica l'APK.
 
