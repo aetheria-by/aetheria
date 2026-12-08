@@ -35,7 +35,13 @@ objetos, simulador de campo de visão, diário de observação e os cartões de 
 à observação (nebulosidade, precipitação, visibilidade, qualidade do ar, índice UV,
 sensação térmica, conforto térmico, seeing e nuvens da noite).
 
-## Novidades da 13.8.1
+## Últimas novidades
+
+- **Modo Órbita automático** — ao dar zoom num planeta, a carta passa a ser um mapa de órbita, com a órbita completa e todas as luas do planeta nas distâncias próximas das reais (Júpiter 115, Saturno 274, Urano 29, Netuno 16); a órbita do Sol mostra os planetas, e do mapa solar dá para entrar na órbita de um planeta e voltar
+- **248 fotos reais** — todos os objetos que têm foto real verificável levam foto real na ficha
+- **Modo Translúcido** — em Aparência, o Visual do Card pode ser Preenchido ou Translúcido (ativo por padrão); o efeito vale para toda a interface
+- **Busca ao lado da pílula** — botão com lupa ao lado da barra de navegação, que abre a mesma busca da carta do céu
+- **Melhorias no desempenho e usabilidade**
 
 - **Memória do céu local** — o histórico de seeing, Via Láctea e orvalho daquele lugar, só no aparelho, sem conta nem nuvem
 - **Modo apagão de luz** — vermelho extremo, sem luz branca ou azul, sem notificações não astronômicas, brilho no mínimo
@@ -48,14 +54,6 @@ sensação térmica, conforto térmico, seeing e nuvens da noite).
 - **Lista da noite** — com os alvos escolhidos antes de sair e marcados ao encontrar
 - **Temporizador de adaptação do olho** — 20 a 30 minutos em tela vermelha
 - **Modo Órbita** — ao entrar na órbita de um planeta, a carta do céu passa a ser um mapa de órbita, com as luas 50% menores e nas distâncias próximas das reais
-
-## O que mudou desde a 13.8.1
-
-- **Modo Órbita automático** — ao dar zoom num planeta, a carta passa a ser um mapa de órbita, com a órbita completa e todas as luas do planeta nas distâncias próximas das reais (Júpiter 115, Saturno 274, Urano 29, Netuno 16); a órbita do Sol mostra os planetas, e do mapa solar dá para entrar na órbita de um planeta e voltar
-- **248 fotos reais** — todos os objetos que têm foto real verificável levam foto real na ficha
-- **Modo Translúcido** — em Aparência, o Visual do Card pode ser Preenchido ou Translúcido (ativo por padrão); o efeito vale para toda a interface
-- **Busca ao lado da pílula** — botão com lupa ao lado da barra de navegação, que abre a mesma busca da carta do céu
-- **Melhorias no desempenho e usabilidade**
 
 O código de cada funcionalidade de astronomia, num zip próprio, está em
 [Funcionalidades do Aetheria — códigos](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).

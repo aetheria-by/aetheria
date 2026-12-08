@@ -35,7 +35,13 @@ di campo visivo, diario di osservazione e le schede di supporto all'osservazione
 precipitazioni, visibilità, qualità dell'aria, indice UV, temperatura percepita, comfort
 termico, seeing e nuvole della notte).
 
-## Novità della 13.8.1
+## Ultime novità
+
+- **Modalità Orbita automatica** — ingrandendo su un pianeta, la mappa diventa una mappa dell'orbita, con l'orbita completa e tutte le lune del pianeta a distanze vicine a quelle reali (Giove 115, Saturno 274, Urano 29, Nettuno 16); l'orbita del Sole mostra i pianeti, e dalla mappa solare si può entrare nell'orbita di un pianeta e tornare indietro
+- **248 foto reali** — tutti gli oggetti che hanno una foto reale verificabile hanno una foto reale nella scheda
+- **Modalità Traslucida** — in Aspetto, l'Aspetto della scheda può essere Pieno o Traslucido (attivo per impostazione predefinita); l'effetto vale per tutta l'interfaccia
+- **Ricerca accanto alla pillola** — pulsante con lente d'ingrandimento accanto alla barra di navigazione, che apre la stessa ricerca della mappa del cielo
+- **Miglioramenti delle prestazioni e dell'usabilità**
 
 - **Memoria del cielo locale** — lo storico di seeing, Via Lattea e rugiada di quel luogo, solo sul dispositivo, senza account né cloud
 - **Modalità blackout** — rosso estremo, senza luce bianca o blu, senza notifiche non astronomiche, luminosità al minimo
@@ -48,14 +54,6 @@ termico, seeing e nuvole della notte).
 - **Lista della notte** — con i bersagli scelti prima di uscire e segnati man mano che li si trova
 - **Timer di adattamento dell'occhio** — da 20 a 30 minuti su schermo rosso
 - **Modalità Orbita** — entrando nell'orbita di un pianeta, la mappa del cielo diventa una mappa dell'orbita, con le lune del 50% più piccole e a distanze vicine a quelle reali
-
-## Cosa è cambiato dalla 13.8.1
-
-- **Modalità Orbita automatica** — ingrandendo su un pianeta, la mappa diventa una mappa dell'orbita, con l'orbita completa e tutte le lune del pianeta a distanze vicine a quelle reali (Giove 115, Saturno 274, Urano 29, Nettuno 16); l'orbita del Sole mostra i pianeti, e dalla mappa solare si può entrare nell'orbita di un pianeta e tornare indietro
-- **248 foto reali** — tutti gli oggetti che hanno una foto reale verificabile hanno una foto reale nella scheda
-- **Modalità Traslucida** — in Aspetto, l'Aspetto della scheda può essere Pieno o Traslucido (attivo per impostazione predefinita); l'effetto vale per tutta l'interfaccia
-- **Ricerca accanto alla pillola** — pulsante con lente d'ingrandimento accanto alla barra di navigazione, che apre la stessa ricerca della mappa del cielo
-- **Miglioramenti delle prestazioni e dell'usabilità**
 
 Il codice di ogni funzione di astronomia, in un proprio zip, si trova in
 [Funzionalità di Aetheria — codici](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).

@@ -34,7 +34,13 @@ weather, eclipses, satellites, bright comets, Messier catalogue, object search, 
 simulator, observation diary and the observation-support cards (cloud cover, precipitation,
 visibility, air quality, UV index, feels-like temperature, thermal comfort, seeing and night clouds).
 
-## What's new in 13.8.1
+## Latest news
+
+- **Automatic Orbit Mode** — zooming into a planet turns the chart into an orbit map, with the complete orbit and all of the planet's moons at distances close to the real ones (Jupiter 115, Saturn 274, Uranus 29, Neptune 16); the Sun's orbit shows the planets, and from the solar map you can enter a planet's orbit and come back
+- **248 real photos** — every object with a verifiable real photo has a real photo on its card
+- **Translucent Mode** — in Appearance, the Card Look can be Filled or Translucent (on by default); the effect applies to the whole interface
+- **Search next to the pill** — a button with a magnifier next to the navigation bar, which opens the same search as the sky chart
+- **Performance and usability improvements**
 
 - **Local sky memory** — the history of seeing, the Milky Way and dew for that place, only on the device, with no account and no cloud
 - **Blackout mode** — extreme red, no white or blue light, no non-astronomy notifications, brightness at minimum
@@ -47,14 +53,6 @@ visibility, air quality, UV index, feels-like temperature, thermal comfort, seei
 - **Night list** — with the targets chosen before going out, marked as you find them
 - **Eye adaptation timer** — 20 to 30 minutes on a red screen
 - **Orbit Mode** — when entering a planet's orbit, the sky chart becomes an orbit map, with the moons 50% smaller and at distances close to the real ones
-
-## What changed since 13.8.1
-
-- **Automatic Orbit Mode** — zooming into a planet turns the chart into an orbit map, with the complete orbit and all of the planet's moons at distances close to the real ones (Jupiter 115, Saturn 274, Uranus 29, Neptune 16); the Sun's orbit shows the planets, and from the solar map you can enter a planet's orbit and come back
-- **248 real photos** — every object with a verifiable real photo has a real photo on its card
-- **Translucent Mode** — in Appearance, the Card Look can be Filled or Translucent (on by default); the effect applies to the whole interface
-- **Search next to the pill** — a button with a magnifier next to the navigation bar, which opens the same search as the sky chart
-- **Performance and usability improvements**
 
 The code for each astronomy feature, in its own zip, is at
 [Aetheria features — code](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).

@@ -34,7 +34,13 @@ d'objectes, simulador de camp de visió, diari d'observació i les targetes de s
 l'observació (nuvolositat, precipitació, visibilitat, qualitat de l'aire, índex UV, sensació
 tèrmica, confort tèrmic, seeing i núvols de la nit).
 
-## Novetats de la 13.8.1
+## Últimes novetats
+
+- **Mode Òrbita automàtic** — en fer zoom en un planeta, el mapa passa a ser un mapa d'òrbita, amb l'òrbita completa i totes les llunes del planeta a distàncies properes a les reals (Júpiter 115, Saturn 274, Urà 29, Neptú 16); l'òrbita del Sol mostra els planetes, i des del mapa solar es pot entrar a l'òrbita d'un planeta i tornar
+- **248 fotos reals** — tots els objectes que tenen una foto real verificable tenen una foto real a la fitxa
+- **Mode Translúcid** — a Aparença, l'Aspecte de la targeta pot ser Ple o Translúcid (actiu per defecte); l'efecte val per a tota la interfície
+- **Cerca al costat de la píndola** — botó amb lupa al costat de la barra de navegació, que obre la mateixa cerca del mapa del cel
+- **Millores de rendiment i usabilitat**
 
 - **Memòria del cel local** — l'historial de seeing, Via Làctia i rosada d'aquell lloc, només a l'aparell, sense compte ni núvol
 - **Mode apagada de llum** — vermell extrem, sense llum blanca ni blava, sense notificacions no astronòmiques, brillantor al mínim
@@ -47,14 +53,6 @@ tèrmica, confort tèrmic, seeing i núvols de la nit).
 - **Llista de la nit** — amb els objectius triats abans de sortir i marcats a mesura que es troben
 - **Temporitzador d'adaptació de l'ull** — de 20 a 30 minuts en pantalla vermella
 - **Mode Òrbita** — en entrar a l'òrbita d'un planeta, el mapa del cel passa a ser un mapa d'òrbita, amb les llunes un 50% més petites i a distàncies properes a les reals
-
-## Què ha canviat des de la 13.8.1
-
-- **Mode Òrbita automàtic** — en fer zoom en un planeta, el mapa passa a ser un mapa d'òrbita, amb l'òrbita completa i totes les llunes del planeta a distàncies properes a les reals (Júpiter 115, Saturn 274, Urà 29, Neptú 16); l'òrbita del Sol mostra els planetes, i des del mapa solar es pot entrar a l'òrbita d'un planeta i tornar
-- **248 fotos reals** — tots els objectes que tenen una foto real verificable tenen una foto real a la fitxa
-- **Mode Translúcid** — a Aparença, l'Aspecte de la targeta pot ser Ple o Translúcid (actiu per defecte); l'efecte val per a tota la interfície
-- **Cerca al costat de la píndola** — botó amb lupa al costat de la barra de navegació, que obre la mateixa cerca del mapa del cel
-- **Millores de rendiment i usabilitat**
 
 El codi de cada funcionalitat d'astronomia, en un zip propi, és a
 [Funcionalitats d'Aetheria — codis](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).
