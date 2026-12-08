@@ -1,5 +1,3 @@
-Previsione di lancio entro 48 ore, limite 9 dicembre 2026.
-
 Novità della 13.8.1:
 - Memoria del cielo locale, solo sul dispositivo, con la cronologia di seeing, Via Lattea e rugiada di quel luogo
 - Modalità blackout di luce, rosso estremo, senza luce bianca o blu, senza notifiche non astronomiche, luminosità al minimo

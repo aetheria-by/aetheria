@@ -1,5 +1,3 @@
-Previsió de llançament en un màxim de 48 h, límit 9 de desembre de 2026.
-
 Novetats de la 13.8.1:
 - Memòria del cel local, només al dispositiu, amb l'historial de seeing, Via Làctia i rosada d'aquell lloc
 - Mode apagada de llum, vermell extrem, sense llum blanca ni blava, sense notificacions no astronòmiques, brillantor al mínim

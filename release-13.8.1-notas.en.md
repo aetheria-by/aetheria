@@ -1,5 +1,3 @@
-Launch expected within 48 hours, deadline 9 December 2026.
-
 New in 13.8.1:
 - Local sky memory, on the device only, with the history of seeing, Milky Way and dew for that place
 - Light blackout mode, extreme red, no white or blue light, no non-astronomical notifications, brightness at minimum
