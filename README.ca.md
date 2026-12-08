@@ -9,7 +9,7 @@
 > part superior de la pantalla és el cel — observació, Lluna, Via Làctia,
 > planetes, meteors, aurora, eclipsis i satèl·lits — i el clima només hi és com a suport per a observar. Sense comptes, sense anuncis, sense seguiment, sense Google Play Services.
 
-Versió actual: **13.8.13 (estable)** · Paquet `dev.aetheria` · Android 7.0+
+Versió actual: **13.8.1 (estable)** · Paquet `dev.aetheria` · Android 7.0+
 
 **Baixa:** [llista de versions](https://github.com/aetheria-by/aetheria/releases) — tria la versió i baixa l'APK.
 
@@ -34,6 +34,20 @@ d'objectes, simulador de camp de visió, diari d'observació i les targetes de s
 l'observació (nuvolositat, precipitació, visibilitat, qualitat de l'aire, índex UV, sensació
 tèrmica, confort tèrmic, seeing i núvols de la nit).
 
+## Novetats de la 13.8.1
+
+- **Memòria del cel local** — l'historial de seeing, Via Làctia i rosada d'aquell lloc, només a l'aparell, sense compte ni núvol
+- **Mode apagada de llum** — vermell extrem, sense llum blanca ni blava, sense notificacions no astronòmiques, brillantor al mínim
+- **El que no veuré** — diu honestament el que no es podrà veure avui i el motiu
+- **Registre de "gairebé" al diari** — gairebé, però es va ennuvolar; va aparèixer 3 minuts i va desaparèixer; només amb el canto de l'ull
+- **Apuntador amb para i respira** — de 15 a 20 segons de pantalla gairebé negra, només amb el nom i l'altura
+- **Calendari invertit** — mostra les pitjors nits del mes
+- **Exportar el diari a un fitxer local** — amb textos, àudios i fotos, i importar-lo de nou, sense núvol ni compte
+- **Finestra de foscor total de la nit** — amb compte enrere
+- **Llista de la nit** — amb els objectius triats abans de sortir i marcats a mesura que es troben
+- **Temporitzador d'adaptació de l'ull** — de 20 a 30 minuts en pantalla vermella
+- **Mode Òrbita** — en entrar a l'òrbita d'un planeta, el mapa del cel passa a ser un mapa d'òrbita, amb les llunes un 50% més petites i a distàncies properes a les reals
+
 ## Funcions d'astronomia
 
 - **Nit astronòmica** — primera i darrera llum calculades per l'elevació del Sol (−18°), no per horaris fixos
@@ -43,17 +57,17 @@ tèrmica, confort tèrmic, seeing i núvols de la nit).
 - **Pluges de meteors** — 17 pluges (IMO 2026), pic, ZHR, radiant, cos parental i la Lluna la nit del pic
 - **Aurora i clima espacial** — índex Kp en temps real i previsió de 3 dies (NOAA SWPC)
 - **Eclipsis** — 24 esdeveniments 2026–2030 (Espenak/NASA), amb visibilitat al Brasil
-- **Apuntador del cel** — guiat: el millor objectiu visible ara lidera, amb la instrucció directa («Apunta el mòbil cap a NNO 329°, 88° per sobre de l'horitzó») i una fletxa en directe que indica cap on girar i quant pujar o baixar; a sota queda la llista del que hi ha en la direcció cap on apunta el mòbil (planetes, Lluna, nucli de la Via Làctia, objectes de Messier i constel·lacions), amb direcció, altura, millor hora per a una foto, equip necessari i consells de foto
-- **Mapa complet del cel** — carta celeste dibuixada i en directe, només línies fines que uneixen les estrelles i rètols, sense figures ni foto de fons; estrelles, constel·lacions, objectes de Messier, planetes, Lluna i nucli de la Via Làctia, amb −1 h / ara / +1 h
+- **Apuntador del cel** — guiat: el millor objectiu visible ara lidera, amb la instrucció directa («Apunta el mòbil cap a NNO 329°, 88° per sobre de l'horitzó») i una fletxa en directe que indica cap on girar i quant pujar o baixar; a sota queda la llista del que hi ha en la direcció cap on apunta el mòbil (planetes, Lluna, nucli de la Via Làctia, objectes de Messier i constel·lacions), amb direcció, altura, millor hora per a una foto, equip necessari i consells de foto; també funciona amb la càmera: l'objectiu apareix sobre la imatge real del cel. Per als objectius difícils, el mode "para i respira" fa una pausa de 15 a 20 segons en pantalla gairebé negra, només amb el nom i l'altura
+- **Mapa complet del cel** — carta celeste dibuixada i en directe, només línies fines que uneixen les estrelles i rètols, sense figures ni foto de fons; estrelles, constel·lacions, objectes de Messier, planetes, Lluna i nucli de la Via Làctia, amb −1 h / ara / +1 h; Lluna i Sol més grans; i el Mode Òrbita: en entrar a l'òrbita d'un planeta, la carta passa a ser un mapa d'òrbita, amb les llunes a distàncies properes a les reals
 - **Calendari d'esdeveniments astronòmics** — eclipsis, pluges de meteors, oposicions i conjuncions de planetes, elongacions de Mercuri i Venus i passos de la ISS en un sol lloc, amb recordatoris
-- **Cometes brillants** — quan hi ha un cometa visible, on és, magnitud i millor hora (elements orbitals del JPL Small-Body Database)
-- **Catàleg Messier complet** — els 110 objectes amb cerca i filtre per tipus (nebulosa, cúmul, galàxia), magnitud, mida, constel·lació i millor època; tocar un objecte porta a l'apuntador guiat d'ell
+- **Cometes brillants** — els cometes febles també apareixen a la cerca, marcats com només de telescopi, amb magnitud; quan hi ha un cometa visible, on és, magnitud i millor hora (elements orbitals del JPL Small-Body Database)
+- **Catàleg Messier complet** — els 110 objectes amb cerca i filtre per tipus (nebulosa, cúmul, galàxia), magnitud, mida, constel·lació i millor època; les galàxies mostren el tipus: espiral, espiral barrada, el·líptica, lenticular, irregular; tocar un objecte porta a l'apuntador guiat d'ell
 - **Cerca d'objectes** — cercar qualsevol estrella, planeta, objecte de Messier o constel·lació i anar-hi directament, a l'apuntador guiat o al mapa del cel
-- **Simulador de camp de visió** — distància focal i obertura del telescopi i sensor de la càmera, per veure l'enquadrament de cada objectiu i planificar la foto
+- **Simulador de camp de visió** — distància focal i obertura del telescopi i sensor de la càmera, per veure l'enquadrament de cada objectiu i planificar la foto; amb una explicació curta i un exemple d'ús
 - **ISS en directe al mapa** — posició de l'estació en temps real al mapa, amb la trajectòria, la línia dia/nit i els pròxims passos
 - **Núvols hora a hora de la nit** — gràfic de la nuvolositat al llarg de la nit astronòmica, per planificar la sortida
 - **Sortida i posta de la Lluna** — hores de la sortida i de la posta de la Lluna i el percentatge il·luminat, junt amb el calendari lunar
-- **Diari d'observació** — registrar el que s'ha vist, amb data, lloc i notes, guardat només a l'aparell, sense compte ni núvol
+- **Diari d'observació** — registrar el que s'ha vist, amb data, lloc i notes, guardat només a l'aparell, sense compte ni núvol; amb registre "gairebé" (gairebé, però es va ennuvolar) i exportació i importació del diari en un fitxer local
 - **Previsió del seeing** — estabilitat de l'aire per a astrofotografia aquesta nit, a partir de nuvolositat, vent i humitat
 - **Passos de satèl·lits** — ISS, Tiangong i Hubble, amb hora, direcció i elevació (TLE de CelesTrak)
 - **Planificador de fotos** — millor nit i hora en els pròxims 30 dies per a la Via Làctia, la Lluna o un planeta
@@ -102,7 +116,7 @@ Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Gr
 
 ## Instal·lació
 
-1. Obre la **[versió 13.8.13](https://github.com/aetheria-by/aetheria/releases/tag/13.8.13)** al mòbil i baixa el fitxer `aetheria-13.8.13.apk`.
+1. Obre la **[versió 13.8.1](https://github.com/aetheria-by/aetheria/releases/tag/13.8.1)** al mòbil i baixa el fitxer `app-release.apk`.
 2. Obre el fitxer baixat. Si l'Android et pregunta, permet que el navegador o el gestor de fitxers **instal·li aplicacions desconegudes**.
 3. Toca **Instal·la**.
 
