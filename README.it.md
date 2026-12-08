@@ -10,7 +10,7 @@
 > meteore, aurora, eclissi e satelliti — e il meteo resta solo un supporto per
 > osservare. Senza account, senza pubblicità, senza tracciamento, senza Google Play Services.
 
-Versione attuale: **13.8.1 (stabile)** · Pacchetto `dev.aetheria` · Android 7.0+
+Versione attuale: **13.8.113** · Pacchetto `dev.aetheria` · Android 7.0+
 
 **Scarica:** [elenco delle release](https://github.com/aetheria-by/aetheria/releases) — scegli la versione e scarica l'APK.
 
@@ -48,6 +48,17 @@ termico, seeing e nuvole della notte).
 - **Lista della notte** — con i bersagli scelti prima di uscire e segnati man mano che li si trova
 - **Timer di adattamento dell'occhio** — da 20 a 30 minuti su schermo rosso
 - **Modalità Orbita** — entrando nell'orbita di un pianeta, la mappa del cielo diventa una mappa dell'orbita, con le lune del 50% più piccole e a distanze vicine a quelle reali
+
+## Cosa è cambiato dalla 13.8.1
+
+- **Modalità Orbita automatica** — ingrandendo su un pianeta, la mappa diventa una mappa dell'orbita, con l'orbita completa e tutte le lune del pianeta a distanze vicine a quelle reali (Giove 115, Saturno 274, Urano 29, Nettuno 16); l'orbita del Sole mostra i pianeti, e dalla mappa solare si può entrare nell'orbita di un pianeta e tornare indietro
+- **248 foto reali** — tutti gli oggetti che hanno una foto reale verificabile hanno una foto reale nella scheda
+- **Modalità Traslucida** — in Aspetto, l'Aspetto della scheda può essere Pieno o Traslucido (attivo per impostazione predefinita); l'effetto vale per tutta l'interfaccia
+- **Ricerca accanto alla pillola** — pulsante con lente d'ingrandimento accanto alla barra di navigazione, che apre la stessa ricerca della mappa del cielo
+- **Miglioramenti delle prestazioni e dell'usabilità**
+
+Il codice di ogni funzione di astronomia, in un proprio zip, si trova in
+[Funzionalità di Aetheria — codici](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).
 
 ## Funzioni di astronomia
 
@@ -101,7 +112,7 @@ schermata, con impostazioni, spiegazione del funzionamento e pulsante di prova.
 Aspetto moderno e professionale, con i componenti del
 Material 3 Expressive: tema Sistema / Chiaro / Scuro, Nero OLED, colori dallo sfondo
 (Material You) o personalizzati, angoli arrotondati, schede piene.
-Tre caratteri: **Predefinito** (Google Sans Flex), **Spaziale** (Space Grotesk) e **Dislessia** (OpenDyslexic, con maggiore spaziatura tra lettere e righe).
+Tre caratteri: **Predefinito** (Google Sans Flex), **Spaziale** (Space Grotesk) e **Dislessia** (OpenDyslexic, con maggiore spaziatura tra lettere e righe). In Aspetto, l'**Aspetto della scheda** può essere Pieno o Traslucido.
 
 ## Privacy
 
@@ -117,7 +128,7 @@ Tre caratteri: **Predefinito** (Google Sans Flex), **Spaziale** (Space Grotesk) 
 
 ## Installare
 
-1. Apri la **[release 13.8.1](https://github.com/aetheria-by/aetheria/releases/tag/13.8.1)** sul telefono e scarica il file `app-release.apk`.
+1. Apri l'**[elenco delle release](https://github.com/aetheria-by/aetheria/releases)** sul telefono, scegli la versione e scarica il file `app-release.apk`.
 2. Apri il file scaricato. Se Android chiede, consenti al browser o al gestore di file di **installare app sconosciute**.
 3. Tocca **Installa**.
 
@@ -228,7 +239,7 @@ I bug si segnalano qui, non nel repository originale.
 Il codice ha due parti, con licenze diverse — vedi il file `NOTICE` nella radice:
 
 - **Codice nuovo di Aetheria** (funzioni di astronomia e tutte le modifiche):
-  **dominio pubblico**. Aetheria non richiede alcun credito per nulla.
+  libero da usare, modificare e condividere per fini **non commerciali**. Aetheria non richiede alcun credito per nulla.
 - **Codice originale**: **[CC BY-NC 4.0](LICENSE)** —
   libero da usare, modificare e condividere per fini **non commerciali**, purché
   si indichi che cosa è stato cambiato. Il credito all'autore originale è in

@@ -9,7 +9,7 @@
 > part superior de la pantalla és el cel — observació, Lluna, Via Làctia,
 > planetes, meteors, aurora, eclipsis i satèl·lits — i el clima només hi és com a suport per a observar. Sense comptes, sense anuncis, sense seguiment, sense Google Play Services.
 
-Versió actual: **13.8.1 (estable)** · Paquet `dev.aetheria` · Android 7.0+
+Versió actual: **13.8.113** · Paquet `dev.aetheria` · Android 7.0+
 
 **Baixa:** [llista de versions](https://github.com/aetheria-by/aetheria/releases) — tria la versió i baixa l'APK.
 
@@ -47,6 +47,17 @@ tèrmica, confort tèrmic, seeing i núvols de la nit).
 - **Llista de la nit** — amb els objectius triats abans de sortir i marcats a mesura que es troben
 - **Temporitzador d'adaptació de l'ull** — de 20 a 30 minuts en pantalla vermella
 - **Mode Òrbita** — en entrar a l'òrbita d'un planeta, el mapa del cel passa a ser un mapa d'òrbita, amb les llunes un 50% més petites i a distàncies properes a les reals
+
+## Què ha canviat des de la 13.8.1
+
+- **Mode Òrbita automàtic** — en fer zoom en un planeta, el mapa passa a ser un mapa d'òrbita, amb l'òrbita completa i totes les llunes del planeta a distàncies properes a les reals (Júpiter 115, Saturn 274, Urà 29, Neptú 16); l'òrbita del Sol mostra els planetes, i des del mapa solar es pot entrar a l'òrbita d'un planeta i tornar
+- **248 fotos reals** — tots els objectes que tenen una foto real verificable tenen una foto real a la fitxa
+- **Mode Translúcid** — a Aparença, l'Aspecte de la targeta pot ser Ple o Translúcid (actiu per defecte); l'efecte val per a tota la interfície
+- **Cerca al costat de la píndola** — botó amb lupa al costat de la barra de navegació, que obre la mateixa cerca del mapa del cel
+- **Millores de rendiment i usabilitat**
+
+El codi de cada funcionalitat d'astronomia, en un zip propi, és a
+[Funcionalitats d'Aetheria — codis](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).
 
 ## Funcions d'astronomia
 
@@ -100,7 +111,7 @@ pantalla, amb configuració, explicació del funcionament i botó de prova.
 Aparença moderna i professional, amb els components del
 Material 3 Expressive: tema Sistema / Clar / Fosc, Negre OLED, colors del fons
 (Material You) o personalitzats, cantonades arrodonides, targetes plenes.
-Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Grotesk) i **Dislèxia** (OpenDyslexic, amb més espai entre lletres i línies).
+Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Grotesk) i **Dislèxia** (OpenDyslexic, amb més espai entre lletres i línies). A Aparença, l'**Aspecte de la targeta** pot ser Ple o Translúcid.
 
 ## Privacitat
 
@@ -116,7 +127,7 @@ Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Gr
 
 ## Instal·lació
 
-1. Obre la **[versió 13.8.1](https://github.com/aetheria-by/aetheria/releases/tag/13.8.1)** al mòbil i baixa el fitxer `app-release.apk`.
+1. Obre la **[llista de versions](https://github.com/aetheria-by/aetheria/releases)** al mòbil, tria la versió i baixa el fitxer `app-release.apk`.
 2. Obre el fitxer baixat. Si l'Android et pregunta, permet que el navegador o el gestor de fitxers **instal·li aplicacions desconegudes**.
 3. Toca **Instal·la**.
 
@@ -224,7 +235,7 @@ Els errors s'informen aquí, no al repositori original.
 El codi té dues parts, amb llicències diferents — vegeu el fitxer `NOTICE` a l'arrel:
 
 - **Codi nou d'Aetheria** (funcions d'astronomia i totes les modificacions):
-  **domini públic**. Aetheria no exigeix cap crèdit per res.
+  lliure per utilitzar, modificar i compartir per a fins **no comercials**. Aetheria no exigeix cap crèdit per res.
 - **Codi original**: **[CC BY-NC 4.0](LICENSE)** —
   lliure per utilitzar, modificar i compartir per a fins **no comercials**, sempre que
   es digui què s'ha canviat. El crèdit a l'autor original és a Crèdits, a dalt.
