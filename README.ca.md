@@ -34,54 +34,46 @@ d'objectes, simulador de camp de visió, diari d'observació i les targetes de s
 l'observació (nuvolositat, precipitació, visibilitat, qualitat de l'aire, índex UV, sensació
 tèrmica, confort tèrmic, seeing i núvols de la nit).
 
-## Últimes novetats
-
-- **Mode Òrbita automàtic** — en fer zoom en un planeta, el mapa passa a ser un mapa d'òrbita, amb l'òrbita completa i totes les llunes del planeta a distàncies properes a les reals (Júpiter 115, Saturn 274, Urà 29, Neptú 16); l'òrbita del Sol mostra els planetes, i des del mapa solar es pot entrar a l'òrbita d'un planeta i tornar
-- **248 fotos reals** — tots els objectes que tenen una foto real verificable tenen una foto real a la fitxa
-- **Mode Translúcid** — a Aparença, l'Aspecte de la targeta pot ser Ple o Translúcid (actiu per defecte); l'efecte val per a tota la interfície
-- **Cerca al costat de la píndola** — botó amb lupa al costat de la barra de navegació, que obre la mateixa cerca del mapa del cel
-- **Millores de rendiment i usabilitat**
-
-- **Memòria del cel local** — l'historial de seeing, Via Làctia i rosada d'aquell lloc, només a l'aparell, sense compte ni núvol
-- **Mode apagada de llum** — vermell extrem, sense llum blanca ni blava, sense notificacions no astronòmiques, brillantor al mínim
-- **El que no veuré** — diu honestament el que no es podrà veure avui i el motiu
-- **Registre de "gairebé" al diari** — gairebé, però es va ennuvolar; va aparèixer 3 minuts i va desaparèixer; només amb el canto de l'ull
-- **Apuntador amb para i respira** — de 15 a 20 segons de pantalla gairebé negra, només amb el nom i l'altura
-- **Calendari invertit** — mostra les pitjors nits del mes
-- **Exportar el diari a un fitxer local** — amb textos, àudios i fotos, i importar-lo de nou, sense núvol ni compte
-- **Finestra de foscor total de la nit** — amb compte enrere
-- **Llista de la nit** — amb els objectius triats abans de sortir i marcats a mesura que es troben
-- **Temporitzador d'adaptació de l'ull** — de 20 a 30 minuts en pantalla vermella
-- **Mode Òrbita** — en entrar a l'òrbita d'un planeta, el mapa del cel passa a ser un mapa d'òrbita, amb les llunes un 50% més petites i a distàncies properes a les reals
+## Funcionalitats
 
 El codi de cada funcionalitat d'astronomia, en un zip propi, és a
 [Funcionalitats d'Aetheria — codis](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).
 
-## Funcions d'astronomia
-
-- **Nit astronòmica** — primera i darrera llum calculades per l'elevació del Sol (−18°), no per horaris fixos
-- **Hora daurada i hora blava** — per l'elevació del Sol
-- **Finestra de la Via Làctia** — quan el nucli galàctic és per sobre de l'horitzó durant la nit astronòmica
-- **Planetes visibles** — de Mercuri a Saturn, per elements keplerians (JPL), amb altura, direcció, magnitud, sortida i posta
-- **Pluges de meteors** — 17 pluges (IMO 2026), pic, ZHR, radiant, cos parental i la Lluna la nit del pic
-- **Aurora i clima espacial** — índex Kp en temps real i previsió de 3 dies (NOAA SWPC)
-- **Eclipsis** — 24 esdeveniments 2026–2030 (Espenak/NASA), amb visibilitat al Brasil
+- **Mapa complet del cel i Mode Òrbita** — carta celeste dibuixada i en directe, només línies fines que uneixen les estrelles i rètols, sense figures ni foto de fons; estrelles, constel·lacions, objectes de Messier, planetes, Lluna i nucli de la Via Làctia, amb −1 h / ara / +1 h; Lluna i Sol més grans; i el Mode Òrbita automàtic: en fer zoom en un planeta, el mapa passa a ser un mapa d'òrbita, amb l'òrbita completa i totes les llunes del planeta a distàncies properes a les reals (Júpiter 115, Saturn 274, Urà 29, Neptú 16); l'òrbita del Sol mostra els planetes, i des del mapa solar es pot entrar a l'òrbita d'un planeta i tornar
 - **Apuntador del cel** — guiat: el millor objectiu visible ara lidera, amb la instrucció directa («Apunta el mòbil cap a NNO 329°, 88° per sobre de l'horitzó») i una fletxa en directe que indica cap on girar i quant pujar o baixar; a sota queda la llista del que hi ha en la direcció cap on apunta el mòbil (planetes, Lluna, nucli de la Via Làctia, objectes de Messier i constel·lacions), amb direcció, altura, millor hora per a una foto, equip necessari i consells de foto; també funciona amb la càmera: l'objectiu apareix sobre la imatge real del cel. Per als objectius difícils, el mode "para i respira" fa una pausa de 15 a 20 segons en pantalla gairebé negra, només amb el nom i l'altura
-- **Mapa complet del cel** — carta celeste dibuixada i en directe, només línies fines que uneixen les estrelles i rètols, sense figures ni foto de fons; estrelles, constel·lacions, objectes de Messier, planetes, Lluna i nucli de la Via Làctia, amb −1 h / ara / +1 h; Lluna i Sol més grans; i el Mode Òrbita: en entrar a l'òrbita d'un planeta, la carta passa a ser un mapa d'òrbita, amb les llunes a distàncies properes a les reals
+- **Cerca d'objectes** — cercar qualsevol estrella, planeta, objecte de Messier o constel·lació i anar-hi directament, a l'apuntador guiat o al mapa del cel; botó amb lupa al costat de la barra de navegació, que obre la mateixa cerca del mapa del cel
+- **Planetes visibles** — de Mercuri a Saturn, per elements keplerians (JPL), amb altura, direcció, magnitud, sortida i posta
 - **Calendari d'esdeveniments astronòmics** — eclipsis, pluges de meteors, oposicions i conjuncions de planetes, elongacions de Mercuri i Venus i passos de la ISS en un sol lloc, amb recordatoris
-- **Cometes brillants** — els cometes febles també apareixen a la cerca, marcats com només de telescopi, amb magnitud; quan hi ha un cometa visible, on és, magnitud i millor hora (elements orbitals del JPL Small-Body Database)
 - **Catàleg Messier complet** — els 110 objectes amb cerca i filtre per tipus (nebulosa, cúmul, galàxia), magnitud, mida, constel·lació i millor època; les galàxies mostren el tipus: espiral, espiral barrada, el·líptica, lenticular, irregular; tocar un objecte porta a l'apuntador guiat d'ell
-- **Cerca d'objectes** — cercar qualsevol estrella, planeta, objecte de Messier o constel·lació i anar-hi directament, a l'apuntador guiat o al mapa del cel
-- **Simulador de camp de visió** — distància focal i obertura del telescopi i sensor de la càmera, per veure l'enquadrament de cada objectiu i planificar la foto; amb una explicació curta i un exemple d'ús
+- **248 fotos reals** — tots els objectes que tenen una foto real verificable tenen una foto real a la fitxa
+- **Pluges de meteors** — 17 pluges (IMO 2026), pic, ZHR, radiant, cos parental i la Lluna la nit del pic
+- **Eclipsis** — 24 esdeveniments 2026–2030 (Espenak/NASA), amb visibilitat al Brasil
+- **Cometes brillants** — els cometes febles també apareixen a la cerca, marcats com només de telescopi, amb magnitud; quan hi ha un cometa visible, on és, magnitud i millor hora (elements orbitals del JPL Small-Body Database)
+- **Finestra de la Via Làctia** — quan el nucli galàctic és per sobre de l'horitzó durant la nit astronòmica
+- **Nit astronòmica** — primera i darrera llum calculades per l'elevació del Sol (−18°), no per horaris fixos
 - **ISS en directe al mapa** — posició de l'estació en temps real al mapa, amb la trajectòria, la línia dia/nit i els pròxims passos
-- **Núvols hora a hora de la nit** — gràfic de la nuvolositat al llarg de la nit astronòmica, per planificar la sortida
-- **Sortida i posta de la Lluna** — hores de la sortida i de la posta de la Lluna i el percentatge il·luminat, junt amb el calendari lunar
-- **Diari d'observació** — registrar el que s'ha vist, amb data, lloc i notes, guardat només a l'aparell, sense compte ni núvol; amb registre "gairebé" (gairebé, però es va ennuvolar) i exportació i importació del diari en un fitxer local
-- **Previsió del seeing** — estabilitat de l'aire per a astrofotografia aquesta nit, a partir de nuvolositat, vent i humitat
 - **Passos de satèl·lits** — ISS, Tiangong i Hubble, amb hora, direcció i elevació (TLE de CelesTrak)
+- **Aurora i clima espacial** — índex Kp en temps real i previsió de 3 dies (NOAA SWPC)
+- **Diari d'observació** — registrar el que s'ha vist, amb data, lloc i notes, guardat només a l'aparell, sense compte ni núvol; amb registre "gairebé" (gairebé, però es va ennuvolar; va aparèixer 3 minuts i va desaparèixer; només amb el canto de l'ull) i exportació i importació del diari en un fitxer local, amb textos, àudios i fotos
+- **Llista de la nit** — amb els objectius triats abans de sortir i marcats a mesura que es troben
+- **Memòria del cel local** — l'historial de seeing, Via Làctia i rosada d'aquell lloc, només a l'aparell, sense compte ni núvol
+- **Simulador de camp de visió** — distància focal i obertura del telescopi i sensor de la càmera, per veure l'enquadrament de cada objectiu i planificar la foto; amb una explicació curta i un exemple d'ús
 - **Planificador de fotos** — millor nit i hora en els pròxims 30 dies per a la Via Làctia, la Lluna o un planeta
-- **Alerta de rosada** — avisa quan la rosada pot entelar la lent
+- **Previsió del seeing** — estabilitat de l'aire per a astrofotografia aquesta nit, a partir de nuvolositat, vent i humitat
+- **Sortida i posta de la Lluna** — hores de la sortida i de la posta de la Lluna i el percentatge il·luminat, junt amb el calendari lunar
+- **Hora daurada i hora blava** — per l'elevació del Sol
+- **Núvols hora a hora de la nit** — gràfic de la nuvolositat al llarg de la nit astronòmica, per planificar la sortida
+- **Finestra de foscor total de la nit** — amb compte enrere
+- **El que no veuré** — diu honestament el que no es podrà veure avui i el motiu
+- **Temporitzador d'adaptació de l'ull** — de 20 a 30 minuts en pantalla vermella
+- **Mode apagada de llum** — vermell extrem, sense llum blanca ni blava, sense notificacions no astronòmiques, brillantor al mínim
 - **Mode nocturn vermell** — preserva la visió nocturna
+- **Mode Translúcid** — a Aparença, l'Aspecte de la targeta pot ser Ple o Translúcid (actiu per defecte); l'efecte val per a tota la interfície
+- **Calendari invertit** — mostra les pitjors nits del mes
+- **Alerta de rosada** — avisa quan la rosada pot entelar la lent
+- **Millores de rendiment i usabilitat**
+
+**Total: 33 funcionalitats.**
 
 ## Ginys
 

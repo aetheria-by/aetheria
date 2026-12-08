@@ -35,54 +35,46 @@ di campo visivo, diario di osservazione e le schede di supporto all'osservazione
 precipitazioni, visibilità, qualità dell'aria, indice UV, temperatura percepita, comfort
 termico, seeing e nuvole della notte).
 
-## Ultime novità
-
-- **Modalità Orbita automatica** — ingrandendo su un pianeta, la mappa diventa una mappa dell'orbita, con l'orbita completa e tutte le lune del pianeta a distanze vicine a quelle reali (Giove 115, Saturno 274, Urano 29, Nettuno 16); l'orbita del Sole mostra i pianeti, e dalla mappa solare si può entrare nell'orbita di un pianeta e tornare indietro
-- **248 foto reali** — tutti gli oggetti che hanno una foto reale verificabile hanno una foto reale nella scheda
-- **Modalità Traslucida** — in Aspetto, l'Aspetto della scheda può essere Pieno o Traslucido (attivo per impostazione predefinita); l'effetto vale per tutta l'interfaccia
-- **Ricerca accanto alla pillola** — pulsante con lente d'ingrandimento accanto alla barra di navigazione, che apre la stessa ricerca della mappa del cielo
-- **Miglioramenti delle prestazioni e dell'usabilità**
-
-- **Memoria del cielo locale** — lo storico di seeing, Via Lattea e rugiada di quel luogo, solo sul dispositivo, senza account né cloud
-- **Modalità blackout** — rosso estremo, senza luce bianca o blu, senza notifiche non astronomiche, luminosità al minimo
-- **Cosa non vedrò** — dice onestamente cosa non si potrà vedere oggi e il motivo
-- **Registrazione "quasi" nel diario** — c'ero quasi, ma si è annuvolato; è apparso per 3 minuti e poi è sparito; solo con la coda dell'occhio
-- **Puntatore con fermati e respira** — da 15 a 20 secondi di schermo quasi nero, solo con il nome e l'altezza
-- **Calendario invertito** — mostra le notti peggiori del mese
-- **Esportare il diario in un file locale** — con testi, audio e foto, e importarlo di nuovo, senza cloud né account
-- **Finestra di buio totale della notte** — con conto alla rovescia
-- **Lista della notte** — con i bersagli scelti prima di uscire e segnati man mano che li si trova
-- **Timer di adattamento dell'occhio** — da 20 a 30 minuti su schermo rosso
-- **Modalità Orbita** — entrando nell'orbita di un pianeta, la mappa del cielo diventa una mappa dell'orbita, con le lune del 50% più piccole e a distanze vicine a quelle reali
+## Funzionalità
 
 Il codice di ogni funzione di astronomia, in un proprio zip, si trova in
 [Funzionalità di Aetheria — codici](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).
 
-## Funzioni di astronomia
-
-- **Notte astronomica** — prima e ultima luce calcolate dall'elevazione del Sole (−18°), non da orari fissi
-- **Ora dorata e ora blu** — dall'elevazione del Sole
-- **Finestra della Via Lattea** — quando il nucleo galattico è sopra l'orizzonte durante la notte astronomica
-- **Pianeti visibili** — da Mercurio a Saturno, da elementi kepleriani (JPL), con altezza, direzione, magnitudine, sorgere e tramonto
-- **Piogge di meteore** — 17 piogge (IMO 2026), picco, ZHR, radiante, corpo progenitore e la Luna nella notte del picco
-- **Aurora e meteo spaziale** — indice Kp in tempo reale e previsione di 3 giorni (NOAA SWPC)
-- **Eclissi** — 24 eventi 2026–2030 (Espenak/NASA), con visibilità in Brasile
+- **Mappa del cielo completa e Modalità Orbita** — carta celeste disegnata e dal vivo, solo linee sottili che collegano le stelle ed etichette, senza figure né foto di sfondo; stelle, costellazioni, oggetti di Messier, pianeti, Luna e nucleo della Via Lattea, con −1 h / ora / +1 h; Luna e Sole più grandi; e la Modalità Orbita automatica: ingrandendo su un pianeta, la mappa diventa una mappa dell'orbita, con l'orbita completa e tutte le lune del pianeta a distanze vicine a quelle reali (Giove 115, Saturno 274, Urano 29, Nettuno 16); l'orbita del Sole mostra i pianeti, e dalla mappa solare si può entrare nell'orbita di un pianeta e tornare indietro
 - **Puntatore del cielo** — guidato: il bersaglio visibile migliore in questo momento guida, con l'istruzione diretta («Punta il telefono verso NNO 329°, 88° sopra l'orizzonte») e una freccia dal vivo che indica dove girarsi e quanto salire o scendere; sotto resta l'elenco di ciò che si trova nella direzione verso cui punta il telefono (pianeti, Luna, nucleo della Via Lattea, oggetti di Messier e costellazioni), con direzione, altezza, ora migliore per una foto, attrezzatura necessaria e consigli per le foto; funziona anche con la fotocamera: il bersaglio appare sull'immagine reale del cielo. Per i bersagli difficili, la modalità "fermati e respira" fa una pausa da 15 a 20 secondi su schermo quasi nero, solo con il nome e l'altezza
-- **Mappa del cielo completa** — carta celeste disegnata e dal vivo, solo linee sottili che collegano le stelle ed etichette, senza figure né foto di sfondo; stelle, costellazioni, oggetti di Messier, pianeti, Luna e nucleo della Via Lattea, con −1 h / ora / +1 h; Luna e Sole più grandi; e la Modalità Orbita: entrando nell'orbita di un pianeta, la carta diventa una mappa dell'orbita, con le lune a distanze vicine a quelle reali
+- **Ricerca di oggetti** — cercare qualsiasi stella, pianeta, oggetto di Messier o costellazione e andarci direttamente, nel puntatore guidato o nella mappa del cielo; pulsante con lente d'ingrandimento accanto alla barra di navigazione, che apre la stessa ricerca della mappa del cielo
+- **Pianeti visibili** — da Mercurio a Saturno, da elementi kepleriani (JPL), con altezza, direzione, magnitudine, sorgere e tramonto
 - **Calendario degli eventi astronomici** — eclissi, piogge di meteore, opposizioni e congiunzioni di pianeti, elongazioni di Mercurio e Venere e passaggi della ISS in un solo posto, con promemoria
-- **Comete luminose** — anche le comete deboli compaiono nella ricerca, segnate come solo per telescopio, con magnitudine; quando c'è una cometa visibile, dove si trova, magnitudine e ora migliore (elementi orbitali del JPL Small-Body Database)
 - **Catalogo Messier completo** — i 110 oggetti con ricerca e filtro per tipo (nebulosa, ammasso, galassia), magnitudine, dimensione, costellazione e periodo migliore; le galassie mostrano il tipo: spirale, spirale barrata, ellittica, lenticolare, irregolare; toccando un oggetto si va al suo puntatore guidato
-- **Ricerca di oggetti** — cercare qualsiasi stella, pianeta, oggetto di Messier o costellazione e andarci direttamente, nel puntatore guidato o nella mappa del cielo
-- **Simulatore di campo visivo** — lunghezza focale e apertura del telescopio e sensore della fotocamera, per vedere l'inquadratura di ogni bersaglio e pianificare la foto; con una breve spiegazione e un esempio d'uso
+- **248 foto reali** — tutti gli oggetti che hanno una foto reale verificabile hanno una foto reale nella scheda
+- **Piogge di meteore** — 17 piogge (IMO 2026), picco, ZHR, radiante, corpo progenitore e la Luna nella notte del picco
+- **Eclissi** — 24 eventi 2026–2030 (Espenak/NASA), con visibilità in Brasile
+- **Comete luminose** — anche le comete deboli compaiono nella ricerca, segnate come solo per telescopio, con magnitudine; quando c'è una cometa visibile, dove si trova, magnitudine e ora migliore (elementi orbitali del JPL Small-Body Database)
+- **Finestra della Via Lattea** — quando il nucleo galattico è sopra l'orizzonte durante la notte astronomica
+- **Notte astronomica** — prima e ultima luce calcolate dall'elevazione del Sole (−18°), non da orari fissi
 - **ISS dal vivo sulla mappa** — posizione della stazione in tempo reale sulla mappa, con la traiettoria, la linea giorno/notte e i prossimi passaggi
-- **Nuvole ora per ora della notte** — grafico della nuvolosità lungo la notte astronomica, per pianificare l'uscita
-- **Sorgere e tramonto della Luna** — orari del sorgere e del tramonto della Luna e percentuale illuminata, accanto al calendario lunare
-- **Diario di osservazione** — registrare ciò che si è visto, con data, luogo e note, salvato solo sul dispositivo, senza account né cloud; con registrazione "quasi" (c'ero quasi, ma si è annuvolato) ed esportazione e importazione del diario in un file locale
-- **Previsione del seeing** — stabilità dell'aria per l'astrofotografia stanotte, da nuvolosità, vento e umidità
 - **Passaggi di satelliti** — ISS, Tiangong e Hubble, con ora, direzione ed elevazione (TLE di CelesTrak)
+- **Aurora e meteo spaziale** — indice Kp in tempo reale e previsione di 3 giorni (NOAA SWPC)
+- **Diario di osservazione** — registrare ciò che si è visto, con data, luogo e note, salvato solo sul dispositivo, senza account né cloud; con registrazione "quasi" (c'ero quasi, ma si è annuvolato; è apparso per 3 minuti e poi è sparito; solo con la coda dell'occhio) ed esportazione e importazione del diario in un file locale, con testi, audio e foto
+- **Lista della notte** — con i bersagli scelti prima di uscire e segnati man mano che li si trova
+- **Memoria del cielo locale** — lo storico di seeing, Via Lattea e rugiada di quel luogo, solo sul dispositivo, senza account né cloud
+- **Simulatore di campo visivo** — lunghezza focale e apertura del telescopio e sensore della fotocamera, per vedere l'inquadratura di ogni bersaglio e pianificare la foto; con una breve spiegazione e un esempio d'uso
 - **Pianificatore di foto** — notte e ora migliori nei prossimi 30 giorni per Via Lattea, Luna o un pianeta
-- **Avviso di rugiada** — avvisa quando la rugiada può appannare l'obiettivo
+- **Previsione del seeing** — stabilità dell'aria per l'astrofotografia stanotte, da nuvolosità, vento e umidità
+- **Sorgere e tramonto della Luna** — orari del sorgere e del tramonto della Luna e percentuale illuminata, accanto al calendario lunare
+- **Ora dorata e ora blu** — dall'elevazione del Sole
+- **Nuvole ora per ora della notte** — grafico della nuvolosità lungo la notte astronomica, per pianificare l'uscita
+- **Finestra di buio totale della notte** — con conto alla rovescia
+- **Cosa non vedrò** — dice onestamente cosa non si potrà vedere oggi e il motivo
+- **Timer di adattamento dell'occhio** — da 20 a 30 minuti su schermo rosso
+- **Modalità blackout** — rosso estremo, senza luce bianca o blu, senza notifiche non astronomiche, luminosità al minimo
 - **Modalità notturna rossa** — preserva la visione notturna
+- **Modalità Traslucida** — in Aspetto, l'Aspetto della scheda può essere Pieno o Traslucido (attivo per impostazione predefinita); l'effetto vale per tutta l'interfaccia
+- **Calendario invertito** — mostra le notti peggiori del mese
+- **Avviso di rugiada** — avvisa quando la rugiada può appannare l'obiettivo
+- **Miglioramenti delle prestazioni e dell'usabilità**
+
+**Totale: 33 funzionalità.**
 
 ## Widget
 

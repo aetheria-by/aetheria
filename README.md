@@ -35,54 +35,46 @@ objetos, simulador de campo de visão, diário de observação e os cartões de 
 à observação (nebulosidade, precipitação, visibilidade, qualidade do ar, índice UV,
 sensação térmica, conforto térmico, seeing e nuvens da noite).
 
-## Últimas novidades
-
-- **Modo Órbita automático** — ao dar zoom num planeta, a carta passa a ser um mapa de órbita, com a órbita completa e todas as luas do planeta nas distâncias próximas das reais (Júpiter 115, Saturno 274, Urano 29, Netuno 16); a órbita do Sol mostra os planetas, e do mapa solar dá para entrar na órbita de um planeta e voltar
-- **248 fotos reais** — todos os objetos que têm foto real verificável levam foto real na ficha
-- **Modo Translúcido** — em Aparência, o Visual do Card pode ser Preenchido ou Translúcido (ativo por padrão); o efeito vale para toda a interface
-- **Busca ao lado da pílula** — botão com lupa ao lado da barra de navegação, que abre a mesma busca da carta do céu
-- **Melhorias no desempenho e usabilidade**
-
-- **Memória do céu local** — o histórico de seeing, Via Láctea e orvalho daquele lugar, só no aparelho, sem conta nem nuvem
-- **Modo apagão de luz** — vermelho extremo, sem luz branca ou azul, sem notificações não astronômicas, brilho no mínimo
-- **O que eu não vou ver** — diz honestamente o que não vai dar para ver hoje e o motivo
-- **Registro de "quase" no diário** — estava quase, mas nublou; apareceu 3 minutos e sumiu; só pelo canto do olho
-- **Ponteiro com pare e respire** — 15 a 20 segundos de tela quase preta, só com o nome e a altitude
-- **Calendário invertido** — mostra as piores noites do mês
-- **Exportar o diário em arquivo local** — com textos, áudios e fotos, e importar de volta, sem nuvem e sem conta
-- **Janela de escuro total da noite** — com contagem regressiva
-- **Lista da noite** — com os alvos escolhidos antes de sair e marcados ao encontrar
-- **Temporizador de adaptação do olho** — 20 a 30 minutos em tela vermelha
-- **Modo Órbita** — ao entrar na órbita de um planeta, a carta do céu passa a ser um mapa de órbita, com as luas 50% menores e nas distâncias próximas das reais
+## Funcionalidades
 
 O código de cada funcionalidade de astronomia, num zip próprio, está em
 [Funcionalidades do Aetheria — códigos](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).
 
-## Funções de astronomia
-
-- **Noite astronômica** — primeira e última luz calculadas pela elevação do Sol (−18°), não por horários fixos
-- **Hora dourada e hora azul** — pela elevação do Sol
-- **Janela da Via Láctea** — quando o núcleo galáctico está acima do horizonte durante a noite astronômica
-- **Planetas visíveis** — Mercúrio a Saturno, por elementos keplerianos (JPL), com altura, direção, magnitude, nascer e pôr
-- **Chuvas de meteoros** — 17 chuvas (IMO 2026), pico, ZHR, radiante, corpo parental e a Lua na noite do pico
-- **Aurora e clima espacial** — índice Kp em tempo real e previsão de 3 dias (NOAA SWPC)
-- **Eclipses** — 24 eventos 2026–2030 (Espenak/NASA), com visibilidade no Brasil
+- **Mapa do céu completo e Modo Órbita** — carta celeste desenhada e ao vivo, só linhas finas a ligar as estrelas e rótulos, sem figuras nem foto de fundo; estrelas, constelações, objetos de Messier, planetas, Lua e núcleo da Via Láctea, com −1 h / agora / +1 h; Lua e Sol maiores; e o Modo Órbita automático: ao dar zoom num planeta, a carta passa a ser um mapa de órbita, com a órbita completa e todas as luas do planeta nas distâncias próximas das reais (Júpiter 115, Saturno 274, Urano 29, Netuno 16); a órbita do Sol mostra os planetas, e do mapa solar dá para entrar na órbita de um planeta e voltar
 - **Apontador do céu** — guiado: o melhor alvo visível agora lidera, com a instrução direta ("Aponta o celular para NNO 329°, 88° acima do horizonte") e uma seta ao vivo que indica para onde virar e quanto subir ou descer; por baixo fica a lista do que está na direção para onde o celular aponta (planetas, Lua, núcleo da Via Láctea, objetos de Messier e constelações), com direção, altura, melhor hora para foto, equipamento necessário e dicas de foto; funciona também com a câmera: o alvo aparece sobre a imagem real do céu. Para alvos difíceis, o modo "pare e respire" faz uma pausa de 15 a 20 segundos em tela quase preta, só com o nome e a altitude
-- **Mapa do céu completo** — carta celeste desenhada e ao vivo, só linhas finas a ligar as estrelas e rótulos, sem figuras nem foto de fundo; estrelas, constelações, objetos de Messier, planetas, Lua e núcleo da Via Láctea, com −1 h / agora / +1 h; Lua e Sol maiores; e o Modo Órbita: ao entrar na órbita de um planeta, a carta passa a ser um mapa de órbita, com as luas nas distâncias próximas das reais
+- **Busca de objetos** — pesquisar qualquer estrela, planeta, objeto Messier ou constelação e ir direto para ele, no apontador guiado ou na carta do céu; botão com lupa ao lado da barra de navegação, que abre a mesma busca da carta do céu
+- **Planetas visíveis** — Mercúrio a Saturno, por elementos keplerianos (JPL), com altura, direção, magnitude, nascer e pôr
 - **Calendário de eventos astronômicos** — eclipses, chuvas de meteoros, oposições e conjunções de planetas, elongações de Mercúrio e Vênus e passagens da ISS num só lugar, com lembretes
-- **Cometas brilhantes** — os cometas fracos também aparecem na busca, marcados como só de telescópio, com magnitude; quando há um cometa visível, onde está, magnitude e melhor hora (elementos orbitais do JPL Small-Body Database)
 - **Catálogo Messier completo** — os 110 objetos com busca e filtro por tipo (nebulosa, aglomerado, galáxia), magnitude, tamanho, constelação e melhor época; as galáxias mostram o tipo: espiral, espiral barrada, elíptica, lenticular, irregular; tocar num objeto leva ao apontador guiado dele
-- **Busca de objetos** — pesquisar qualquer estrela, planeta, objeto Messier ou constelação e ir direto para ele, no apontador guiado ou na carta do céu
-- **Simulador de campo de visão** — distância focal e abertura do telescópio e sensor da câmera, para ver o enquadramento de cada alvo e planear a foto; com explicação curta e exemplo de uso
+- **248 fotos reais** — todos os objetos que têm foto real verificável levam foto real na ficha
+- **Chuvas de meteoros** — 17 chuvas (IMO 2026), pico, ZHR, radiante, corpo parental e a Lua na noite do pico
+- **Eclipses** — 24 eventos 2026–2030 (Espenak/NASA), com visibilidade no Brasil
+- **Cometas brilhantes** — os cometas fracos também aparecem na busca, marcados como só de telescópio, com magnitude; quando há um cometa visível, onde está, magnitude e melhor hora (elementos orbitais do JPL Small-Body Database)
+- **Janela da Via Láctea** — quando o núcleo galáctico está acima do horizonte durante a noite astronômica
+- **Noite astronômica** — primeira e última luz calculadas pela elevação do Sol (−18°), não por horários fixos
 - **ISS ao vivo no mapa** — posição da estação em tempo real no mapa, com a trajetória, a linha dia/noite e as próximas passagens
-- **Nuvens hora a hora da noite** — gráfico da nebulosidade ao longo da noite astronômica, para planear a saída
-- **Nascer e pôr da Lua** — horas do nascer e do pôr da Lua e a percentagem iluminada, junto ao calendário lunar
-- **Diário de observação** — registar o que se viu, com data, lugar e notas, guardado só no aparelho, sem conta nem nuvem; com registro "Quase" (estava quase, mas nublou) e exportação e importação do diário em arquivo local
-- **Previsão de seeing** — estabilidade do ar para astrofotografia esta noite, a partir de nebulosidade, vento e humidade
 - **Passagens de satélites** — ISS, Tiangong e Hubble, com hora, direção e elevação (TLEs do CelesTrak)
+- **Aurora e clima espacial** — índice Kp em tempo real e previsão de 3 dias (NOAA SWPC)
+- **Diário de observação** — registar o que se viu, com data, lugar e notas, guardado só no aparelho, sem conta nem nuvem; com registro "Quase" (estava quase, mas nublou; apareceu 3 minutos e sumiu; só pelo canto do olho) e exportação e importação do diário em arquivo local, com textos, áudios e fotos
+- **Lista da noite** — com os alvos escolhidos antes de sair e marcados ao encontrar
+- **Memória do céu local** — o histórico de seeing, Via Láctea e orvalho daquele lugar, só no aparelho, sem conta nem nuvem
+- **Simulador de campo de visão** — distância focal e abertura do telescópio e sensor da câmera, para ver o enquadramento de cada alvo e planear a foto; com explicação curta e exemplo de uso
 - **Planejador de foto** — melhor noite e hora nos próximos 30 dias para Via Láctea, Lua ou planeta
-- **Alerta de orvalho** — avisa quando o orvalho pode embaçar a lente
+- **Previsão de seeing** — estabilidade do ar para astrofotografia esta noite, a partir de nebulosidade, vento e humidade
+- **Nascer e pôr da Lua** — horas do nascer e do pôr da Lua e a percentagem iluminada, junto ao calendário lunar
+- **Hora dourada e hora azul** — pela elevação do Sol
+- **Nuvens hora a hora da noite** — gráfico da nebulosidade ao longo da noite astronômica, para planear a saída
+- **Janela de escuro total da noite** — com contagem regressiva
+- **O que eu não vou ver** — diz honestamente o que não vai dar para ver hoje e o motivo
+- **Temporizador de adaptação do olho** — 20 a 30 minutos em tela vermelha
+- **Modo apagão de luz** — vermelho extremo, sem luz branca ou azul, sem notificações não astronômicas, brilho no mínimo
 - **Modo noturno vermelho** — preserva a visão noturna
+- **Modo Translúcido** — em Aparência, o Visual do Card pode ser Preenchido ou Translúcido (ativo por padrão); o efeito vale para toda a interface
+- **Calendário invertido** — mostra as piores noites do mês
+- **Alerta de orvalho** — avisa quando o orvalho pode embaçar a lente
+- **Melhorias no desempenho e usabilidade**
+
+**Total: 33 funcionalidades.**
 
 ## Widgets
 

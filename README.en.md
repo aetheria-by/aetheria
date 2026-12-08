@@ -34,54 +34,46 @@ weather, eclipses, satellites, bright comets, Messier catalogue, object search, 
 simulator, observation diary and the observation-support cards (cloud cover, precipitation,
 visibility, air quality, UV index, feels-like temperature, thermal comfort, seeing and night clouds).
 
-## Latest news
-
-- **Automatic Orbit Mode** — zooming into a planet turns the chart into an orbit map, with the complete orbit and all of the planet's moons at distances close to the real ones (Jupiter 115, Saturn 274, Uranus 29, Neptune 16); the Sun's orbit shows the planets, and from the solar map you can enter a planet's orbit and come back
-- **248 real photos** — every object with a verifiable real photo has a real photo on its card
-- **Translucent Mode** — in Appearance, the Card Look can be Filled or Translucent (on by default); the effect applies to the whole interface
-- **Search next to the pill** — a button with a magnifier next to the navigation bar, which opens the same search as the sky chart
-- **Performance and usability improvements**
-
-- **Local sky memory** — the history of seeing, the Milky Way and dew for that place, only on the device, with no account and no cloud
-- **Blackout mode** — extreme red, no white or blue light, no non-astronomy notifications, brightness at minimum
-- **What I won't see** — says honestly what cannot be seen today and why
-- **"Almost" diary entries** — almost there, but it clouded over; it appeared for 3 minutes and was gone; only out of the corner of the eye
-- **Pointer with stop and breathe** — 15 to 20 seconds of a nearly black screen, with only the name and altitude
-- **Inverted calendar** — shows the worst nights of the month
-- **Export the diary to a local file** — with texts, audio and photos, and import it back, with no cloud and no account
-- **Total darkness window of the night** — with a countdown
-- **Night list** — with the targets chosen before going out, marked as you find them
-- **Eye adaptation timer** — 20 to 30 minutes on a red screen
-- **Orbit Mode** — when entering a planet's orbit, the sky chart becomes an orbit map, with the moons 50% smaller and at distances close to the real ones
+## Features
 
 The code for each astronomy feature, in its own zip, is at
 [Aetheria features — code](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).
 
-## Astronomy features
-
-- **Astronomical night** — first and last light calculated from the Sun's elevation (−18°), not fixed times
-- **Golden hour and blue hour** — from the Sun's elevation
-- **Milky Way window** — when the galactic core is above the horizon during astronomical night
-- **Visible planets** — Mercury to Saturn, from Keplerian elements (JPL), with altitude, direction, magnitude, rise and set
-- **Meteor showers** — 17 showers (IMO 2026), peak, ZHR, radiant, parent body and the Moon on the night of the peak
-- **Aurora and space weather** — Kp index in real time and 3-day forecast (NOAA SWPC)
-- **Eclipses** — 24 events 2026–2030 (Espenak/NASA), with visibility in Brazil
+- **Full sky chart and Orbit Mode** — a drawn, live celestial chart, only thin lines joining the stars, with labels, no figures and no background photo; stars, constellations, Messier objects, planets, the Moon and the Milky Way core, with −1 h / now / +1 h; the Moon and Sun are larger; and Automatic Orbit Mode: zooming into a planet turns the chart into an orbit map, with the complete orbit and all of the planet's moons at distances close to the real ones (Jupiter 115, Saturn 274, Uranus 29, Neptune 16); the Sun's orbit shows the planets, and from the solar map you can enter a planet's orbit and come back
 - **Sky pointer** — guided: the best visible target right now leads, with a direct instruction ("Point the phone at NNW 329°, 88° above the horizon") and a live arrow showing which way to turn and how far up or down; below it stays the list of what is in the direction the phone is pointing at (planets, Moon, Milky Way core, Messier objects and constellations), with direction, altitude, best time for a photo, equipment needed and photo tips; it also works with the camera: the target appears over the real image of the sky. For difficult targets, the "stop and breathe" mode pauses for 15 to 20 seconds on a nearly black screen, with only the name and altitude
-- **Full sky chart** — a drawn, live celestial chart, only thin lines joining the stars, with labels, no figures and no background photo; stars, constellations, Messier objects, planets, the Moon and the Milky Way core, with −1 h / now / +1 h; the Moon and Sun are larger; and Orbit Mode: when entering a planet's orbit, the chart becomes an orbit map, with the moons at distances close to the real ones
+- **Object search** — search for any star, planet, Messier object or constellation and go straight to it, in the guided pointer or on the sky chart; a button with a magnifier next to the navigation bar, which opens the same search as the sky chart
+- **Visible planets** — Mercury to Saturn, from Keplerian elements (JPL), with altitude, direction, magnitude, rise and set
 - **Astronomy events calendar** — eclipses, meteor showers, planet oppositions and conjunctions, Mercury and Venus elongations and ISS passes in one place, with reminders
-- **Bright comets** — faint comets also appear in search, marked as telescope-only, with magnitude; when a comet is visible, where it is, its magnitude and best time (orbital elements from the JPL Small-Body Database)
 - **Full Messier catalogue** — all 110 objects with search and a filter by type (nebula, cluster, galaxy), magnitude, size, constellation and best season; galaxies show their type: spiral, barred spiral, elliptical, lenticular, irregular; tapping an object takes you to its guided pointer
-- **Object search** — search for any star, planet, Messier object or constellation and go straight to it, in the guided pointer or on the sky chart
-- **Field-of-view simulator** — telescope focal length and aperture and camera sensor, to see how each target frames and plan the photo; with a short explanation and an example of use
+- **248 real photos** — every object with a verifiable real photo has a real photo on its card
+- **Meteor showers** — 17 showers (IMO 2026), peak, ZHR, radiant, parent body and the Moon on the night of the peak
+- **Eclipses** — 24 events 2026–2030 (Espenak/NASA), with visibility in Brazil
+- **Bright comets** — faint comets also appear in search, marked as telescope-only, with magnitude; when a comet is visible, where it is, its magnitude and best time (orbital elements from the JPL Small-Body Database)
+- **Milky Way window** — when the galactic core is above the horizon during astronomical night
+- **Astronomical night** — first and last light calculated from the Sun's elevation (−18°), not fixed times
 - **Live ISS on the map** — the station's position in real time on the map, with its track, the day/night line and the next passes
-- **Hourly night clouds** — a chart of cloud cover through the astronomical night, to plan the outing
-- **Moonrise and moonset** — the Moon's rise and set times and the illuminated percentage, next to the lunar calendar
-- **Observation diary** — record what you saw, with date, place and notes, stored only on the device, with no account and no cloud; with "Almost" entries (almost there, but it clouded over) and diary export and import as a local file
-- **Seeing forecast** — air steadiness for astrophotography tonight, from cloud cover, wind and humidity
 - **Satellite passes** — ISS, Tiangong and Hubble, with time, direction and elevation (TLEs from CelesTrak)
+- **Aurora and space weather** — Kp index in real time and 3-day forecast (NOAA SWPC)
+- **Observation diary** — record what you saw, with date, place and notes, stored only on the device, with no account and no cloud; with "Almost" entries (almost there, but it clouded over; it appeared for 3 minutes and was gone; only out of the corner of the eye) and diary export and import as a local file, with texts, audio and photos
+- **Night list** — with the targets chosen before going out, marked as you find them
+- **Local sky memory** — the history of seeing, the Milky Way and dew for that place, only on the device, with no account and no cloud
+- **Field-of-view simulator** — telescope focal length and aperture and camera sensor, to see how each target frames and plan the photo; with a short explanation and an example of use
 - **Photo planner** — best night and time in the next 30 days for the Milky Way, Moon or a planet
-- **Dew alert** — warns when dew may fog the lens
+- **Seeing forecast** — air steadiness for astrophotography tonight, from cloud cover, wind and humidity
+- **Moonrise and moonset** — the Moon's rise and set times and the illuminated percentage, next to the lunar calendar
+- **Golden hour and blue hour** — from the Sun's elevation
+- **Hourly night clouds** — a chart of cloud cover through the astronomical night, to plan the outing
+- **Total darkness window of the night** — with a countdown
+- **What I won't see** — says honestly what cannot be seen today and why
+- **Eye adaptation timer** — 20 to 30 minutes on a red screen
+- **Blackout mode** — extreme red, no white or blue light, no non-astronomy notifications, brightness at minimum
 - **Red night mode** — preserves night vision
+- **Translucent Mode** — in Appearance, the Card Look can be Filled or Translucent (on by default); the effect applies to the whole interface
+- **Inverted calendar** — shows the worst nights of the month
+- **Dew alert** — warns when dew may fog the lens
+- **Performance and usability improvements**
+
+**Total: 33 features.**
 
 ## Widgets
 
