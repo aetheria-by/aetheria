@@ -1,55 +1,85 @@
 Aetheria — NOTICE / AVISO
 
-This app is based on Expressive Weather by visiuun.
-Este aplicativo é baseado no Expressive Weather, de visiuun.
+All code in this repository is Aetheria's own work, licensed under
+the Aetheria Non-Commercial Use License — see the LICENSE file in
+the root. Commercial use is prohibited. Credit is required only
+when the user is a company using the code for non-commercial (free)
+purposes.
+Todo o código deste repositório é trabalho próprio da Aetheria,
+licenciado sob a Licença Aetheria de Uso Não Comercial — ver o
+arquivo LICENSE na raiz. O uso comercial é proibido. Crédito é
+exigido apenas quando quem usa o código é uma empresa, para fins
+não comerciais (gratuitos).
+
+Only the third-party items below legally require attribution. Nothing
+else in this file is a credit: public-domain data and content
+(NOAA, NASA, CelesTrak, JPL, SEDS, IMO, Pixabay Music,
+Material 3 Expressive) needs no attribution and is not listed.
+Só os itens de terceiros abaixo exigem atribuição por lei. Nada mais
+neste arquivo é crédito: dados e conteúdos de domínio público
+(NOAA, NASA, CelesTrak, JPL, SEDS, IMO, Pixabay Music,
+Material 3 Expressive) não exigem atribuição e não estão listados.
 
 ----------------------------------------------------------------
-1. Original code / Código original
+1. Weather data / Dados de clima
 ----------------------------------------------------------------
 
-Expressive Weather, copyright visiuun.
-Licensed under the Creative Commons Attribution-NonCommercial 4.0
-International licence (CC BY-NC 4.0).
-Licenciado sob a Creative Commons Atribuição-NãoComercial 4.0
-Internacional (CC BY-NC 4.0).
+Forecasts, air quality and place search: Open-Meteo
+(https://open-meteo.com), licence CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Attribution is
+required by the licence.
+Previsão, qualidade do ar e busca de lugares: Open-Meteo, licença
+CC BY 4.0. A atribuição é exigida pela licença.
 
-Original repository / Repositório original:
-https://github.com/visiuun/expressive-weather
-
-Credit is given to the original creator alone, exactly as he
-required under his licence. No credit is claimed by or owed to
-anyone else for this original code.
-O crédito é dado somente ao criador original, exatamente como
-ele exigiu na licença dele. Nenhum crédito é reivindicado por
-mais ninguém por este código original.
+Rain radar images: RainViewer (https://www.rainviewer.com),
+attribution required by its free-API terms.
+Imagens de radar de chuva: RainViewer, atribuição exigida pelos
+termos da API gratuita.
 
 ----------------------------------------------------------------
-2. New code by Aetheria / Código novo da Aetheria
+2. Maps and places / Mapas e lugares
 ----------------------------------------------------------------
 
-All code added or modified by Aetheria — the astronomy features
-(astronomical night, golden and blue hour, Milky Way window,
-visible planets, meteor showers, aurora and space weather,
-eclipses, sky pointer, satellite passes, photo planner, dew
-alert, red night mode) and all other modifications — is
-public domain.
+Place names and map data © OpenStreetMap contributors
+(https://www.openstreetmap.org/copyright), ODbL. Map tiles under
+the radar: © CARTO, © OpenStreetMap contributors. Attribution is
+required by the ODbL and by CARTO's terms.
+Nomes de lugares e dados de mapa © colaboradores do OpenStreetMap,
+ODbL. Azulejos de mapa sob o radar: © CARTO, © colaboradores do
+OpenStreetMap. A atribuição é exigida pela ODbL e pelos termos da
+CARTO.
 
-Todo o código acrescentado ou modificado pela Aetheria — as
-funções de astronomia (noite astronômica, hora dourada e hora
-azul, janela da Via Láctea, planetas visíveis, chuvas de
-meteoros, aurora e clima espacial, eclipses, apontador do céu,
-passagens de satélites, planejador de foto, alerta de orvalho,
-modo noturno vermelho) e todas as outras modificações — é
-domínio público.
+----------------------------------------------------------------
+3. Fonts / Fontes
+----------------------------------------------------------------
 
-Aetheria requires NO credit for anything. This code belongs to
-no one and is offered to all, for professional, scientific,
-academic or curiosity use, with nothing to fear as regards
-copyright or legal proceedings.
-A Aetheria NÃO exige crédito algum por nada. Este código não
-tem dono e é oferecido a todos, para uso profissional,
-científico, acadêmico ou de curiosidade, sem nada a temer
-quanto a direitos autorais ou processos legais.
+Google Sans Flex and Space Grotesk, and OpenDyslexic — all under the
+SIL Open Font License, Version 1.1. The licence text ships with the
+fonts (see app/src/main/assets/licenses/).
+Google Sans Flex e Space Grotesk, e OpenDyslexic — todas sob a SIL
+Open Font License, versão 1.1. O texto da licença acompanha as
+fontes (ver app/src/main/assets/licenses/).
 
-Não há dono, não há licença a pedir. O que se fez, fez-se para
-ser usado.
+----------------------------------------------------------------
+4. Astronomy photos / Fotos de astronomia
+----------------------------------------------------------------
+
+M87* and Sgr A* black-hole images: Event Horizon Telescope
+Collaboration (https://eventhorizontelescope.org), licence
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Attribution is required by the licence. The credit for every
+bundled photo is also shown in the app, per photo.
+Imagens dos buracos negros M87* e Sgr A*: Event Horizon Telescope
+Collaboration, licença CC BY 4.0. A atribuição é exigida pela
+licença. O crédito de cada foto incluída também aparece no app,
+foto por foto.
+
+----------------------------------------------------------------
+5. Libraries / Bibliotecas
+----------------------------------------------------------------
+
+Frosted-glass background blur: Kyant0/backdrop
+(https://github.com/Kyant0/backdrop), Apache License 2.0
+(https://www.apache.org/licenses/LICENSE-2.0).
+Desfoque de fundo do vidro fosco: Kyant0/backdrop, Apache
+License 2.0.
