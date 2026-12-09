@@ -10,6 +10,8 @@
 > aurora, eclipses and satellites — and the weather is only there to support
 > observing. No accounts, no adverts, no tracking, no Google Play Services.
 
+The app's code is 100% our own: rewritten from scratch by the authors of Aetheria.
+
 In continuous development · Package `dev.aetheria` · Android 7.0+
 
 **Download:** [releases list](https://github.com/aetheria-by/aetheria/releases) — pick a version and download the APK.
@@ -42,18 +44,18 @@ The code for each astronomy feature, in its own zip, is at
 - **Full sky chart and Orbit Mode** — a drawn, live celestial chart, only thin lines joining the stars, with labels, no figures and no background photo; stars, constellations, Messier objects, planets, the Moon and the Milky Way core, with −1 h / now / +1 h; the Moon and Sun are larger; and Automatic Orbit Mode: zooming into a planet turns the chart into an orbit map, with the complete orbit and all of the planet's moons at distances close to the real ones (Jupiter 115, Saturn 274, Uranus 29, Neptune 16); the Sun's orbit shows the planets, and from the solar map you can enter a planet's orbit and come back
 - **Sky pointer** — guided: the best visible target right now leads, with a direct instruction ("Point the phone at NNW 329°, 88° above the horizon") and a live arrow showing which way to turn and how far up or down; below it stays the list of what is in the direction the phone is pointing at (planets, Moon, Milky Way core, Messier objects and constellations), with direction, altitude, best time for a photo, equipment needed and photo tips; it also works with the camera: the target appears over the real image of the sky. For difficult targets, the "stop and breathe" mode pauses for 15 to 20 seconds on a nearly black screen, with only the name and altitude
 - **Object search** — search for any star, planet, Messier object or constellation and go straight to it, in the guided pointer or on the sky chart; a button with a magnifier next to the navigation bar, which opens the same search as the sky chart
-- **Visible planets** — Mercury to Saturn, from Keplerian elements (JPL), with altitude, direction, magnitude, rise and set
+- **Visible planets** — Mercury to Saturn, from Keplerian elements, with altitude, direction, magnitude, rise and set
 - **Astronomy events calendar** — eclipses, meteor showers, planet oppositions and conjunctions, Mercury and Venus elongations and ISS passes in one place, with reminders
 - **Full Messier catalogue** — all 110 objects with search and a filter by type (nebula, cluster, galaxy), magnitude, size, constellation and best season; galaxies show their type: spiral, barred spiral, elliptical, lenticular, irregular; tapping an object takes you to its guided pointer
 - **248 real photos** — every object with a verifiable real photo has a real photo on its card
 - **Meteor showers** — 17 showers (IMO 2026), peak, ZHR, radiant, parent body and the Moon on the night of the peak
-- **Eclipses** — 24 events 2026–2030 (Espenak/NASA), with visibility in Brazil
-- **Bright comets** — faint comets also appear in search, marked as telescope-only, with magnitude; when a comet is visible, where it is, its magnitude and best time (orbital elements from the JPL Small-Body Database)
+- **Eclipses** — 24 events 2026–2030, with visibility in Brazil
+- **Bright comets** — faint comets also appear in search, marked as telescope-only, with magnitude; when a comet is visible, where it is, its magnitude and best time
 - **Milky Way window** — when the galactic core is above the horizon during astronomical night
 - **Astronomical night** — first and last light calculated from the Sun's elevation (−18°), not fixed times
 - **Live ISS on the map** — the station's position in real time on the map, with its track, the day/night line and the next passes
-- **Satellite passes** — ISS, Tiangong and Hubble, with time, direction and elevation (TLEs from CelesTrak)
-- **Aurora and space weather** — Kp index in real time and 3-day forecast (NOAA SWPC)
+- **Satellite passes** — ISS, Tiangong and Hubble, with time, direction and elevation
+- **Aurora and space weather** — Kp index in real time and 3-day forecast
 - **Observation diary** — record what you saw, with date, place and notes, stored only on the device, with no account and no cloud; with "Almost" entries (almost there, but it clouded over; it appeared for 3 minutes and was gone; only out of the corner of the eye) and diary export and import as a local file, with texts, audio and photos
 - **Night list** — with the targets chosen before going out, marked as you find them
 - **Local sky memory** — the history of seeing, the Milky Way and dew for that place, only on the device, with no account and no cloud
@@ -113,7 +115,10 @@ Three fonts: **Default** (Google Sans Flex), **Spatial** (Space Grotesk) and
   - [Open-Meteo](https://open-meteo.com) — forecast, air quality and place search (CC BY 4.0)
   - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) — place name
   - [NOAA SWPC](https://services.swpc.noaa.gov) — Kp index (public domain, US government)
+  - [NOAA National Hurricane Center](https://www.nhc.noaa.gov) — hurricanes on the map (public domain, US government)
   - [CelesTrak](https://celestrak.org) — satellite orbital elements (TLEs)
+  - [RainViewer](https://www.rainviewer.com) — rain radar on the map
+  - [CARTO](https://carto.com) — map tiles (data © OpenStreetMap, ODbL)
   - [GitHub](https://github.com/aetheria-by/aetheria/releases) — update check (can be switched off)
 
 ## Install
@@ -177,7 +182,7 @@ release, and vice versa.
 <summary><b>Project structure</b></summary>
 
 ```
-app/src/main/java/dev/vis/weather/
+app/src/main/java/dev/aetheria/
 ├── alerts/     alert engine, notifications, scheduling (WorkManager + exact alarms)
 ├── data/       Open-Meteo client, models, astronomy (planets, meteors, eclipses,
 │               satellites, sky pointer, photo planner), preferences, cache
@@ -198,42 +203,34 @@ colour schemes.
 ## Report a bug
 
 Open an [issue in this repository](https://github.com/aetheria-by/aetheria/issues).
-Bugs are reported here, not in the original repository.
 
 ## Credits
 
-- This app is based on **Expressive Weather by visiuun** —
-  [original repository](https://github.com/visiuun/expressive-weather) — and
-  was modified by Aetheria.
 - Forecast and air quality by **[Open-Meteo.com](https://open-meteo.com)**, licence
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), from national
-  weather services and Copernicus CAMS.
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), from national weather
+  services and Copernicus CAMS.
 - Place names and maps © **[OpenStreetMap](https://www.openstreetmap.org/copyright)**
   contributors, ODbL.
-- Space weather: **[NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov)**.
-  Orbital elements: **[CelesTrak](https://celestrak.org)**. Eclipses: Fred Espenak /
-  NASA GSFC catalogue. Meteor showers: International Meteor Organization (IMO).
-  Comets: orbital elements from the **[JPL Small-Body Database](https://ssd.jpl.nasa.gov/sbdb.cgi)**.
-  Messier catalogue: **[SEDS](https://messier.obspm.fr)**.
+- Rain radar: **[RainViewer](https://www.rainviewer.com)** — the credit appears
+  where the radar appears.
+- M87* photo by the **[Event Horizon Telescope Collaboration](https://eventhorizontelescope.org)**.
+  All other photos are credited one by one inside the app.
 - Fonts: **Google Sans Flex** and **Space Grotesk** (SIL Open Font License),
   **OpenDyslexic** (SIL OFL).
-- Sky chart: real photos of nebulae and galaxies from the
-  **[DESI Legacy Imaging Surveys](https://www.legacysurvey.org)**; the M87* photo from the
-  **[Event Horizon Telescope Collaboration](https://eventhorizontelescope.org)**; the Sun
-  texture from the **[NASA Solar Dynamics Observatory (SDO)](https://sdo.gsfc.nasa.gov)**;
-  confirmed planets from the **[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu)**.
-- Design, motion and colour from **Material 3 Expressive** (Google).
+- Frosted-glass effect: **[backdrop](https://github.com/Kyant0/backdrop)** by Kyant0
+  (Apache-2.0).
 
 ## Licence
 
-The code has two parts, under different licences — see the `NOTICE` file in the root:
+Aetheria's code is 100% by the authors of Aetheria, rewritten from scratch. The full
+license text is in the `LICENSE` file at the root.
 
-- **New Aetheria code** (astronomy functions and all modifications):
-  free to use, modify and share for **non-commercial** purposes. Aetheria asks for no credit for anything.
-- **Original code**: **[CC BY-NC 4.0](LICENSE)** —
-  free to use, modify and share for **non-commercial** purposes, as long as
-  changes are indicated. The credit to the original author is in Credits, above.
-
-> There is no owner, no licence to ask for. What was made was made to be used.
+The code may be taken, read, copied, studied, taught, modified and republished, for
+professional, scientific, academic or curiosity use — **except for commercial
+purposes**. Commercial use of this code, in whole or in part, is prohibited. A
+modified version must say clearly that it was modified and must not use the name
+Aetheria to suggest it is the original or endorsed by its authors. Credit to
+Aetheria is generally not required; credit is only required when the code is used
+by a company, for non-commercial (free) use.
 
 © 2026 Aetheria

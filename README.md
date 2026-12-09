@@ -10,6 +10,8 @@
 > eclipses e satélites — e o clima fica como apoio para observar. Sem contas, sem
 > anúncios, sem rastreamento, sem Google Play Services.
 
+O código do aplicativo é cem por cento nosso: reescrito do zero pelos autores do Aetheria.
+
 Em desenvolvimento contínuo · Pacote `dev.aetheria` · Android 7.0+
 
 **Baixar:** [lista de releases](https://github.com/aetheria-by/aetheria/releases) — escolha a versão e baixe o APK.
@@ -43,18 +45,18 @@ O código de cada funcionalidade de astronomia, num zip próprio, está em
 - **Mapa do céu completo e Modo Órbita** — carta celeste desenhada e ao vivo, só linhas finas a ligar as estrelas e rótulos, sem figuras nem foto de fundo; estrelas, constelações, objetos de Messier, planetas, Lua e núcleo da Via Láctea, com −1 h / agora / +1 h; Lua e Sol maiores; e o Modo Órbita automático: ao dar zoom num planeta, a carta passa a ser um mapa de órbita, com a órbita completa e todas as luas do planeta nas distâncias próximas das reais (Júpiter 115, Saturno 274, Urano 29, Netuno 16); a órbita do Sol mostra os planetas, e do mapa solar dá para entrar na órbita de um planeta e voltar
 - **Apontador do céu** — guiado: o melhor alvo visível agora lidera, com a instrução direta ("Aponta o celular para NNO 329°, 88° acima do horizonte") e uma seta ao vivo que indica para onde virar e quanto subir ou descer; por baixo fica a lista do que está na direção para onde o celular aponta (planetas, Lua, núcleo da Via Láctea, objetos de Messier e constelações), com direção, altura, melhor hora para foto, equipamento necessário e dicas de foto; funciona também com a câmera: o alvo aparece sobre a imagem real do céu. Para alvos difíceis, o modo "pare e respire" faz uma pausa de 15 a 20 segundos em tela quase preta, só com o nome e a altitude
 - **Busca de objetos** — pesquisar qualquer estrela, planeta, objeto Messier ou constelação e ir direto para ele, no apontador guiado ou na carta do céu; botão com lupa ao lado da barra de navegação, que abre a mesma busca da carta do céu
-- **Planetas visíveis** — Mercúrio a Saturno, por elementos keplerianos (JPL), com altura, direção, magnitude, nascer e pôr
+- **Planetas visíveis** — Mercúrio a Saturno, por elementos keplerianos, com altura, direção, magnitude, nascer e pôr
 - **Calendário de eventos astronômicos** — eclipses, chuvas de meteoros, oposições e conjunções de planetas, elongações de Mercúrio e Vênus e passagens da ISS num só lugar, com lembretes
 - **Catálogo Messier completo** — os 110 objetos com busca e filtro por tipo (nebulosa, aglomerado, galáxia), magnitude, tamanho, constelação e melhor época; as galáxias mostram o tipo: espiral, espiral barrada, elíptica, lenticular, irregular; tocar num objeto leva ao apontador guiado dele
 - **248 fotos reais** — todos os objetos que têm foto real verificável levam foto real na ficha
 - **Chuvas de meteoros** — 17 chuvas (IMO 2026), pico, ZHR, radiante, corpo parental e a Lua na noite do pico
-- **Eclipses** — 24 eventos 2026–2030 (Espenak/NASA), com visibilidade no Brasil
-- **Cometas brilhantes** — os cometas fracos também aparecem na busca, marcados como só de telescópio, com magnitude; quando há um cometa visível, onde está, magnitude e melhor hora (elementos orbitais do JPL Small-Body Database)
+- **Eclipses** — 24 eventos 2026–2030, com visibilidade no Brasil
+- **Cometas brilhantes** — os cometas fracos também aparecem na busca, marcados como só de telescópio, com magnitude; quando há um cometa visível, onde está, magnitude e melhor hora
 - **Janela da Via Láctea** — quando o núcleo galáctico está acima do horizonte durante a noite astronômica
 - **Noite astronômica** — primeira e última luz calculadas pela elevação do Sol (−18°), não por horários fixos
 - **ISS ao vivo no mapa** — posição da estação em tempo real no mapa, com a trajetória, a linha dia/noite e as próximas passagens
-- **Passagens de satélites** — ISS, Tiangong e Hubble, com hora, direção e elevação (TLEs do CelesTrak)
-- **Aurora e clima espacial** — índice Kp em tempo real e previsão de 3 dias (NOAA SWPC)
+- **Passagens de satélites** — ISS, Tiangong e Hubble, com hora, direção e elevação
+- **Aurora e clima espacial** — índice Kp em tempo real e previsão de 3 dias
 - **Diário de observação** — registar o que se viu, com data, lugar e notas, guardado só no aparelho, sem conta nem nuvem; com registro "Quase" (estava quase, mas nublou; apareceu 3 minutos e sumiu; só pelo canto do olho) e exportação e importação do diário em arquivo local, com textos, áudios e fotos
 - **Lista da noite** — com os alvos escolhidos antes de sair e marcados ao encontrar
 - **Memória do céu local** — o histórico de seeing, Via Láctea e orvalho daquele lugar, só no aparelho, sem conta nem nuvem
@@ -113,7 +115,10 @@ Três fontes: **Padrão** (Google Sans Flex), **Espacial** (Space Grotesk) e **D
   - [Open-Meteo](https://open-meteo.com) — previsão, qualidade do ar e busca de lugares (CC BY 4.0)
   - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) — nome do lugar
   - [NOAA SWPC](https://services.swpc.noaa.gov) — índice Kp (domínio público, governo dos EUA)
+  - [NOAA National Hurricane Center](https://www.nhc.noaa.gov) — furacões no mapa (domínio público, governo dos EUA)
   - [CelesTrak](https://celestrak.org) — elementos orbitais (TLEs) de satélites
+  - [RainViewer](https://www.rainviewer.com) — radar de chuva no mapa
+  - [CARTO](https://carto.com) — azulejos do mapa (dados © OpenStreetMap, ODbL)
   - [GitHub](https://github.com/aetheria-by/aetheria/releases) — verificação de atualizações (pode ser desligada)
 
 ## Instalar
@@ -177,7 +182,7 @@ oficial, e vice-versa.
 <summary><b>Estrutura do projeto</b></summary>
 
 ```
-app/src/main/java/dev/vis/weather/
+app/src/main/java/dev/aetheria/
 ├── alerts/     motor de alertas, notificações, agendamento (WorkManager + alarmes exatos)
 ├── data/       cliente Open-Meteo, modelos, astronomia (planetas, meteoros, eclipses,
 │               satélites, apontador do céu, planejador de foto), preferências, cache
@@ -198,43 +203,34 @@ de cor.
 ## Informar um bug
 
 Abra um [issue neste repositório](https://github.com/aetheria-by/aetheria/issues).
-Os bugs são informados aqui, não no repositório original.
 
 ## Créditos
 
-- Este app é baseado no **Expressive Weather by visiuun** —
-  [repositório original](https://github.com/visiuun/expressive-weather) — e foi
-  modificado pela Aetheria.
 - Previsão e qualidade do ar por **[Open-Meteo.com](https://open-meteo.com)**, licença
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), a partir de serviços
   meteorológicos nacionais e do Copernicus CAMS.
 - Nomes de lugares e mapas © **[OpenStreetMap](https://www.openstreetmap.org/copyright)**
   colaboradores, ODbL.
-- Clima espacial: **[NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov)**.
-  Elementos orbitais: **[CelesTrak](https://celestrak.org)**. Eclipses: catálogo de
-  Fred Espenak / NASA GSFC. Chuvas de meteoros: Organização Internacional de Meteoros (IMO).
-  Cometas: elementos orbitais do **[JPL Small-Body Database](https://ssd.jpl.nasa.gov/sbdb.cgi)**.
-  Catálogo Messier: **[SEDS](https://messier.obspm.fr)**.
+- Radar de chuva: **[RainViewer](https://www.rainviewer.com)** — o crédito aparece
+  onde o radar aparece.
+- Foto de M87* da **[Event Horizon Telescope Collaboration](https://eventhorizontelescope.org)**.
+  As demais fotos são creditadas uma a uma dentro do aplicativo.
 - Fontes: **Google Sans Flex** e **Space Grotesk** (SIL Open Font License),
   **OpenDyslexic** (SIL OFL).
-- Carta do céu: fotos reais de nebulosas e galáxias dos
-  **[DESI Legacy Imaging Surveys](https://www.legacysurvey.org)**; foto de M87* da
-  **[Event Horizon Telescope Collaboration](https://eventhorizontelescope.org)**; textura
-  do Sol da **[NASA Solar Dynamics Observatory (SDO)](https://sdo.gsfc.nasa.gov)**;
-  planetas confirmados do **[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu)**.
-- Desenho, movimento e cor do **Material 3 Expressive** (Google).
+- Efeito de vidro fosco: **[backdrop](https://github.com/Kyant0/backdrop)** de Kyant0
+  (Apache-2.0).
 
 ## Licença
 
-O código tem duas partes, com licenças diferentes — ver o arquivo `NOTICE` na raiz:
+O código do Aetheria é cem por cento dos autores do Aetheria, reescrito do zero. O
+texto completo da licença está no arquivo `LICENSE` na raiz.
 
-- **Código novo da Aetheria** (funções de astronomia e todas as modificações):
-  livre para usar, modificar e partilhar para fins **não comerciais**.
-  A Aetheria não exige crédito algum por nada.
-- **Código original**: **[CC BY-NC 4.0](LICENSE)** — livre para usar, modificar e
-  partilhar para fins **não comerciais**, desde que se indique o que foi alterado.
-  O crédito ao autor original está em Créditos, acima.
-
-> Não há dono, não há licença a pedir. O que se fez, fez-se para ser usado.
+É permitido tomar, ler, copiar, estudar, ensinar, modificar e publicar de novo este
+código, para uso profissional, científico, acadêmico ou por mera curiosidade —
+**exceto para fins comerciais**. É proibida a comercialização deste código, no todo
+ou em parte. Uma versão modificada tem de dizer claramente que foi modificada e não
+pode usar o nome Aetheria para sugerir que é o original ou que os autores a endossam.
+Em geral, não é exigido crédito ao Aetheria; crédito é exigido apenas quando quem
+usa o código é uma empresa, para fins não comerciais (gratuitos).
 
 © 2026 Aetheria

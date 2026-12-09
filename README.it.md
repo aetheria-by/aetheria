@@ -10,6 +10,8 @@
 > meteore, aurora, eclissi e satelliti — e il meteo resta solo un supporto per
 > osservare. Senza account, senza pubblicità, senza tracciamento, senza Google Play Services.
 
+Il codice dell'app è al cento per cento nostro: riscritto da zero dagli autori di Aetheria.
+
 In continuo sviluppo · Pacchetto `dev.aetheria` · Android 7.0+
 
 **Scarica:** [elenco delle release](https://github.com/aetheria-by/aetheria/releases) — scegli la versione e scarica l'APK.
@@ -43,18 +45,18 @@ Il codice di ogni funzione di astronomia, in un proprio zip, si trova in
 - **Mappa del cielo completa e Modalità Orbita** — carta celeste disegnata e dal vivo, solo linee sottili che collegano le stelle ed etichette, senza figure né foto di sfondo; stelle, costellazioni, oggetti di Messier, pianeti, Luna e nucleo della Via Lattea, con −1 h / ora / +1 h; Luna e Sole più grandi; e la Modalità Orbita automatica: ingrandendo su un pianeta, la mappa diventa una mappa dell'orbita, con l'orbita completa e tutte le lune del pianeta a distanze vicine a quelle reali (Giove 115, Saturno 274, Urano 29, Nettuno 16); l'orbita del Sole mostra i pianeti, e dalla mappa solare si può entrare nell'orbita di un pianeta e tornare indietro
 - **Puntatore del cielo** — guidato: il bersaglio visibile migliore in questo momento guida, con l'istruzione diretta («Punta il telefono verso NNO 329°, 88° sopra l'orizzonte») e una freccia dal vivo che indica dove girarsi e quanto salire o scendere; sotto resta l'elenco di ciò che si trova nella direzione verso cui punta il telefono (pianeti, Luna, nucleo della Via Lattea, oggetti di Messier e costellazioni), con direzione, altezza, ora migliore per una foto, attrezzatura necessaria e consigli per le foto; funziona anche con la fotocamera: il bersaglio appare sull'immagine reale del cielo. Per i bersagli difficili, la modalità "fermati e respira" fa una pausa da 15 a 20 secondi su schermo quasi nero, solo con il nome e l'altezza
 - **Ricerca di oggetti** — cercare qualsiasi stella, pianeta, oggetto di Messier o costellazione e andarci direttamente, nel puntatore guidato o nella mappa del cielo; pulsante con lente d'ingrandimento accanto alla barra di navigazione, che apre la stessa ricerca della mappa del cielo
-- **Pianeti visibili** — da Mercurio a Saturno, da elementi kepleriani (JPL), con altezza, direzione, magnitudine, sorgere e tramonto
+- **Pianeti visibili** — da Mercurio a Saturno, da elementi kepleriani, con altezza, direzione, magnitudine, sorgere e tramonto
 - **Calendario degli eventi astronomici** — eclissi, piogge di meteore, opposizioni e congiunzioni di pianeti, elongazioni di Mercurio e Venere e passaggi della ISS in un solo posto, con promemoria
 - **Catalogo Messier completo** — i 110 oggetti con ricerca e filtro per tipo (nebulosa, ammasso, galassia), magnitudine, dimensione, costellazione e periodo migliore; le galassie mostrano il tipo: spirale, spirale barrata, ellittica, lenticolare, irregolare; toccando un oggetto si va al suo puntatore guidato
 - **248 foto reali** — tutti gli oggetti che hanno una foto reale verificabile hanno una foto reale nella scheda
 - **Piogge di meteore** — 17 piogge (IMO 2026), picco, ZHR, radiante, corpo progenitore e la Luna nella notte del picco
-- **Eclissi** — 24 eventi 2026–2030 (Espenak/NASA), con visibilità in Brasile
-- **Comete luminose** — anche le comete deboli compaiono nella ricerca, segnate come solo per telescopio, con magnitudine; quando c'è una cometa visibile, dove si trova, magnitudine e ora migliore (elementi orbitali del JPL Small-Body Database)
+- **Eclissi** — 24 eventi 2026–2030, con visibilità in Brasile
+- **Comete luminose** — anche le comete deboli compaiono nella ricerca, segnate come solo per telescopio, con magnitudine; quando c'è una cometa visibile, dove si trova, magnitudine e ora migliore
 - **Finestra della Via Lattea** — quando il nucleo galattico è sopra l'orizzonte durante la notte astronomica
 - **Notte astronomica** — prima e ultima luce calcolate dall'elevazione del Sole (−18°), non da orari fissi
 - **ISS dal vivo sulla mappa** — posizione della stazione in tempo reale sulla mappa, con la traiettoria, la linea giorno/notte e i prossimi passaggi
-- **Passaggi di satelliti** — ISS, Tiangong e Hubble, con ora, direzione ed elevazione (TLE di CelesTrak)
-- **Aurora e meteo spaziale** — indice Kp in tempo reale e previsione di 3 giorni (NOAA SWPC)
+- **Passaggi di satelliti** — ISS, Tiangong e Hubble, con ora, direzione ed elevazione
+- **Aurora e meteo spaziale** — indice Kp in tempo reale e previsione di 3 giorni
 - **Diario di osservazione** — registrare ciò che si è visto, con data, luogo e note, salvato solo sul dispositivo, senza account né cloud; con registrazione "quasi" (c'ero quasi, ma si è annuvolato; è apparso per 3 minuti e poi è sparito; solo con la coda dell'occhio) ed esportazione e importazione del diario in un file locale, con testi, audio e foto
 - **Lista della notte** — con i bersagli scelti prima di uscire e segnati man mano che li si trova
 - **Memoria del cielo locale** — lo storico di seeing, Via Lattea e rugiada di quel luogo, solo sul dispositivo, senza account né cloud
@@ -113,7 +115,10 @@ Tre caratteri: **Predefinito** (Google Sans Flex), **Spaziale** (Space Grotesk) 
   - [Open-Meteo](https://open-meteo.com) — previsioni, qualità dell'aria e ricerca di luoghi (CC BY 4.0)
   - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) — nome del luogo
   - [NOAA SWPC](https://services.swpc.noaa.gov) — indice Kp (dominio pubblico, governo degli USA)
+  - [NOAA National Hurricane Center](https://www.nhc.noaa.gov) — uragani sulla mappa (dominio pubblico, governo degli USA)
   - [CelesTrak](https://celestrak.org) — elementi orbitali (TLE) dei satelliti
+  - [RainViewer](https://www.rainviewer.com) — radar delle piogge sulla mappa
+  - [CARTO](https://carto.com) — riquadri della mappa (dati © OpenStreetMap, ODbL)
   - [GitHub](https://github.com/aetheria-by/aetheria/releases) — verifica degli aggiornamenti (può essere disattivata)
 
 ## Installare
@@ -177,7 +182,7 @@ ufficiale, e viceversa.
 <summary><b>Struttura del progetto</b></summary>
 
 ```
-app/src/main/java/dev/vis/weather/
+app/src/main/java/dev/aetheria/
 ├── alerts/     motore degli avvisi, notifiche, pianificazione (WorkManager + sveglie esatte)
 ├── data/       client Open-Meteo, modelli, astronomia (pianeti, meteore, eclissi,
 │               satelliti, puntatore del cielo, pianificatore di foto), preferenze, cache
@@ -198,43 +203,35 @@ di colore.
 ## Segnalare un bug
 
 Apri un [issue in questo repository](https://github.com/aetheria-by/aetheria/issues).
-I bug si segnalano qui, non nel repository originale.
 
 ## Crediti
 
-- Questa app è basata su **Expressive Weather by visiuun** —
-  [repository originale](https://github.com/visiuun/expressive-weather) — ed è
-  stata modificata da Aetheria.
 - Previsioni e qualità dell'aria di **[Open-Meteo.com](https://open-meteo.com)**, licenza
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), a partire da servizi
-  meteorologici nazionali e dal Copernicus CAMS.
-- Nomi di luoghi e mappe © **[OpenStreetMap](https://www.openstreetmap.org/copyright)**
-  collaboratori, ODbL.
-- Meteo spaziale: **[NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov)**.
-  Elementi orbitali: **[CelesTrak](https://celestrak.org)**. Eclissi: catalogo di
-  Fred Espenak / NASA GSFC. Piogge di meteore: Organizzazione Internazionale delle Meteore (IMO).
-  Comete: elementi orbitali del **[JPL Small-Body Database](https://ssd.jpl.nasa.gov/sbdb.cgi)**.
-  Catalogo Messier: **[SEDS](https://messier.obspm.fr)**.
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), da servizi meteorologici
+  nazionali e Copernicus CAMS.
+- Nomi di luogo e mappe © **[OpenStreetMap](https://www.openstreetmap.org/copyright)**
+  contributori, ODbL.
+- Radar delle piogge: **[RainViewer](https://www.rainviewer.com)** — il credito
+  appare dove appare il radar.
+- Foto di M87* della **[Event Horizon Telescope Collaboration](https://eventhorizontelescope.org)**.
+  Le altre foto sono accreditate una a una all'interno dell'app.
 - Caratteri: **Google Sans Flex** e **Space Grotesk** (SIL Open Font License),
   **OpenDyslexic** (SIL OFL).
-- Mappa del cielo: foto reali di nebulose e galassie dei
-  **[DESI Legacy Imaging Surveys](https://www.legacysurvey.org)**; foto di M87* della
-  **[Event Horizon Telescope Collaboration](https://eventhorizontelescope.org)**; texture
-  del Sole della **[NASA Solar Dynamics Observatory (SDO)](https://sdo.gsfc.nasa.gov)**;
-  pianeti confermati del **[NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu)**.
-- Disegno, movimento e colore del **Material 3 Expressive** (Google).
+- Effetto vetro smerigliato: **[backdrop](https://github.com/Kyant0/backdrop)** di Kyant0
+  (Apache-2.0).
 
 ## Licenza
 
-Il codice ha due parti, con licenze diverse — vedi il file `NOTICE` nella radice:
+Il codice di Aetheria è al cento per cento degli autori di Aetheria, riscritto da
+zero. Il testo completo della licenza è nel file `LICENSE` alla radice.
 
-- **Codice nuovo di Aetheria** (funzioni di astronomia e tutte le modifiche):
-  libero da usare, modificare e condividere per fini **non commerciali**. Aetheria non richiede alcun credito per nulla.
-- **Codice originale**: **[CC BY-NC 4.0](LICENSE)** —
-  libero da usare, modificare e condividere per fini **non commerciali**, purché
-  si indichi che cosa è stato cambiato. Il credito all'autore originale è in
-  Crediti, sopra.
-
-> Non c'è padrone, non c'è licenza da chiedere. Ciò che è stato fatto, è stato fatto per essere usato.
+È permesso prendere, leggere, copiare, studiare, insegnare, modificare e ripubblicare
+questo codice, per uso professionale, scientifico, accademico o per semplice
+curiosità — **eccetto per fini commerciali**. È vietata la commercializzazione di
+questo codice, in tutto o in parte. Una versione modificata deve dire chiaramente
+che è stata modificata e non può usare il nome Aetheria per suggerire che sia
+l'originale o che gli autori la approvino. In generale, non è richiesto alcun
+credito ad Aetheria; il credito è richiesto solo quando chi usa il codice è
+un'azienda, per uso non commerciale (gratuito).
 
 © 2026 Aetheria
