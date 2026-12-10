@@ -186,7 +186,7 @@ Abra um [issue neste repositório](https://github.com/aetheria-by/aetheria/issue
 
 ## Send me a coffee
 
-<img src="coffee.png" alt="Send me a coffee" width="120">
+<p align="center"><img src="coffee.png" alt="Send me a coffee" width="120"></p>
 
 Se o Aetheria te ajuda, podes apoiar o desenvolvimento com uma doação em cripto:
 
