@@ -186,6 +186,8 @@ Abra um [issue neste repositório](https://github.com/aetheria-by/aetheria/issue
 
 ## Send me a coffee
 
+<img src="coffee.png" alt="Send me a coffee" width="120">
+
 Se o Aetheria te ajuda, podes apoiar o desenvolvimento com uma doação em cripto:
 
 - **Solana (SOL):** `A8b2z1SBF7hPHcfKnJz9KutVXxhNGP7atZ6feiKT5L9m`
