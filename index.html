@@ -881,6 +881,24 @@
           <a class="btn btn-ghost" href="https://github.com/aetheria-by/aetheria/releases" target="_blank" rel="noopener">Releases da 13.8.121</a>
         </div>
 
+        <h3 class="fade-item" style="margin:28px 0 6px; font-size:17px; font-weight:700">Send me a coffee</h3>
+        <p class="lead fade-item" style="font-size:14.5px; margin-bottom:14px">Se o Aetheria te ajuda, podes apoiar o desenvolvimento com uma doação em cripto.</p>
+        <div class="sha-box fade-item" style="margin-bottom:10px">
+          <span style="flex:none; font-family:var(--sans); font-weight:700; font-size:13.5px; color:var(--ink); white-space:nowrap">Solana (SOL)</span>
+          <span style="flex:1">A8b2z1SBF7hPHcfKnJz9KutVXxhNGP7atZ6feiKT5L9m</span>
+          <button type="button" class="copyAddr" data-addr="A8b2z1SBF7hPHcfKnJz9KutVXxhNGP7atZ6feiKT5L9m">Copiar</button>
+        </div>
+        <div class="sha-box fade-item" style="margin-bottom:10px">
+          <span style="flex:none; font-family:var(--sans); font-weight:700; font-size:13.5px; color:var(--ink); white-space:nowrap">Bitcoin (BTC)</span>
+          <span style="flex:1">bc1qgjh0hn90pr96gxeujve879s03x4xj253wpx0gw</span>
+          <button type="button" class="copyAddr" data-addr="bc1qgjh0hn90pr96gxeujve879s03x4xj253wpx0gw">Copiar</button>
+        </div>
+        <div class="sha-box fade-item" style="margin-bottom:10px">
+          <span style="flex:none; font-family:var(--sans); font-weight:700; font-size:13.5px; color:var(--ink); white-space:nowrap">Ethereum / EVM (ETH)</span>
+          <span style="flex:1">0x81B9771802c51FB95DD0796048791e30337Ab059</span>
+          <button type="button" class="copyAddr" data-addr="0x81B9771802c51FB95DD0796048791e30337Ab059">Copiar</button>
+        </div>
+
         <div class="fineprint">
           <div class="fp"><span class="n">01</span><span>Os dados ao vivo vêm de fontes públicas: Open-Meteo, OpenStreetMap e CARTO, RainViewer, NOAA e CelesTrak. As fotos pertencem aos seus autores e missões, creditados um a um no app.</span></div>
           <div class="fp"><span class="n">02</span><span>Nenhum dado pessoal é coletado ou enviado. O app não tem servidor, conta nem telemetria.</span></div>
@@ -1032,6 +1050,19 @@
             var ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta);
             ta.select(); try{ document.execCommand("copy"); }catch(e){} document.body.removeChild(ta); done();
           }
+        });
+
+        /* ---------- copiar endereços de doação ---------- */
+        document.querySelectorAll(".copyAddr").forEach(function(btn){
+          btn.addEventListener("click", function(){
+            var txt = btn.getAttribute("data-addr");
+            function done(){ btn.textContent = "Copiado ✓"; btn.classList.add("done"); setTimeout(function(){ btn.textContent = "Copiar"; btn.classList.remove("done"); }, 2200); }
+            if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done, done); }
+            else{
+              var ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta);
+              ta.select(); try{ document.execCommand("copy"); }catch(e){} document.body.removeChild(ta); done();
+            }
+          });
         });
       })();
     </script>
