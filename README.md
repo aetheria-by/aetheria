@@ -9,7 +9,7 @@
 > da tela é o céu — observação, Lua, Via Láctea, planetas, meteoros, aurora,
 > eclipses e satélites — e o clima fica como apoio para observar. Sem contas, sem
 > anúncios, sem rastreamento, sem Google Play Services.
-
+Site: https://aetheria-by.github.io/aetheria-site/
 O código do aplicativo é cem por cento nosso: reescrito do zero pelos autores do Aetheria.
 
 Em desenvolvimento contínuo · Pacote `dev.aetheria` · Android 7.0+
