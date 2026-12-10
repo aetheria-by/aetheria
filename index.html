@@ -21,9 +21,9 @@
         --ink-faint:#7e796d;
         --line:rgba(244,241,234,.16);
         --line-soft:rgba(244,241,234,.09);
-        --gold:#e0a458;
-        --gold-bright:#f2c078;
-        --rose:#e5637f;
+        --gold:#ffffff;
+        --gold-bright:#ffffff;
+        --rose:#ffffff;
         --green:#9dc08b;
         --serif:"Fraunces", Georgia, serif;
         --sans:"Archivo", system-ui, sans-serif;
@@ -37,7 +37,7 @@
         font-family:var(--sans); font-size:16px; line-height:1.55;
         -webkit-font-smoothing:antialiased;
       }
-      ::selection{ background:var(--gold); color:#171106; }
+      ::selection{ background:var(--gold); color:#000; }
       a{ color:inherit; }
       img{ display:block; max-width:100%; }
 
@@ -90,7 +90,7 @@
       }
       .pillnav nav a:hover{ color:var(--ink); background:rgba(255,255,255,.08); }
       .pillnav .install{
-        background:var(--gold); color:#171106; font-weight:700; font-size:13.5px; white-space:nowrap;
+        background:var(--gold); color:#000; font-weight:700; font-size:13.5px; white-space:nowrap;
         padding:9px 17px; border-radius:999px; text-decoration:none;
         display:inline-flex; align-items:center; min-height:2.5rem;
       }
@@ -132,7 +132,7 @@
         min-height:3rem; transition:transform .2s, background .2s, border-color .2s;
       }
       .btn:active{ transform:scale(.97); }
-      .btn-gold{ background:var(--gold); color:#171106; }
+      .btn-gold{ background:var(--gold); color:#000; }
       .btn-gold:hover{ background:var(--gold-bright); transform:translateY(-2px); }
       .btn-ghost{ background:rgba(255,255,255,.04); color:var(--ink); border:1px solid var(--line); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); }
       .btn-ghost:hover{ border-color:rgba(244,241,234,.45); background:rgba(255,255,255,.09); transform:translateY(-2px); }
@@ -355,8 +355,8 @@
       .field .k{ font-family:var(--mono); font-size:10px; letter-spacing:.18em; color:var(--ink-faint); text-transform:uppercase; }
       .field .v{ font-size:15.5px; font-weight:600; margin-top:2px; }
       .ficha .orbit-btn{
-        display:inline-flex; margin-top:14px; background:rgba(224,164,88,.12); color:var(--gold);
-        border:1px solid rgba(224,164,88,.4); font-weight:700; font-size:13.5px;
+        display:inline-flex; margin-top:14px; background:rgba(255,255,255,.12); color:var(--gold);
+        border:1px solid rgba(255,255,255,.4); font-weight:700; font-size:13.5px;
         padding:8px 16px; border-radius:999px; text-decoration:none; min-height:2.25rem; align-items:center;
       }
       .ficha .photo-note{
@@ -482,7 +482,7 @@
       }
       .sha-box button{
         flex:none; font-family:var(--sans); font-weight:600; font-size:13px; cursor:pointer;
-        background:rgba(224,164,88,.14); color:var(--ink); border:1px solid rgba(224,164,88,.4);
+        background:rgba(255,255,255,.14); color:var(--ink); border:1px solid rgba(255,255,255,.4);
         border-radius:999px; padding:8px 16px; min-height:2.5rem;
       }
       .sha-box button.done{ background:var(--green); color:#101408; border-color:transparent; }
