@@ -7,12 +7,11 @@
 
 > **Aetheria** è un'app di astronomia per Android, centrata sulla notte: la parte
 > superiore dello schermo è il cielo — osservazione, Luna, Via Lattea, pianeti,
-> meteore, aurora, eclissi e satelliti — e il meteo resta solo un supporto per
-> osservare. Senza account, senza pubblicità, senza tracciamento, senza Google Play Services.
+> meteore, aurora, eclissi e satelliti — con i dati di supporto per osservare. Senza account, senza pubblicità, senza tracciamento, senza Google Play Services.
 
 Il codice dell'app è al cento per cento nostro: riscritto da zero dagli autori di Aetheria.
 
-In continuo sviluppo · Pacchetto `dev.aetheria` · Android 7.0+
+Versione attuale: **13.8.124** · Pacchetto `dev.aetheria` · Android 7.0+
 
 **Scarica:** [elenco delle release](https://github.com/aetheria-by/aetheria/releases) — scegli la versione e scarica l'APK.
 
@@ -32,7 +31,7 @@ La schermata iniziale riunisce l'essenziale dei due lati del cielo, in 6 sezioni
 
 Le schede **Umbral** e **Lume** (barra inferiore) riuniscono il resto: mappa del cielo,
 calendario degli eventi, puntatore del cielo, pianeti visibili, piogge di meteore, aurora e
-meteo spaziale, eclissi, satelliti, comete, catalogo Messier, ricerca di oggetti, simulatore
+attività solare, eclissi, satelliti, comete, catalogo Messier, ricerca di oggetti, simulatore
 di campo visivo, diario di osservazione e le schede di supporto all'osservazione (nuvolosità,
 precipitazioni, visibilità, qualità dell'aria, indice UV, temperatura percepita, comfort
 termico, seeing e nuvole della notte).
@@ -56,7 +55,7 @@ Il codice di ogni funzione di astronomia, in un proprio zip, si trova in
 - **Notte astronomica** — prima e ultima luce calcolate dall'elevazione del Sole (−18°), non da orari fissi
 - **ISS dal vivo sulla mappa** — posizione della stazione in tempo reale sulla mappa, con la traiettoria, la linea giorno/notte e i prossimi passaggi
 - **Passaggi di satelliti** — ISS, Tiangong e Hubble, con ora, direzione ed elevazione
-- **Aurora e meteo spaziale** — indice Kp in tempo reale e previsione di 3 giorni
+- **Aurora e attività solare** — indice Kp in tempo reale e previsione di 3 giorni
 - **Diario di osservazione** — registrare ciò che si è visto, con data, luogo e note, salvato solo sul dispositivo, senza account né cloud; con registrazione "quasi" (c'ero quasi, ma si è annuvolato; è apparso per 3 minuti e poi è sparito; solo con la coda dell'occhio) ed esportazione e importazione del diario in un file locale, con testi, audio e foto
 - **Lista della notte** — con i bersagli scelti prima di uscire e segnati man mano che li si trova
 - **Memoria del cielo locale** — lo storico di seeing, Via Lattea e rugiada di quel luogo, solo sul dispositivo, senza account né cloud

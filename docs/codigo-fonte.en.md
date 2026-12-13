@@ -1,6 +1,6 @@
 # Source code
 
-The published code lives in `app/src/main/java/dev/vis/weather/`. Code comments are in English, the common working language in programming; this guide translates the structure and the role of each part.
+The published code lives in `codigo/dev/aetheria/`. Code comments are in English, the common working language in programming; this guide translates the structure and the role of each part.
 
 ## Data and astronomy
 

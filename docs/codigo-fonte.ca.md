@@ -1,6 +1,6 @@
 # Codi font
 
-El codi publicat viu a `app/src/main/java/dev/vis/weather/`. Els comentaris del codi són en anglès, la llengua de treball comuna en programació; aquesta guia tradueix l'estructura i la funció de cada part.
+El codi publicat viu a `codigo/dev/aetheria/`. Els comentaris del codi són en anglès, la llengua de treball comuna en programació; aquesta guia tradueix l'estructura i la funció de cada part.
 
 ## Dades i astronomia
 

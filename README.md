@@ -7,10 +7,10 @@
 
 > **Aetheria** é um aplicativo de astronomia para Android, centrado na noite: o topo
 > da tela é o céu — observação, Lua, Via Láctea, planetas, meteoros, aurora,
-> eclipses e satélites — e o clima fica como apoio para observar. Sem contas, sem
+> eclipses e satélites — com os dados de apoio para observar. Sem contas, sem
 > anúncios, sem rastreamento, sem Google Play Services.
 
-Versão atual: **13.8 (estável)** · Pacote `dev.aetheria` · Android 7.0+
+Versão atual: **13.8.124** · Pacote `dev.aetheria` · Android 7.0+
 
 **Baixar:** [lista de releases](https://github.com/aetheria-by/aetheria/releases) — escolha a versão e baixe o APK.
 
@@ -30,7 +30,7 @@ A tela inicial reúne o essencial dos dois lados do céu, em 6 seções:
 
 As guias **Umbral** e **Lume** (barra inferior) reúnem o restante: mapa do céu,
 calendário de eventos, apontador do céu, planetas visíveis, chuvas de meteoros,
-aurora e clima espacial, eclipses, satélites, cometas, catálogo Messier, busca de
+aurora e atividade solar, eclipses, satélites, cometas, catálogo Messier, busca de
 objetos, simulador de campo de visão, diário de observação e os cartões de apoio
 à observação (nebulosidade, precipitação, visibilidade, qualidade do ar, índice UV,
 sensação térmica, conforto térmico, seeing e nuvens da noite).
@@ -42,7 +42,7 @@ sensação térmica, conforto térmico, seeing e nuvens da noite).
 - **Janela da Via Láctea** — quando o núcleo galáctico está acima do horizonte durante a noite astronômica
 - **Planetas visíveis** — Mercúrio a Saturno, por elementos keplerianos (JPL), com altura, direção, magnitude, nascer e pôr
 - **Chuvas de meteoros** — 17 chuvas (IMO 2026), pico, ZHR, radiante, corpo parental e a Lua na noite do pico
-- **Aurora e clima espacial** — índice Kp em tempo real e previsão de 3 dias (NOAA SWPC)
+- **Aurora e atividade solar** — índice Kp em tempo real e previsão de 3 dias (NOAA SWPC)
 - **Eclipses** — 24 eventos 2026–2030 (Espenak/NASA), com visibilidade no Brasil
 - **Apontador do céu** — guiado: o melhor alvo visível agora lidera, com a instrução direta ("Aponta o celular para NNO 329°, 88° acima do horizonte") e uma seta ao vivo que indica para onde virar e quanto subir ou descer; por baixo fica a lista do que está na direção para onde o celular aponta (planetas, Lua, núcleo da Via Láctea, objetos de Messier e constelações), com direção, altura, melhor hora para foto, equipamento necessário e dicas de foto
 - **Mapa do céu completo** — carta celeste desenhada e ao vivo, só linhas finas a ligar as estrelas e rótulos, sem figuras nem foto de fundo; estrelas, constelações, objetos de Messier, planetas, Lua e núcleo da Via Láctea, com −1 h / agora / +1 h

@@ -1,41 +1,41 @@
-# Funcionalitats d’Aetheria — codi
+# Funcionalitats de l'Aetheria — codis
 
-Cada funcionalitat d’Aetheria té el codi en un zip propi, en les versions de la 13.8.124. L’ús està autoritzat només per a fins no comercials. Aetheria no demana crèdit.
+Cada funcionalitat de l'Aetheria té el codi en un zip propi, en les versions de la 13.8.124. L'ús és autoritzat només per a fins no comercials. L'Aetheria no demana crèdit per a si.
 
-Els zips són retalls de codi, no aplicacions independents: sols no compilen ni funcionen — depenen del codi base de l’aplicació, que no hi és inclòs.
+Els zips són retalls del codi, no aplicacions independents: sols, no compilen ni funcionen — depenen del codi base de l'aplicació, que ha quedat fora.
 
-- [Carta del cel](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/carta-do-ceu.zip) — carta-do-ceu.zip
-- [Constel·lacions animades](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/constelacoes-animadas.zip) — constelacoes-animadas.zip
-- [Òrbita i zoom als planetes](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/orbita-zoom-planetas.zip) — orbita-zoom-planetas.zip
-- [Targetes de detall](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/cartoes-detalhe.zip) — cartoes-detalhe.zip
-- [Realitat augmentada](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/realidade-aumentada.zip) — realidade-aumentada.zip
-- [Catàleg Messier](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/catalogo-messier.zip) — catalogo-messier.zip
-- [Llunes dels planetes](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/luas-dos-planetas.zip) — luas-dos-planetas.zip
-- [Fotos reals](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fotos-reais.zip) — fotos-reais.zip
-- [Fotos baixades](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fotos-baixadas.zip) — fotos-baixadas.zip
-- [Cerca d’objectes](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/busca-de-objetos.zip) — busca-de-objetos.zip
-- [Apuntador](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/apontador.zip) — apontador.zip
-- [Càlculs astronòmics](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/calculos-astronomicos.zip) — calculos-astronomicos.zip
-- [Esdeveniments del cel](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/eventos-do-ceu.zip) — eventos-do-ceu.zip
-- [Satèl·lits i ISS](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/satelites-e-iss.zip) — satelites-e-iss.zip
-- [Camp de visió](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/campo-de-visao.zip) — campo-de-visao.zip
-- [Diari d’observació](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/diario-de-observacao.zip) — diario-de-observacao.zip
-- [Cossos menors i història](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/corpos-menores-e-historia.zip) — corpos-menores-e-historia.zip
-- [Widgets d’astronomia](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/widgets-de-astronomia.zip) — widgets-de-astronomia.zip
-- [Calculadora d’astrofotografia](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/calculadora-astrofotografia.zip) — calculadora-astrofotografia.zip
-- [Avisos remots](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/avisos-remotos.zip) — avisos-remotos.zip
-- [Verificació d’actualització](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/verificacao-de-atualizacao.zip) — verificacao-de-atualizacao.zip
-- [Alertes i notificacions](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/alertas-e-notificacoes.zip) — alertas-e-notificacoes.zip
-- [Mode nit vermella](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/modo-noite-vermelha.zip) — modo-noite-vermelha.zip
-- [So ambiental](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/som-ambiente.zip) — som-ambiente.zip
-- [La teva activitat](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/sua-atividade.zip) — sua-atividade.zip
-- [Eines de la nit](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/ferramentas-da-noite.zip) — ferramentas-da-noite.zip
-- [Mapa](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/mapa.zip) — mapa.zip
-- [Vidre i aparença](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/vidro-e-aparencia.zip) — vidro-e-aparencia.zip
-- [Píndola de navegació](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/pilula-de-navegacao.zip) — pilula-de-navegacao.zip
-- [Física del toc](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fisica-de-toque.zip) — fisica-de-toque.zip
-- [Hàptics](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/hapticos.zip) — hapticos.zip
-- [Llocs](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/locais.zip) — locais.zip
-- [Índexs d’observació](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/indices-de-observacao.zip) — indices-de-observacao.zip
-- [Dades i fonts](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/dados-e-fontes.zip) — dados-e-fontes.zip
-- [Benvinguda](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/boas-vindas.zip) — boas-vindas.zip
+- [Carta del cel](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/carta-do-ceu.zip) — el mapa del cel en temps real: estrelles, constel·lacions, planetes, Lluna i Via Làctia; tocar un objecte obre la seva fitxa. carta-do-ceu.zip (163 KB)
+- [Constel·lacions animades](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/constelacoes-animadas.zip) — de tant en tant una constel·lació dibuixa les línies brillants i desapareix; amb zoom apareix el traç permanent. constelacoes-animadas.zip (3 KB)
+- [Òrbita i zoom als planetes](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/orbita-zoom-planetas.zip) — el mapa d'òrbita de cada planeta, amb totes les llunes a distàncies properes a les reals; des del mapa del Sol es pot entrar a l'òrbita d'un planeta. orbita-zoom-planetas.zip (44 KB)
+- [Fitxes de detall](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/cartoes-detalhe.zip) — la fitxa completa de qualsevol objecte: descripció, dades i foto real. cartoes-detalhe.zip (164 KB)
+- [Realitat augmentada](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/realidade-aumentada.zip) — apunta el mòbil al cel i veu els objectes sobreposats al cel real. realidade-aumentada.zip (77 KB)
+- [Catàleg Messier](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/catalogo-messier.zip) — els 110 objectes Messier, tots amb foto real. catalogo-messier.zip (12 KB)
+- [Llunes dels planetes](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/luas-dos-planetas.zip) — totes les llunes dels planetes, amb les dades de cadascuna. luas-dos-planetas.zip (12 KB)
+- [Fotos reals](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fotos-reais.zip) — les fotos reals dels objectes de l'aplicació, amb els crèdits. fotos-reais.zip (65,3 MB)
+- [Fotos baixades](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fotos-baixadas.zip) — les fotos reals es baixen una vegada en la primera obertura i es guarden al dispositiu, amb el manifest de les 217 fotos. fotos-baixadas.zip (19 KB)
+- [Cerca d'objectes](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/busca-de-objetos.zip) — cerca qualsevol objecte o cos i obre la seva fitxa. busca-de-objetos.zip (37 KB)
+- [Apuntador](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/apontador.zip) — apunta a un objecte del cel i guia fins a trobar-lo. apontador.zip (15 KB)
+- [Càlculs astronòmics](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/calculos-astronomicos.zip) — posicions, sortida i posta del Sol i de la Lluna, visibilitat i activitat solar. calculos-astronomicos.zip (19 KB)
+- [Esdeveniments del cel](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/eventos-do-ceu.zip) — eclipsis, pluges de meteors, cometes i l'agenda del cel. eventos-do-ceu.zip (19 KB)
+- [Satèl·lits i ISS](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/satelites-e-iss.zip) — la posició en directe de l'ISS i els satèl·lits al voltant de la Terra. satelites-e-iss.zip (22 KB)
+- [Camp de visió](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/campo-de-visao.zip) — simula el camp de visió per planificar fotos del cel. campo-de-visao.zip (10 KB)
+- [Diari d'observació](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/diario-de-observacao.zip) — registra les teves observacions del cel, amb fotos i àudio. diario-de-observacao.zip (23 KB)
+- [Cossos menors i història](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/corpos-menores-e-historia.zip) — asteroides, objectes històrics i astrònoms. corpos-menores-e-historia.zip (9 KB)
+- [Widgets d'astronomia](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/widgets-de-astronomia.zip) — els widgets d'astronomia per a la pantalla inicial. widgets-de-astronomia.zip (26 KB)
+- [Calculadora d'astrofotografia](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/calculadora-astrofotografia.zip) — temps d'exposició amb i sense seguidor (regles dels 500 i NPF), exposició de la Lluna per la regla Looney 11 i avisos d'arrossegament i brillantor excessiva. calculadora-astrofotografia.zip (12 KB)
+- [Avisos remots](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/avisos-remotos.zip) — avisos mostrats en obrir l'aplicació, llegits d'un fitxer publicat sense necessitar actualització; text per idioma i filtre per versió. avisos-remotos.zip (4 KB)
+- [Verificació d'actualitzacions](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/verificacao-de-atualizacao.zip) — verifica si hi ha una versió nova a GitHub, prefereix l'APK signat i ignora el debug, i ofereix la targeta d'actualització. verificacao-de-atualizacao.zip (11 KB)
+- [Alertes i notificacions](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/alertas-e-notificacoes.zip) — esdeveniments del cel, passades de l'ISS i el cel d'aquesta nit. alertas-e-notificacoes.zip (51 KB)
+- [Mode nit vermella](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/modo-noite-vermelha.zip) — pantalla vermella per preservar la visió nocturna. modo-noite-vermelha.zip (2 KB)
+- [So ambient](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/som-ambiente.zip) — so ambient en l'exploració del cel. som-ambiente.zip (11 KB)
+- [La teva activitat](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/sua-atividade.zip) — dies seguits, rècords i condicions vistes. sua-atividade.zip (5 KB)
+- [Eines de la nit](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/ferramentas-da-noite.zip) — finestra fosca, llista de la nit, blackout i ulls. ferramentas-da-noite.zip (18 KB)
+- [Mapa](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/mapa.zip) — el mapa del lloc d'observació. mapa.zip (40 KB)
+- [Vidre i aparença](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/vidro-e-aparencia.zip) — modes Translúcid, Desenfocament i Opac, amb desenfocament i translucidesa ajustables. vidro-e-aparencia.zip (30 KB)
+- [Píndola de navegació](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/pilula-de-navegacao.zip) — la barra compacta de les tres pestanyes, amb la cerca al costat. pilula-de-navegacao.zip (8 KB)
+- [Física del toc](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fisica-de-toque.zip) — encongiment en prémer i retorn amb molla, en tot el que es toca. fisica-de-toque.zip (7 KB)
+- [Hàptics](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/hapticos.zip) — vibracions amb significat: selecció, interruptor, confirmació. hapticos.zip (4 KB)
+- [Llocs](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/locais.zip) — lloc actual i llocs d'observació desats. locais.zip (8 KB)
+- [Índexs d'observació](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/indices-de-observacao.zip) — puntuació del cel i condicions per observar. indices-de-observacao.zip (11 KB)
+- [Dades i fonts](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/dados-e-fontes.zip) — els crèdits exigits de les fonts de dades i fotos. dados-e-fontes.zip (3 KB)
+- [Benvinguda](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/boas-vindas.zip) — l'obertura de l'aplicació: les teves dades es queden amb tu. boas-vindas.zip (4 KB)

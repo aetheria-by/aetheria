@@ -1,6 +1,6 @@
 # Código fonte
 
-O código publicado vive em `app/src/main/java/dev/vis/weather/`. Os comentários no código estão em inglês, a língua comum de trabalho em programação; este guia traduz a estrutura e a função de cada parte.
+O código publicado vive em `codigo/dev/aetheria/`. Os comentários no código estão em inglês, a língua comum de trabalho em programação; este guia traduz a estrutura e a função de cada parte.
 
 ## Dados e astronomia
 

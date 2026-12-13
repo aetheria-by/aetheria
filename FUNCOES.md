@@ -4,38 +4,38 @@ Cada funcionalidade do Aetheria tem o código num zip próprio, nas versões da 
 
 Os zips são recortes do código, não aplicativos independentes: sozinhos, não compilam nem funcionam — dependem do código-base do aplicativo, que ficou de fora.
 
-- [Carta do céu](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/carta-do-ceu.zip) — carta-do-ceu.zip
-- [Constelações animadas](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/constelacoes-animadas.zip) — constelacoes-animadas.zip
-- [Órbita e zoom nos planetas](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/orbita-zoom-planetas.zip) — orbita-zoom-planetas.zip
-- [Cartões de detalhe](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/cartoes-detalhe.zip) — cartoes-detalhe.zip
-- [Realidade aumentada](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/realidade-aumentada.zip) — realidade-aumentada.zip
-- [Catálogo Messier](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/catalogo-messier.zip) — catalogo-messier.zip
-- [Luas dos planetas](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/luas-dos-planetas.zip) — luas-dos-planetas.zip
-- [Fotos reais](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fotos-reais.zip) — fotos-reais.zip
-- [Fotos baixadas](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fotos-baixadas.zip) — fotos-baixadas.zip
-- [Busca de objetos](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/busca-de-objetos.zip) — busca-de-objetos.zip
-- [Apontador](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/apontador.zip) — apontador.zip
-- [Cálculos astronômicos](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/calculos-astronomicos.zip) — calculos-astronomicos.zip
-- [Eventos do céu](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/eventos-do-ceu.zip) — eventos-do-ceu.zip
-- [Satélites e ISS](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/satelites-e-iss.zip) — satelites-e-iss.zip
-- [Campo de visão](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/campo-de-visao.zip) — campo-de-visao.zip
-- [Diário de observação](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/diario-de-observacao.zip) — diario-de-observacao.zip
-- [Corpos menores e história](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/corpos-menores-e-historia.zip) — corpos-menores-e-historia.zip
-- [Widgets de astronomia](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/widgets-de-astronomia.zip) — widgets-de-astronomia.zip
-- [Calculadora de astrofotografia](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/calculadora-astrofotografia.zip) — calculadora-astrofotografia.zip
-- [Avisos remotos](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/avisos-remotos.zip) — avisos-remotos.zip
-- [Verificação de atualização](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/verificacao-de-atualizacao.zip) — verificacao-de-atualizacao.zip
-- [Alertas e notificações](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/alertas-e-notificacoes.zip) — alertas-e-notificacoes.zip
-- [Modo noite vermelha](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/modo-noite-vermelha.zip) — modo-noite-vermelha.zip
-- [Som ambiente](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/som-ambiente.zip) — som-ambiente.zip
-- [Sua atividade](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/sua-atividade.zip) — sua-atividade.zip
-- [Ferramentas da noite](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/ferramentas-da-noite.zip) — ferramentas-da-noite.zip
-- [Mapa](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/mapa.zip) — mapa.zip
-- [Vidro e aparência](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/vidro-e-aparencia.zip) — vidro-e-aparencia.zip
-- [Pílula de navegação](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/pilula-de-navegacao.zip) — pilula-de-navegacao.zip
-- [Física de toque](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fisica-de-toque.zip) — fisica-de-toque.zip
-- [Hápticos](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/hapticos.zip) — hapticos.zip
-- [Locais](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/locais.zip) — locais.zip
-- [Índices de observação](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/indices-de-observacao.zip) — indices-de-observacao.zip
-- [Dados e fontes](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/dados-e-fontes.zip) — dados-e-fontes.zip
-- [Boas-vindas](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/boas-vindas.zip) — boas-vindas.zip
+- [Carta do céu](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/carta-do-ceu.zip) — o mapa do céu em tempo real: estrelas, constelações, planetas, Lua e Via Láctea; tocar num objeto abre a ficha dele. carta-do-ceu.zip (163 KB)
+- [Constelações animadas](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/constelacoes-animadas.zip) — de vez em quando uma constelação desenha as linhas brilhosas e some; com zoom o traço permanente aparece. constelacoes-animadas.zip (3 KB)
+- [Órbita e zoom nos planetas](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/orbita-zoom-planetas.zip) — o mapa de órbita de cada planeta, com todas as luas nas distâncias próximas das reais; do mapa do Sol dá para entrar na órbita de um planeta. orbita-zoom-planetas.zip (44 KB)
+- [Cartões de detalhe](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/cartoes-detalhe.zip) — a ficha completa de qualquer objeto: descrição, dados e foto real. cartoes-detalhe.zip (164 KB)
+- [Realidade aumentada](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/realidade-aumentada.zip) — aponta o celular para o céu e vê os objetos sobrepostos ao céu real. realidade-aumentada.zip (77 KB)
+- [Catálogo Messier](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/catalogo-messier.zip) — os 110 objetos Messier, todos com foto real. catalogo-messier.zip (12 KB)
+- [Luas dos planetas](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/luas-dos-planetas.zip) — todas as luas dos planetas, com os dados de cada uma. luas-dos-planetas.zip (12 KB)
+- [Fotos reais](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fotos-reais.zip) — as fotos reais dos objetos do aplicativo, com os créditos. fotos-reais.zip (65,3 MB)
+- [Fotos baixadas](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fotos-baixadas.zip) — as fotos reais são baixadas uma vez na primeira abertura e guardadas no aparelho, com o manifesto das 217 fotos. fotos-baixadas.zip (19 KB)
+- [Busca de objetos](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/busca-de-objetos.zip) — procura qualquer objeto ou corpo e abre a ficha dele. busca-de-objetos.zip (37 KB)
+- [Apontador](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/apontador.zip) — aponta para um objeto no céu e guia até encontrá-lo. apontador.zip (15 KB)
+- [Cálculos astronômicos](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/calculos-astronomicos.zip) — posições, nascer e pôr do Sol e da Lua, visibilidade e atividade solar. calculos-astronomicos.zip (19 KB)
+- [Eventos do céu](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/eventos-do-ceu.zip) — eclipses, chuvas de meteoros, cometas e a agenda do céu. eventos-do-ceu.zip (19 KB)
+- [Satélites e ISS](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/satelites-e-iss.zip) — a posição ao vivo da ISS e os satélites ao redor da Terra. satelites-e-iss.zip (22 KB)
+- [Campo de visão](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/campo-de-visao.zip) — simula o campo de visão para planejar fotos do céu. campo-de-visao.zip (10 KB)
+- [Diário de observação](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/diario-de-observacao.zip) — registra as suas observações do céu, com fotos e áudio. diario-de-observacao.zip (23 KB)
+- [Corpos menores e história](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/corpos-menores-e-historia.zip) — asteroides, objetos históricos e os astrônomos. corpos-menores-e-historia.zip (9 KB)
+- [Widgets de astronomia](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/widgets-de-astronomia.zip) — os widgets de astronomia para a tela inicial. widgets-de-astronomia.zip (26 KB)
+- [Calculadora de astrofotografia](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/calculadora-astrofotografia.zip) — tempos de exposição sem e com rastreador (regras dos 500 e NPF), exposição da Lua pela regra Looney 11 e avisos de arrasto e de brilho excessivo. calculadora-astrofotografia.zip (12 KB)
+- [Avisos remotos](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/avisos-remotos.zip) — avisos mostrados na abertura do aplicativo, lidos de um ficheiro publicado sem precisar de atualização; versão por idioma e filtro por versão. avisos-remotos.zip (4 KB)
+- [Verificação de atualização](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/verificacao-de-atualizacao.zip) — verifica se há versão nova no GitHub, prefere o APK assinado e ignora o debug, e oferece o card de atualização. verificacao-de-atualizacao.zip (11 KB)
+- [Alertas e notificações](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/alertas-e-notificacoes.zip) — eventos do céu, passagens da ISS e o céu desta noite. alertas-e-notificacoes.zip (51 KB)
+- [Modo noite vermelha](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/modo-noite-vermelha.zip) — tela vermelha para preservar a visão noturna. modo-noite-vermelha.zip (2 KB)
+- [Som ambiente](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/som-ambiente.zip) — som ambiente na exploração do céu. som-ambiente.zip (11 KB)
+- [Sua atividade](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/sua-atividade.zip) — dias seguidos, recordes e condições vistas. sua-atividade.zip (5 KB)
+- [Ferramentas da noite](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/ferramentas-da-noite.zip) — janela escura, lista da noite, blackout e olhos. ferramentas-da-noite.zip (18 KB)
+- [Mapa](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/mapa.zip) — o mapa do lugar de observação. mapa.zip (40 KB)
+- [Vidro e aparência](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/vidro-e-aparencia.zip) — modos Translúcido, Desfoque e Opaco, com desfoque e translucidez ajustáveis. vidro-e-aparencia.zip (30 KB)
+- [Pílula de navegação](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/pilula-de-navegacao.zip) — a barra compacta das três abas, com busca ao lado. pilula-de-navegacao.zip (8 KB)
+- [Física de toque](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/fisica-de-toque.zip) — encolher ao pressionar e volta com mola, em tudo o que se toca. fisica-de-toque.zip (7 KB)
+- [Hápticos](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/hapticos.zip) — vibrações com significado: seleção, interruptor, confirmação. hapticos.zip (4 KB)
+- [Locais](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/locais.zip) — local atual e locais salvos de observação. locais.zip (8 KB)
+- [Índices de observação](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/indices-de-observacao.zip) — pontuação do céu e condições para observar. indices-de-observacao.zip (11 KB)
+- [Dados e fontes](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/dados-e-fontes.zip) — os créditos exigidos das fontes de dados e fotos. dados-e-fontes.zip (3 KB)
+- [Boas-vindas](https://github.com/aetheria-by/aetheria/releases/download/funcionalidades-astronomia/boas-vindas.zip) — a abertura do aplicativo: os seus dados ficam consigo. boas-vindas.zip (4 KB)

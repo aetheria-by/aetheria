@@ -7,12 +7,11 @@
 
 > **Aetheria** is an astronomy app for Android, centred on the night: the top
 > of the screen is the sky — observing, the Moon, the Milky Way, planets, meteors,
-> aurora, eclipses and satellites — and the weather is only there to support
-> observing. No accounts, no adverts, no tracking, no Google Play Services.
+> aurora, eclipses and satellites — with supporting data for observing. No accounts, no adverts, no tracking, no Google Play Services.
 
 The app's code is 100% our own: rewritten from scratch by the authors of Aetheria.
 
-In continuous development · Package `dev.aetheria` · Android 7.0+
+Current version: **13.8.124** · Package `dev.aetheria` · Android 7.0+
 
 **Download:** [releases list](https://github.com/aetheria-by/aetheria/releases) — pick a version and download the APK.
 
@@ -32,7 +31,7 @@ The home screen brings together the essentials from both sides of the sky, in 6 
 
 The **Umbral** and **Lume** tabs (bottom bar) bring together the rest: full sky chart,
 astronomy events calendar, sky pointer, visible planets, meteor showers, aurora and space
-weather, eclipses, satellites, bright comets, Messier catalogue, object search, field-of-view
+data, eclipses, satellites, bright comets, Messier catalogue, object search, field-of-view
 simulator, observation diary and the observation-support cards (cloud cover, precipitation,
 visibility, air quality, UV index, feels-like temperature, thermal comfort, seeing and night clouds).
 
@@ -55,7 +54,7 @@ The code for each astronomy feature, in its own zip, is at
 - **Astronomical night** — first and last light calculated from the Sun's elevation (−18°), not fixed times
 - **Live ISS on the map** — the station's position in real time on the map, with its track, the day/night line and the next passes
 - **Satellite passes** — ISS, Tiangong and Hubble, with time, direction and elevation
-- **Aurora and space weather** — Kp index in real time and 3-day forecast
+- **Aurora and solar activity** — Kp index in real time and 3-day forecast
 - **Observation diary** — record what you saw, with date, place and notes, stored only on the device, with no account and no cloud; with "Almost" entries (almost there, but it clouded over; it appeared for 3 minutes and was gone; only out of the corner of the eye) and diary export and import as a local file, with texts, audio and photos
 - **Night list** — with the targets chosen before going out, marked as you find them
 - **Local sky memory** — the history of seeing, the Milky Way and dew for that place, only on the device, with no account and no cloud

@@ -7,11 +7,11 @@
 
 > **Aetheria** és una aplicació d'astronomia per a Android, centrada en la nit: la
 > part superior de la pantalla és el cel — observació, Lluna, Via Làctia,
-> planetes, meteors, aurora, eclipsis i satèl·lits — i el clima només hi és com a suport per a observar. Sense comptes, sense anuncis, sense seguiment, sense Google Play Services.
+> planetes, meteors, aurora, eclipsis i satèl·lits — amb les dades de suport per a observar. Sense comptes, sense anuncis, sense seguiment, sense Google Play Services.
 
 El codi de l'aplicació és cent per cent nostre: reescrit des de zero pels autors d'Aetheria.
 
-En desenvolupament continu · Paquet `dev.aetheria` · Android 7.0+
+Versió actual: **13.8.124** · Paquet `dev.aetheria` · Android 7.0+
 
 **Baixa:** [llista de versions](https://github.com/aetheria-by/aetheria/releases) — tria la versió i baixa l'APK.
 
@@ -31,7 +31,7 @@ La pantalla inicial reuneix l'essencial dels dos costats del cel, en 6 seccions:
 
 Les pestanyes **Umbral** i **Lume** (barra inferior) reuneixen la resta: mapa complet del cel,
 calendari d'esdeveniments astronòmics, apuntador del cel, planetes visibles, pluges de meteors,
-aurora i clima espacial, eclipsis, satèl·lits, cometes brillants, catàleg Messier, cerca
+aurora i activitat solar, eclipsis, satèl·lits, cometes brillants, catàleg Messier, cerca
 d'objectes, simulador de camp de visió, diari d'observació i les targetes de suport a
 l'observació (nuvolositat, precipitació, visibilitat, qualitat de l'aire, índex UV, sensació
 tèrmica, confort tèrmic, seeing i núvols de la nit).
@@ -55,7 +55,7 @@ El codi de cada funcionalitat d'astronomia, en un zip propi, és a
 - **Nit astronòmica** — primera i darrera llum calculades per l'elevació del Sol (−18°), no per horaris fixos
 - **ISS en directe al mapa** — posició de l'estació en temps real al mapa, amb la trajectòria, la línia dia/nit i els pròxims passos
 - **Passos de satèl·lits** — ISS, Tiangong i Hubble, amb hora, direcció i elevació
-- **Aurora i clima espacial** — índex Kp en temps real i previsió de 3 dies
+- **Aurora i activitat solar** — índex Kp en temps real i previsió de 3 dies
 - **Diari d'observació** — registrar el que s'ha vist, amb data, lloc i notes, guardat només a l'aparell, sense compte ni núvol; amb registre "gairebé" (gairebé, però es va ennuvolar; va aparèixer 3 minuts i va desaparèixer; només amb el canto de l'ull) i exportació i importació del diari en un fitxer local, amb textos, àudios i fotos
 - **Llista de la nit** — amb els objectius triats abans de sortir i marcats a mesura que es troben
 - **Memòria del cel local** — l'historial de seeing, Via Làctia i rosada d'aquell lloc, només a l'aparell, sense compte ni núvol

@@ -1,6 +1,6 @@
 # Codice sorgente
 
-Il codice pubblicato si trova in `app/src/main/java/dev/vis/weather/`. I commenti nel codice sono in inglese, la lingua di lavoro comune nella programmazione; questa guida traduce la struttura e la funzione di ogni parte.
+Il codice pubblicato si trova in `codigo/dev/aetheria/`. I commenti nel codice sono in inglese, la lingua di lavoro comune nella programmazione; questa guida traduce la struttura e la funzione di ogni parte.
 
 ## Dati e astronomia
 
