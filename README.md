@@ -32,7 +32,7 @@ As guias **Umbral** e **Lume** (barra inferior) reúnem o restante: mapa do céu
 calendário de eventos, apontador do céu, planetas visíveis, chuvas de meteoros,
 aurora e atividade solar, eclipses, satélites, cometas, catálogo Messier, busca de
 objetos, simulador de campo de visão, diário de observação e os cartões de apoio
-à observação (nebulosidade, precipitação, visibilidade, qualidade do ar, índice UV,
+à observação (nebulosidade, visibilidade, qualidade do ar, índice UV,
 sensação térmica, conforto térmico, seeing e nuvens da noite).
 
 ## Funções de astronomia
@@ -42,7 +42,7 @@ sensação térmica, conforto térmico, seeing e nuvens da noite).
 - **Janela da Via Láctea** — quando o núcleo galáctico está acima do horizonte durante a noite astronômica
 - **Planetas visíveis** — Mercúrio a Saturno, por elementos keplerianos (JPL), com altura, direção, magnitude, nascer e pôr
 - **Chuvas de meteoros** — 17 chuvas (IMO 2026), pico, ZHR, radiante, corpo parental e a Lua na noite do pico
-- **Aurora e atividade solar** — índice Kp em tempo real e previsão de 3 dias (NOAA SWPC)
+- **Aurora e atividade solar** — índice Kp em tempo real e para os próximos 3 dias (NOAA SWPC)
 - **Eclipses** — 24 eventos 2026–2030 (Espenak/NASA), com visibilidade no Brasil
 - **Apontador do céu** — guiado: o melhor alvo visível agora lidera, com a instrução direta ("Aponta o celular para NNO 329°, 88° acima do horizonte") e uma seta ao vivo que indica para onde virar e quanto subir ou descer; por baixo fica a lista do que está na direção para onde o celular aponta (planetas, Lua, núcleo da Via Láctea, objetos de Messier e constelações), com direção, altura, melhor hora para foto, equipamento necessário e dicas de foto
 - **Mapa do céu completo** — carta celeste desenhada e ao vivo, só linhas finas a ligar as estrelas e rótulos, sem figuras nem foto de fundo; estrelas, constelações, objetos de Messier, planetas, Lua e núcleo da Via Láctea, com −1 h / agora / +1 h
@@ -55,7 +55,7 @@ sensação térmica, conforto térmico, seeing e nuvens da noite).
 - **Nuvens hora a hora da noite** — gráfico da nebulosidade ao longo da noite astronômica, para planear a saída
 - **Nascer e pôr da Lua** — horas do nascer e do pôr da Lua e a percentagem iluminada, junto ao calendário lunar
 - **Diário de observação** — registar o que se viu, com data, lugar e notas, guardado só no aparelho, sem conta nem nuvem
-- **Previsão de seeing** — estabilidade do ar para astrofotografia esta noite, a partir de nebulosidade, vento e humidade
+- **Seeing** — estabilidade do ar para astrofotografia esta noite, a partir de nebulosidade, vento e humidade
 - **Passagens de satélites** — ISS, Tiangong e Hubble, com hora, direção e elevação (TLEs do CelesTrak)
 - **Planejador de foto** — melhor noite e hora nos próximos 30 dias para Via Láctea, Lua ou planeta
 - **Alerta de orvalho** — avisa quando o orvalho pode embaçar a lente
@@ -86,7 +86,7 @@ própria, com configurações, explicação do funcionamento e botão de teste.
 
 Aparência moderna e profissional, com os componentes do
 Material 3 Expressive: tema Sistema / Claro / Escuro, Preto OLED, cores do plano
-de fundo (Material You) ou personalizadas, cantos arredondados, cartões preenchidos.
+de fundo (Material You), cantos arredondados e cartões nos modos Translúcido, Desfoque e Opaco.
 Três fontes: **Padrão** (Google Sans Flex), **Espacial** (Space Grotesk) e **Dislexia** (OpenDyslexic, com maior espaçamento entre letras e linhas).
 
 ## Privacidade
@@ -95,10 +95,11 @@ Três fontes: **Padrão** (Google Sans Flex), **Espacial** (Space Grotesk) e **D
 - A localização serve apenas para calcular o céu e obter o nome do lugar.
 - **Sem Google Play Services**: a localização usa o `LocationManager` do Android, e o app funciona em ROMs sem Google (GrapheneOS, LineageOS, CalyxOS, /e/OS).
 - O aplicativo só se conecta a:
-  - [Open-Meteo](https://open-meteo.com) — previsão, qualidade do ar e busca de lugares (CC BY 4.0)
+  - [Open-Meteo](https://open-meteo.com) — dados, qualidade do ar e busca de lugares (CC BY 4.0)
   - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) — nome do lugar
   - [NOAA SWPC](https://services.swpc.noaa.gov) — índice Kp (domínio público, governo dos EUA)
   - [CelesTrak](https://celestrak.org) — elementos orbitais (TLEs) de satélites
+  - [RainViewer](https://www.rainviewer.com) — radar no mapa
   - [GitHub](https://github.com/aetheria-by/aetheria/releases) — verificação de atualizações (pode ser desligada)
 
 ## Instalar
@@ -174,9 +175,10 @@ app/src/main/java/dev/aetheria/
 ```
 
 Feito com Kotlin, Jetpack Compose, Material 3 Expressive, Jetpack Glance e
-WorkManager. A única outra biblioteca é o
+WorkManager. As outras bibliotecas são o
 [material-color-utilities](https://github.com/jordond/MaterialKolor) para os esquemas
-de cor.
+de cor e o [Kyant0/backdrop](https://github.com/Kyant0/backdrop) para o desfoque
+de fundo.
 
 </details>
 
@@ -196,19 +198,19 @@ Se o Aetheria te ajuda, podes apoiar o desenvolvimento com uma doação em cript
 
 ## Créditos
 
-- Previsão e qualidade do ar por **[Open-Meteo.com](https://open-meteo.com)**, licença
+- Dados e qualidade do ar por **[Open-Meteo.com](https://open-meteo.com)**, licença
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Nomes de lugares e mapas © **[OpenStreetMap](https://www.openstreetmap.org/copyright)**
-  colaboradores, ODbL; azulejos de mapa © CARTO. Radar de chuva: RainViewer.
+  colaboradores, ODbL; azulejos de mapa © CARTO. Radar: RainViewer.
 - Fontes: **Google Sans Flex** e **Space Grotesk** (SIL Open Font License),
   **OpenDyslexic** (SIL OFL) — ver `app/src/main/assets/licenses/`.
 - Imagens dos buracos negros M87* e Sgr A*: **Event Horizon Telescope
   Collaboration**, licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- Desfoque de fundo do vidro fosco: **[Kyant0/backdrop](https://github.com/Kyant0/backdrop)**
+- Desfoque de fundo: **[Kyant0/backdrop](https://github.com/Kyant0/backdrop)**
   (Apache License 2.0).
 
 ## Licença
 
-Todo o código deste app é licenciado sob a Licença Aetheria de Uso Não Comercial — ver o arquivo [LICENSE](LICENSE). É permitido tomar, ler, copiar, estudar, ensinar, modificar e publicar de novo, para uso profissional, científico, académico ou de curiosidade; a comercialização é proibida. Em geral, a Aetheria não exige crédito — só quando quem usa é uma empresa, para fins não comerciais (gratuitos). Os dados e os conteúdos de terceiros usados pelo app (previsão, mapas, catálogos) mantêm os créditos e as licenças deles — ver Créditos, acima, e o arquivo `NOTICE`.
+Todo o código deste app é licenciado sob a Licença Aetheria de Uso Não Comercial — ver o arquivo [LICENSE](LICENSE). É permitido tomar, ler, copiar, estudar, ensinar, modificar e publicar de novo, para uso profissional, científico, académico ou de curiosidade; a comercialização é proibida. Em geral, a Aetheria não exige crédito — só quando quem usa é uma empresa, para fins não comerciais (gratuitos). Os dados e os conteúdos de terceiros usados pelo app (mapas, catálogos) mantêm os créditos e as licenças deles — ver Créditos, acima, e o arquivo `NOTICE`.
 
 © 2026 Aetheria

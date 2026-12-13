@@ -33,7 +33,7 @@ Le schede **Umbral** e **Lume** (barra inferiore) riuniscono il resto: mappa del
 calendario degli eventi, puntatore del cielo, pianeti visibili, piogge di meteore, aurora e
 attività solare, eclissi, satelliti, comete, catalogo Messier, ricerca di oggetti, simulatore
 di campo visivo, diario di osservazione e le schede di supporto all'osservazione (nuvolosità,
-precipitazioni, visibilità, qualità dell'aria, indice UV, temperatura percepita, comfort
+visibilità, qualità dell'aria, indice UV, temperatura percepita, comfort
 termico, seeing e nuvole della notte).
 
 ## Funzionalità
@@ -55,13 +55,13 @@ Il codice di ogni funzione di astronomia, in un proprio zip, si trova in
 - **Notte astronomica** — prima e ultima luce calcolate dall'elevazione del Sole (−18°), non da orari fissi
 - **ISS dal vivo sulla mappa** — posizione della stazione in tempo reale sulla mappa, con la traiettoria, la linea giorno/notte e i prossimi passaggi
 - **Passaggi di satelliti** — ISS, Tiangong e Hubble, con ora, direzione ed elevazione
-- **Aurora e attività solare** — indice Kp in tempo reale e previsione di 3 giorni
+- **Aurora e attività solare** — indice Kp in tempo reale e per i prossimi 3 giorni
 - **Diario di osservazione** — registrare ciò che si è visto, con data, luogo e note, salvato solo sul dispositivo, senza account né cloud; con registrazione "quasi" (c'ero quasi, ma si è annuvolato; è apparso per 3 minuti e poi è sparito; solo con la coda dell'occhio) ed esportazione e importazione del diario in un file locale, con testi, audio e foto
 - **Lista della notte** — con i bersagli scelti prima di uscire e segnati man mano che li si trova
 - **Memoria del cielo locale** — lo storico di seeing, Via Lattea e rugiada di quel luogo, solo sul dispositivo, senza account né cloud
 - **Simulatore di campo visivo** — lunghezza focale e apertura del telescopio e sensore della fotocamera, per vedere l'inquadratura di ogni bersaglio e pianificare la foto; con una breve spiegazione e un esempio d'uso
 - **Pianificatore di foto** — notte e ora migliori nei prossimi 30 giorni per Via Lattea, Luna o un pianeta
-- **Previsione del seeing** — stabilità dell'aria per l'astrofotografia stanotte, da nuvolosità, vento e umidità
+- **Seeing** — stabilità dell'aria per l'astrofotografia stanotte, da nuvolosità, vento e umidità
 - **Sorgere e tramonto della Luna** — orari del sorgere e del tramonto della Luna e percentuale illuminata, accanto al calendario lunare
 - **Ora dorata e ora blu** — dall'elevazione del Sole
 - **Nuvole ora per ora della notte** — grafico della nuvolosità lungo la notte astronomica, per pianificare l'uscita
@@ -70,7 +70,7 @@ Il codice di ogni funzione di astronomia, in un proprio zip, si trova in
 - **Timer di adattamento dell'occhio** — da 20 a 30 minuti su schermo rosso
 - **Modalità blackout** — rosso estremo, senza luce bianca o blu, senza notifiche non astronomiche, luminosità al minimo
 - **Modalità notturna rossa** — preserva la visione notturna
-- **Modalità Traslucida** — in Aspetto, l'Aspetto della scheda può essere Pieno o Traslucido (attivo per impostazione predefinita); l'effetto vale per tutta l'interfaccia
+- **Modalità delle schede** — in Aspetto, l'Aspetto della scheda può essere Traslucido, Sfocatura o Opaco; l'effetto vale per tutta l'interfaccia
 - **Calendario invertito** — mostra le notti peggiori del mese
 - **Avviso di rugiada** — avvisa quando la rugiada può appannare l'obiettivo
 - **Miglioramenti delle prestazioni e dell'usabilità**
@@ -102,8 +102,8 @@ schermata, con impostazioni, spiegazione del funzionamento e pulsante di prova.
 
 Aspetto moderno e professionale, con i componenti del
 Material 3 Expressive: tema Sistema / Chiaro / Scuro, Nero OLED, colori dallo sfondo
-(Material You) o personalizzati, angoli arrotondati, schede piene.
-Tre caratteri: **Predefinito** (Google Sans Flex), **Spaziale** (Space Grotesk) e **Dislessia** (OpenDyslexic, con maggiore spaziatura tra lettere e righe). In Aspetto, l'**Aspetto della scheda** può essere Pieno o Traslucido.
+(Material You), angoli arrotondati e schede nelle modalità Traslucido, Sfocatura e Opaco.
+Tre caratteri: **Predefinito** (Google Sans Flex), **Spaziale** (Space Grotesk) e **Dislessia** (OpenDyslexic, con maggiore spaziatura tra lettere e righe). In Aspetto, l'**Aspetto della scheda** può essere Traslucido, Sfocatura o Opaco.
 
 ## Privacy
 
@@ -111,12 +111,12 @@ Tre caratteri: **Predefinito** (Google Sans Flex), **Spaziale** (Space Grotesk) 
 - La posizione serve solo a calcolare il cielo e a ottenere il nome del luogo.
 - **Senza Google Play Services**: la posizione usa il `LocationManager` di Android, e l'app funziona su ROM senza Google (GrapheneOS, LineageOS, CalyxOS, /e/OS).
 - L'app si connette solo a:
-  - [Open-Meteo](https://open-meteo.com) — previsioni, qualità dell'aria e ricerca di luoghi (CC BY 4.0)
+  - [Open-Meteo](https://open-meteo.com) — dati, qualità dell'aria e ricerca di luoghi (CC BY 4.0)
   - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) — nome del luogo
   - [NOAA SWPC](https://services.swpc.noaa.gov) — indice Kp (dominio pubblico, governo degli USA)
   - [NOAA National Hurricane Center](https://www.nhc.noaa.gov) — uragani sulla mappa (dominio pubblico, governo degli USA)
   - [CelesTrak](https://celestrak.org) — elementi orbitali (TLE) dei satelliti
-  - [RainViewer](https://www.rainviewer.com) — radar delle piogge sulla mappa
+  - [RainViewer](https://www.rainviewer.com) — radar sulla mappa
   - [CARTO](https://carto.com) — riquadri della mappa (dati © OpenStreetMap, ODbL)
   - [GitHub](https://github.com/aetheria-by/aetheria/releases) — verifica degli aggiornamenti (può essere disattivata)
 
@@ -193,9 +193,10 @@ app/src/main/java/dev/aetheria/
 ```
 
 Fatta con Kotlin, Jetpack Compose, Material 3 Expressive, Jetpack Glance e
-WorkManager. L'unica altra libreria è
+WorkManager. Le altre librerie sono
 [material-color-utilities](https://github.com/jordond/MaterialKolor) per gli schemi
-di colore.
+di colore e [Kyant0/backdrop](https://github.com/Kyant0/backdrop) per la
+sfocatura dello sfondo.
 
 </details>
 
@@ -205,18 +206,17 @@ Apri un [issue in questo repository](https://github.com/aetheria-by/aetheria/iss
 
 ## Crediti
 
-- Previsioni e qualità dell'aria di **[Open-Meteo.com](https://open-meteo.com)**, licenza
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), da servizi meteorologici
-  nazionali e Copernicus CAMS.
+- Dati e qualità dell'aria di **[Open-Meteo.com](https://open-meteo.com)**, licenza
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), con Copernicus CAMS.
 - Nomi di luogo e mappe © **[OpenStreetMap](https://www.openstreetmap.org/copyright)**
   contributori, ODbL.
-- Radar delle piogge: **[RainViewer](https://www.rainviewer.com)** — il credito
+- Radar: **[RainViewer](https://www.rainviewer.com)** — il credito
   appare dove appare il radar.
 - Foto di M87* della **[Event Horizon Telescope Collaboration](https://eventhorizontelescope.org)**.
   Le altre foto sono accreditate una a una all'interno dell'app.
 - Caratteri: **Google Sans Flex** e **Space Grotesk** (SIL Open Font License),
   **OpenDyslexic** (SIL OFL).
-- Effetto vetro smerigliato: **[backdrop](https://github.com/Kyant0/backdrop)** di Kyant0
+- Sfocatura dello sfondo: **[backdrop](https://github.com/Kyant0/backdrop)** di Kyant0
   (Apache-2.0).
 
 ## Licenza

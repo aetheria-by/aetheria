@@ -33,7 +33,7 @@ Les pestanyes **Umbral** i **Lume** (barra inferior) reuneixen la resta: mapa co
 calendari d'esdeveniments astronòmics, apuntador del cel, planetes visibles, pluges de meteors,
 aurora i activitat solar, eclipsis, satèl·lits, cometes brillants, catàleg Messier, cerca
 d'objectes, simulador de camp de visió, diari d'observació i les targetes de suport a
-l'observació (nuvolositat, precipitació, visibilitat, qualitat de l'aire, índex UV, sensació
+l'observació (nuvolositat, visibilitat, qualitat de l'aire, índex UV, sensació
 tèrmica, confort tèrmic, seeing i núvols de la nit).
 
 ## Funcionalitats
@@ -55,13 +55,13 @@ El codi de cada funcionalitat d'astronomia, en un zip propi, és a
 - **Nit astronòmica** — primera i darrera llum calculades per l'elevació del Sol (−18°), no per horaris fixos
 - **ISS en directe al mapa** — posició de l'estació en temps real al mapa, amb la trajectòria, la línia dia/nit i els pròxims passos
 - **Passos de satèl·lits** — ISS, Tiangong i Hubble, amb hora, direcció i elevació
-- **Aurora i activitat solar** — índex Kp en temps real i previsió de 3 dies
+- **Aurora i activitat solar** — índex Kp en temps real i per als pròxims 3 dies
 - **Diari d'observació** — registrar el que s'ha vist, amb data, lloc i notes, guardat només a l'aparell, sense compte ni núvol; amb registre "gairebé" (gairebé, però es va ennuvolar; va aparèixer 3 minuts i va desaparèixer; només amb el canto de l'ull) i exportació i importació del diari en un fitxer local, amb textos, àudios i fotos
 - **Llista de la nit** — amb els objectius triats abans de sortir i marcats a mesura que es troben
 - **Memòria del cel local** — l'historial de seeing, Via Làctia i rosada d'aquell lloc, només a l'aparell, sense compte ni núvol
 - **Simulador de camp de visió** — distància focal i obertura del telescopi i sensor de la càmera, per veure l'enquadrament de cada objectiu i planificar la foto; amb una explicació curta i un exemple d'ús
 - **Planificador de fotos** — millor nit i hora en els pròxims 30 dies per a la Via Làctia, la Lluna o un planeta
-- **Previsió del seeing** — estabilitat de l'aire per a astrofotografia aquesta nit, a partir de nuvolositat, vent i humitat
+- **Seeing** — estabilitat de l'aire per a astrofotografia aquesta nit, a partir de nuvolositat, vent i humitat
 - **Sortida i posta de la Lluna** — hores de la sortida i de la posta de la Lluna i el percentatge il·luminat, junt amb el calendari lunar
 - **Hora daurada i hora blava** — per l'elevació del Sol
 - **Núvols hora a hora de la nit** — gràfic de la nuvolositat al llarg de la nit astronòmica, per planificar la sortida
@@ -70,7 +70,7 @@ El codi de cada funcionalitat d'astronomia, en un zip propi, és a
 - **Temporitzador d'adaptació de l'ull** — de 20 a 30 minuts en pantalla vermella
 - **Mode apagada de llum** — vermell extrem, sense llum blanca ni blava, sense notificacions no astronòmiques, brillantor al mínim
 - **Mode nocturn vermell** — preserva la visió nocturna
-- **Mode Translúcid** — a Aparença, l'Aspecte de la targeta pot ser Ple o Translúcid (actiu per defecte); l'efecte val per a tota la interfície
+- **Modes de targeta** — a Aparença, l'Aspecte de la targeta pot ser Translúcid, Desenfocament o Opac; l'efecte val per a tota la interfície
 - **Calendari invertit** — mostra les pitjors nits del mes
 - **Alerta de rosada** — avisa quan la rosada pot entelar la lent
 - **Millores de rendiment i usabilitat**
@@ -102,8 +102,8 @@ pantalla, amb configuració, explicació del funcionament i botó de prova.
 
 Aparença moderna i professional, amb els components del
 Material 3 Expressive: tema Sistema / Clar / Fosc, Negre OLED, colors del fons
-(Material You) o personalitzats, cantonades arrodonides, targetes plenes.
-Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Grotesk) i **Dislèxia** (OpenDyslexic, amb més espai entre lletres i línies). A Aparença, l'**Aspecte de la targeta** pot ser Ple o Translúcid.
+(Material You), cantonades arrodonides i targetes en els modes Translúcid, Desenfocament i Opac.
+Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Grotesk) i **Dislèxia** (OpenDyslexic, amb més espai entre lletres i línies). A Aparença, l'**Aspecte de la targeta** pot ser Translúcid, Desenfocament o Opac.
 
 ## Privacitat
 
@@ -111,12 +111,12 @@ Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Gr
 - La ubicació només serveix per calcular el cel i obtenir el nom del lloc.
 - **Sense Google Play Services**: la ubicació utilitza el `LocationManager` d'Android, i l'app funciona en ROMs sense Google (GrapheneOS, LineageOS, CalyxOS, /e/OS).
 - L'aplicació només es connecta a:
-  - [Open-Meteo](https://open-meteo.com) — previsió, qualitat de l'aire i cerca de llocs (CC BY 4.0)
+  - [Open-Meteo](https://open-meteo.com) — dades, qualitat de l'aire i cerca de llocs (CC BY 4.0)
   - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) — nom del lloc
   - [NOAA SWPC](https://services.swpc.noaa.gov) — índex Kp (domini públic, govern dels EUA)
   - [NOAA National Hurricane Center](https://www.nhc.noaa.gov) — huracans al mapa (domini públic, govern dels EUA)
   - [CelesTrak](https://celestrak.org) — elements orbitals (TLE) de satèl·lits
-  - [RainViewer](https://www.rainviewer.com) — radar de pluja al mapa
+  - [RainViewer](https://www.rainviewer.com) — radar al mapa
   - [CARTO](https://carto.com) — rajoles del mapa (dades © OpenStreetMap, ODbL)
   - [GitHub](https://github.com/aetheria-by/aetheria/releases) — comprovació d'actualitzacions (es pot desactivar)
 
@@ -190,9 +190,10 @@ app/src/main/java/dev/aetheria/
 ```
 
 Fet amb Kotlin, Jetpack Compose, Material 3 Expressive, Jetpack Glance i
-WorkManager. L'única altra biblioteca és
+WorkManager. Les altres biblioteques són
 [material-color-utilities](https://github.com/jordond/MaterialKolor) per als esquemes
-de color.
+de color i [Kyant0/backdrop](https://github.com/Kyant0/backdrop) per al
+desenfocament del fons.
 
 </details>
 
@@ -202,18 +203,17 @@ Obre un [issue en aquest repositori](https://github.com/aetheria-by/aetheria/iss
 
 ## Crèdits
 
-- Previsió i qualitat de l'aire per **[Open-Meteo.com](https://open-meteo.com)**, llicència
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), a partir de serveis
-  meteorològics nacionals i de Copernicus CAMS.
+- Dades i qualitat de l'aire per **[Open-Meteo.com](https://open-meteo.com)**, llicència
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), amb Copernicus CAMS.
 - Noms de llocs i mapes © **[OpenStreetMap](https://www.openstreetmap.org/copyright)**
   col·laboradors, ODbL.
-- Radar de pluja: **[RainViewer](https://www.rainviewer.com)** — el crèdit apareix
+- Radar: **[RainViewer](https://www.rainviewer.com)** — el crèdit apareix
   on apareix el radar.
 - Foto de M87* de la **[Event Horizon Telescope Collaboration](https://eventhorizontelescope.org)**.
   La resta de fotos es crediten una a una dins de l'aplicació.
 - Tipografies: **Google Sans Flex** i **Space Grotesk** (SIL Open Font License),
   **OpenDyslexic** (SIL OFL).
-- Efecte de vidre esmerilat: **[backdrop](https://github.com/Kyant0/backdrop)** de Kyant0
+- Desenfocament del fons: **[backdrop](https://github.com/Kyant0/backdrop)** de Kyant0
   (Apache-2.0).
 
 ## Llicència

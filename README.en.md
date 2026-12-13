@@ -32,7 +32,7 @@ The home screen brings together the essentials from both sides of the sky, in 6 
 The **Umbral** and **Lume** tabs (bottom bar) bring together the rest: full sky chart,
 astronomy events calendar, sky pointer, visible planets, meteor showers, aurora and space
 data, eclipses, satellites, bright comets, Messier catalogue, object search, field-of-view
-simulator, observation diary and the observation-support cards (cloud cover, precipitation,
+simulator, observation diary and the observation-support cards (cloud cover,
 visibility, air quality, UV index, feels-like temperature, thermal comfort, seeing and night clouds).
 
 ## Features
@@ -54,13 +54,13 @@ The code for each astronomy feature, in its own zip, is at
 - **Astronomical night** — first and last light calculated from the Sun's elevation (−18°), not fixed times
 - **Live ISS on the map** — the station's position in real time on the map, with its track, the day/night line and the next passes
 - **Satellite passes** — ISS, Tiangong and Hubble, with time, direction and elevation
-- **Aurora and solar activity** — Kp index in real time and 3-day forecast
+- **Aurora and solar activity** — Kp index in real time and for the next 3 days
 - **Observation diary** — record what you saw, with date, place and notes, stored only on the device, with no account and no cloud; with "Almost" entries (almost there, but it clouded over; it appeared for 3 minutes and was gone; only out of the corner of the eye) and diary export and import as a local file, with texts, audio and photos
 - **Night list** — with the targets chosen before going out, marked as you find them
 - **Local sky memory** — the history of seeing, the Milky Way and dew for that place, only on the device, with no account and no cloud
 - **Field-of-view simulator** — telescope focal length and aperture and camera sensor, to see how each target frames and plan the photo; with a short explanation and an example of use
 - **Photo planner** — best night and time in the next 30 days for the Milky Way, Moon or a planet
-- **Seeing forecast** — air steadiness for astrophotography tonight, from cloud cover, wind and humidity
+- **Seeing** — air steadiness for astrophotography tonight, from cloud cover, wind and humidity
 - **Moonrise and moonset** — the Moon's rise and set times and the illuminated percentage, next to the lunar calendar
 - **Golden hour and blue hour** — from the Sun's elevation
 - **Hourly night clouds** — a chart of cloud cover through the astronomical night, to plan the outing
@@ -69,7 +69,7 @@ The code for each astronomy feature, in its own zip, is at
 - **Eye adaptation timer** — 20 to 30 minutes on a red screen
 - **Blackout mode** — extreme red, no white or blue light, no non-astronomy notifications, brightness at minimum
 - **Red night mode** — preserves night vision
-- **Translucent Mode** — in Appearance, the Card Look can be Filled or Translucent (on by default); the effect applies to the whole interface
+- **Card modes** — in Appearance, the Card Look can be Translucent, Blur or Opaque; the effect applies to the whole interface
 - **Inverted calendar** — shows the worst nights of the month
 - **Dew alert** — warns when dew may fog the lens
 - **Performance and usability improvements**
@@ -101,9 +101,9 @@ screen, with settings, an explanation of how it works and a test button.
 
 Modern and professional appearance, using
 Material 3 Expressive components: System / Light / Dark theme, OLED black, colours
-from the wallpaper (Material You) or custom colours, rounded corners, filled cards.
+from the wallpaper (Material You), rounded corners and cards in Translucent, Blur and Opaque modes.
 Three fonts: **Default** (Google Sans Flex), **Spatial** (Space Grotesk) and
-**Dyslexia** (OpenDyslexic, with extra letter and line spacing). In Appearance, the **Card Look** can be Filled or Translucent.
+**Dyslexia** (OpenDyslexic, with extra letter and line spacing). In Appearance, the **Card Look** can be Translucent, Blur or Opaque.
 
 ## Privacy
 
@@ -111,12 +111,12 @@ Three fonts: **Default** (Google Sans Flex), **Spatial** (Space Grotesk) and
 - Location is only used to calculate the sky and look up the place name.
 - **No Google Play Services**: location uses Android's `LocationManager`, and the app works on ROMs without Google (GrapheneOS, LineageOS, CalyxOS, /e/OS).
 - The app only connects to:
-  - [Open-Meteo](https://open-meteo.com) — forecast, air quality and place search (CC BY 4.0)
+  - [Open-Meteo](https://open-meteo.com) — data, air quality and place search (CC BY 4.0)
   - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) — place name
   - [NOAA SWPC](https://services.swpc.noaa.gov) — Kp index (public domain, US government)
   - [NOAA National Hurricane Center](https://www.nhc.noaa.gov) — hurricanes on the map (public domain, US government)
   - [CelesTrak](https://celestrak.org) — satellite orbital elements (TLEs)
-  - [RainViewer](https://www.rainviewer.com) — rain radar on the map
+  - [RainViewer](https://www.rainviewer.com) — radar on the map
   - [CARTO](https://carto.com) — map tiles (data © OpenStreetMap, ODbL)
   - [GitHub](https://github.com/aetheria-by/aetheria/releases) — update check (can be switched off)
 
@@ -193,9 +193,10 @@ app/src/main/java/dev/aetheria/
 ```
 
 Built with Kotlin, Jetpack Compose, Material 3 Expressive, Jetpack Glance and
-WorkManager. The only other library is
+WorkManager. The other libraries are
 [material-color-utilities](https://github.com/jordond/MaterialKolor) for the
-colour schemes.
+colour schemes and [Kyant0/backdrop](https://github.com/Kyant0/backdrop) for
+background blur.
 
 </details>
 
@@ -205,18 +206,17 @@ Open an [issue in this repository](https://github.com/aetheria-by/aetheria/issue
 
 ## Credits
 
-- Forecast and air quality by **[Open-Meteo.com](https://open-meteo.com)**, licence
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), from national weather
-  services and Copernicus CAMS.
+- Data and air quality by **[Open-Meteo.com](https://open-meteo.com)**, licence
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with Copernicus CAMS.
 - Place names and maps © **[OpenStreetMap](https://www.openstreetmap.org/copyright)**
   contributors, ODbL.
-- Rain radar: **[RainViewer](https://www.rainviewer.com)** — the credit appears
+- Radar: **[RainViewer](https://www.rainviewer.com)** — the credit appears
   where the radar appears.
 - M87* photo by the **[Event Horizon Telescope Collaboration](https://eventhorizontelescope.org)**.
   All other photos are credited one by one inside the app.
 - Fonts: **Google Sans Flex** and **Space Grotesk** (SIL Open Font License),
   **OpenDyslexic** (SIL OFL).
-- Frosted-glass effect: **[backdrop](https://github.com/Kyant0/backdrop)** by Kyant0
+- Background blur: **[backdrop](https://github.com/Kyant0/backdrop)** by Kyant0
   (Apache-2.0).
 
 ## Licence
