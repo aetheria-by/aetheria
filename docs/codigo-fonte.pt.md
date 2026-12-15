@@ -1,6 +1,6 @@
 # Código fonte
 
-O código publicado vive em `codigo/dev/aetheria/`. Os comentários no código estão em inglês, a língua comum de trabalho em programação; este guia traduz a estrutura e a função de cada parte.
+O código publicado vive em `codigo/dev/aetheria/`. Os comentários no código estão em inglês, a língua comum de trabalho em programação; este guia traduz a estrutura e a função de cada parte.  Na 13.8.125, o `HomeEventCard` mostra o evento próximo ao lado da frase da noite e o diário ganhou a secção “Sobre você”, com objetos, lugares e horários frequentes contados só das entradas do diário, neste aparelho.
 
 ## Dados e astronomia
 
