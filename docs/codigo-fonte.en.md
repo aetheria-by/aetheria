@@ -1,6 +1,6 @@
 # Source code
 
-The published code lives in `codigo/dev/aetheria/`. Code comments are in English, the common working language in programming; this guide translates the structure and the role of each part.
+The published code lives in `codigo/dev/aetheria/`. Code comments are in English, the common working language in programming; this guide translates the structure and the role of each part. In 13.8.125, `HomeEventCard` shows the upcoming event beside the night summary and the diary gained an “About you” section, with frequent objects, places and times counted only from diary entries, on this device.
 
 ## Data and astronomy
 
