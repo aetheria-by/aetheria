@@ -1,6 +1,6 @@
 # Funcionalitats de l'Aetheria — codis
 
-Cada funcionalitat de l'Aetheria té el codi en un zip propi, en les versions de la 13.8.124. L'ús és autoritzat només per a fins no comercials. L'Aetheria no demana crèdit per a si.
+Cada funcionalitat de l'Aetheria té el codi en un zip propi, en les versions de la 13.8.125. L'ús és autoritzat només per a fins no comercials. L'Aetheria no demana crèdit per a si.
 
 Els zips són retalls del codi, no aplicacions independents: sols, no compilen ni funcionen — depenen del codi base de l'aplicació, que ha quedat fora.
 
