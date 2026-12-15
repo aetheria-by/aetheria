@@ -11,7 +11,7 @@
 
 The app's code is 100% our own: rewritten from scratch by the authors of Aetheria.
 
-Current version: **13.8.124** · Package `dev.aetheria` · Android 7.0+
+Current version: **13.8.125** · Package `dev.aetheria` · Android 7.0+
 
 **Download:** [releases list](https://github.com/aetheria-by/aetheria/releases) — pick a version and download the APK.
 
