@@ -10,7 +10,7 @@
 > eclipses e satélites — com os dados de apoio para observar. Sem contas, sem
 > anúncios, sem rastreamento, sem Google Play Services.
 
-Versão atual: **13.8.124** · Pacote `dev.aetheria` · Android 7.0+
+Versão atual: **13.8.125** · Pacote `dev.aetheria` · Android 7.0+
 
 **Baixar:** [lista de releases](https://github.com/aetheria-by/aetheria/releases) — escolha a versão e baixe o APK.
 
