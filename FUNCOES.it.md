@@ -1,6 +1,6 @@
 # Funzionalità di Aetheria — codici
 
-Ogni funzionalità di Aetheria ha il codice in un zip proprio, nelle versioni della 13.8.124. L'uso è autorizzato solo per fini non commerciali. Aetheria non chiede credito per sé.
+Ogni funzionalità di Aetheria ha il codice in un zip proprio, nelle versioni della 13.8.125. L'uso è autorizzato solo per fini non commerciali. Aetheria non chiede credito per sé.
 
 Gli zip sono estratti del codice, non applicazioni indipendenti: da soli, non compilano né funzionano — dipendono dal codice base dell'applicazione, che è rimasto fuori.
 
