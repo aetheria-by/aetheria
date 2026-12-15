@@ -1,6 +1,6 @@
 # Aetheria features — code
 
-Each Aetheria feature has its code in its own zip, in the 13.8.124 versions. Use is authorized for non-commercial purposes only. Aetheria asks for no credit for itself.
+Each Aetheria feature has its code in its own zip, in the 13.8.125 versions. Use is authorized for non-commercial purposes only. Aetheria asks for no credit for itself.
 
 The zips are excerpts of the code, not standalone apps: on their own, they neither compile nor work — they depend on the app's base code, which was left out.
 
