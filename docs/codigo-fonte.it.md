@@ -1,6 +1,6 @@
 # Codice sorgente
 
-Il codice pubblicato si trova in `codigo/dev/aetheria/`. I commenti nel codice sono in inglese, la lingua di lavoro comune nella programmazione; questa guida traduce la struttura e la funzione di ogni parte.
+Il codice pubblicato si trova in `codigo/dev/aetheria/`. I commenti nel codice sono in inglese, la lingua di lavoro comune nella programmazione; questa guida traduce la struttura e la funzione di ogni parte. Nella 13.8.125, `HomeEventCard` mostra l'evento prossimo accanto alla frase della notte e il diario ha guadagnato la sezione “Su di te”, con oggetti, luoghi e orari frequenti contati solo dalle voci del diario, su questo dispositivo.
 
 ## Dati e astronomia
 
