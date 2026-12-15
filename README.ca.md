@@ -11,7 +11,7 @@
 
 El codi de l'aplicació és cent per cent nostre: reescrit des de zero pels autors d'Aetheria.
 
-Versió actual: **13.8.124** · Paquet `dev.aetheria` · Android 7.0+
+Versió actual: **13.8.125** · Paquet `dev.aetheria` · Android 7.0+
 
 **Baixa:** [llista de versions](https://github.com/aetheria-by/aetheria/releases) — tria la versió i baixa l'APK.
 
