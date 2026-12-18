@@ -1,6 +1,6 @@
 ![Ondas gravitacionais](https://raw.githubusercontent.com/aetheria-by/aetheria-by/main/capa-ondas.png)
 
-<h3 align="center">AETHERIA</h3>
+<h3 align="center"><strong>AETHERIA</strong></h3>
 
 <p align="center">**Aetheria** is an astronomy app for Android, centred on the night: the top of the screen is the sky — observing, the Moon, the Milky Way, planets, meteors, aurora, eclipses and satellites — with supporting data for observing. No accounts, no adverts, no tracking, no Google Play Services.</p>
 
@@ -9,7 +9,7 @@
 <p align="center"><a href="README.md"><img alt="🇧🇷 Português" src="https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7_Portugu%C3%AAs-009739?style=for-the-badge"></a> <a href="README.it.md"><img alt="🇮🇹 Italiano" src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B9_Italiano-CE2B37?style=for-the-badge"></a> <a href="README.ru.md"><img alt="🇷🇺 Русский" src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=for-the-badge"></a> <a href="README.en.md"><img alt="🇬🇧 English" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-012169?style=for-the-badge"></a> <a href="README.ca.md"><img alt="🇪🇸 Català" src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Catal%C3%A0-C60B1E?style=for-the-badge"></a></p>
 
 ---
-<h4 align="center">01 — The app</h4>
+<h4 align="center"><strong>01 — The app</strong></h4>
 
 The home screen brings together the essentials from both sides of the sky, in 6 sections:
 
@@ -29,7 +29,7 @@ data, eclipses, satellites, bright comets, Messier catalogue, object search, fie
 simulator, observation diary and the observation-support cards (cloud cover,
 visibility, air quality, UV index, feels-like temperature, thermal comfort, seeing and night clouds).
 
-<h4 align="center">02 — Features</h4>
+<h4 align="center"><strong>02 — Features</strong></h4>
 
 The code for each astronomy feature, in its own zip, is at
 [Aetheria features — code](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).
@@ -70,13 +70,13 @@ The code for each astronomy feature, in its own zip, is at
 
 **Total: 33 features.**
 
-<h4 align="center">03 — Widgets</h4>
+<h4 align="center"><strong>03 — Widgets</strong></h4>
 
 Seven astronomy widgets on the home screen: stargazing, Moon, Milky Way,
 Sun arc, planets, ISS and satellites, and Umbral & Lume (Sun/Moon). Tapping a widget
 opens the matching section in the app.
 
-<h4 align="center">04 — Alerts and notifications</h4>
+<h4 align="center"><strong>04 — Alerts and notifications</strong></h4>
 
 All optional, in **Settings → Alerts and notifications**. Each alert has its own
 screen, with settings, an explanation of how it works and a test button.
@@ -89,7 +89,7 @@ screen, with settings, an explanation of how it works and a test button.
 - **Stargazing** — Warns when the night reaches the observing score you chose
 - **Dew** — Warns when dew may fog the lens (at most once per night)
 
-<h4 align="center">05 — Appearance</h4>
+<h4 align="center"><strong>05 — Appearance</strong></h4>
 
 Modern and professional appearance, using
 Material 3 Expressive components: System / Light / Dark theme, OLED black, colours
@@ -97,7 +97,7 @@ from the wallpaper (Material You), rounded corners and cards in Translucent, Blu
 Three fonts: **Default** (Google Sans Flex), **Spatial** (Space Grotesk) and
 **Dyslexia** (OpenDyslexic, with extra letter and line spacing). In Appearance, the **Card Look** can be Translucent, Blur or Opaque.
 
-<h4 align="center">06 — Privacy</h4>
+<h4 align="center"><strong>06 — Privacy</strong></h4>
 
 - **No accounts, no adverts, no analytics, no tracking.**
 - Location is only used to calculate the sky and look up the place name.
@@ -112,7 +112,7 @@ Three fonts: **Default** (Google Sans Flex), **Spatial** (Space Grotesk) and
   - [CARTO](https://carto.com) — map tiles (data © OpenStreetMap, ODbL)
   - [GitHub](https://github.com/aetheria-by/aetheria/releases) — update check (can be switched off)
 
-<h4 align="center">07 — Install</h4>
+<h4 align="center"><strong>07 — Install</strong></h4>
 
 1. Open the **[releases list](https://github.com/aetheria-by/aetheria/releases)** on your phone, pick a version and download the file `app-release.apk`.
 2. Open the downloaded file. If Android asks, allow the browser or the file manager to **install unknown apps**.
@@ -127,7 +127,7 @@ confirm the installation. The check can be switched off or done manually in
 API. Installing over the top only works if the new APK has the same signature
 as the installed one.
 
-<h4 align="center">08 — Build</h4>
+<h4 align="center"><strong>08 — Build</strong></h4>
 
 You need a **JDK 17 or newer**. The rest (Gradle, Android Gradle Plugin,
 libraries and the Android SDK platform) is downloaded automatically on the first build.
@@ -192,11 +192,11 @@ background blur.
 
 </details>
 
-<h4 align="center">09 — Report a bug</h4>
+<h4 align="center"><strong>09 — Report a bug</strong></h4>
 
 Open an [issue in this repository](https://github.com/aetheria-by/aetheria/issues).
 
-<h4 align="center">10 — Credits</h4>
+<h4 align="center"><strong>10 — Credits</strong></h4>
 
 - Data and air quality by **[Open-Meteo.com](https://open-meteo.com)**, licence
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with Copernicus CAMS.
@@ -211,7 +211,7 @@ Open an [issue in this repository](https://github.com/aetheria-by/aetheria/issue
 - Background blur: **[backdrop](https://github.com/Kyant0/backdrop)** by Kyant0
   (Apache-2.0).
 
-<h4 align="center">11 — Licence</h4>
+<h4 align="center"><strong>11 — Licence</strong></h4>
 
 Aetheria's code is 100% by the authors of Aetheria, rewritten from scratch. The full
 license text is in the `LICENSE` file at the root.
