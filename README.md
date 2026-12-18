@@ -77,8 +77,7 @@ própria, com configurações, explicação do funcionamento e botão de teste.
 
 <h4><strong>05 — Aparência</strong></h4>
 
-Aparência moderna e profissional, com os componentes do
-Material 3 Expressive: tema Sistema / Claro / Escuro, Preto OLED, cores do plano
+Interface própria, desenhada para a noite e para o preto absoluto: tema Sistema / Claro / Escuro, Preto OLED, cores do plano
 de fundo, cantos arredondados e cartões nos modos Translúcido, Desfoque e Opaco.
 Três fontes: **Padrão** (Google Sans Flex), **Espacial** (Space Grotesk) e **Dislexia** (OpenDyslexic, com maior espaçamento entre letras e linhas).
 
