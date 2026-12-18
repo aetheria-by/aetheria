@@ -2,7 +2,7 @@
 
 <h3 align="center"><strong>AETHERIA</strong></h3>
 
-<p align="center">**Aetheria** és una aplicació d'astronomia per a Android, centrada en la nit: la part superior de la pantalla és el cel — observació, Lluna, Via Làctia, planetes, meteors, aurora, eclipsis i satèl·lits — amb les dades de suport per a observar. Sense comptes, sense anuncis, sense seguiment, sense Google Play Services.</p>
+<p align="center"><strong>Aetheria</strong> és una aplicació d'astronomia per a Android, centrada en la nit: la part superior de la pantalla és el cel — observació, Lluna, Via Làctia, planetes, meteors, aurora, eclipsis i satèl·lits — amb les dades de suport per a observar. Sense comptes, sense anuncis, sense seguiment, sense Google Play Services.</p>
 
 <p align="center"><a href="https://github.com/aetheria-by/aetheria/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/aetheria-by/aetheria?style=for-the-badge&label=versi%C3%B3&color=1a0000&labelColor=000000"></a> <a href="https://aetheria-by.github.io/aetheria-site/"><img alt="Site" src="https://img.shields.io/badge/web-aetheria-1a0000?style=for-the-badge&labelColor=000000"></a></p>
 
