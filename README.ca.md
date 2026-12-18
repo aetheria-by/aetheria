@@ -180,7 +180,7 @@ app/src/main/java/dev/aetheria/
 └── widget/     ginys en Jetpack Glance, actualització en segon pla, art dels ginys
 ```
 
-Fet amb Kotlin, Jetpack Compose, Material 3 Expressive, Jetpack Glance i
+Fet amb Kotlin, Jetpack Compose, own interface, Jetpack Glance i
 WorkManager. Les altres biblioteques són
 [material-color-utilities](https://github.com/jordond/MaterialKolor) per als esquemes
 de color i [Kyant0/backdrop](https://github.com/Kyant0/backdrop) per al
