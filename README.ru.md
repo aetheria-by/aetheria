@@ -179,7 +179,7 @@ app/src/main/java/dev/aetheria/
 └── widget/     виджеты на Jetpack Glance, фоновое обновление, оформление виджетов
 ```
 
-Сделано на Kotlin, Jetpack Compose, Material 3 Expressive, Jetpack Glance и
+Сделано на Kotlin, Jetpack Compose, own interface, Jetpack Glance и
 WorkManager. Другие библиотеки —
 [material-color-utilities](https://github.com/jordond/MaterialKolor) для цветовых схем
 и [Kyant0/backdrop](https://github.com/Kyant0/backdrop) для размытия фона.
