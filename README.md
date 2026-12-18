@@ -79,7 +79,7 @@ própria, com configurações, explicação do funcionamento e botão de teste.
 
 Aparência moderna e profissional, com os componentes do
 Material 3 Expressive: tema Sistema / Claro / Escuro, Preto OLED, cores do plano
-de fundo (Material You), cantos arredondados e cartões nos modos Translúcido, Desfoque e Opaco.
+de fundo, cantos arredondados e cartões nos modos Translúcido, Desfoque e Opaco.
 Três fontes: **Padrão** (Google Sans Flex), **Espacial** (Space Grotesk) e **Dislexia** (OpenDyslexic, com maior espaçamento entre letras e linhas).
 
 <h4><strong>06 — Privacidade</strong></h4>
