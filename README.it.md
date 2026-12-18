@@ -92,8 +92,7 @@ schermata, con impostazioni, spiegazione del funzionamento e pulsante di prova.
 
 <h4><strong>05 — Aspetto</strong></h4>
 
-Aspetto moderno e professionale, con i componenti del
-Material 3 Expressive: tema Sistema / Chiaro / Scuro, Nero OLED, colori dallo sfondo
+Un’interfaccia propria, disegnata per la notte e per il nero assoluto: tema Sistema / Chiaro / Scuro, Nero OLED, colori dallo sfondo
 (Material You), angoli arrotondati e schede nelle modalità Traslucido, Sfocatura e Opaco.
 Tre caratteri: **Predefinito** (Google Sans Flex), **Spaziale** (Space Grotesk) e **Dislessia** (OpenDyslexic, con maggiore spaziatura tra lettere e righe). In Aspetto, l'**Aspetto della scheda** può essere Traslucido, Sfocatura o Opaco.
 
