@@ -9,7 +9,7 @@
 <p align="center"><a href="README.md"><img alt="🇧🇷 Português" src="https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7_Portugu%C3%AAs-009739?style=for-the-badge"></a> <a href="README.it.md"><img alt="🇮🇹 Italiano" src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B9_Italiano-CE2B37?style=for-the-badge"></a> <a href="README.ru.md"><img alt="🇷🇺 Русский" src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=for-the-badge"></a> <a href="README.en.md"><img alt="🇬🇧 English" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-012169?style=for-the-badge"></a> <a href="README.ca.md"><img alt="🇪🇸 Català" src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Catal%C3%A0-C60B1E?style=for-the-badge"></a></p>
 
 ---
-<h4 align="center"><strong>01 — Приложение</strong></h4>
+<h4><strong>01 — Приложение</strong></h4>
 
 На главном экране — главное с обеих сторон неба, в 6 разделах:
 
@@ -30,7 +30,7 @@
 (облачность, видимость, качество воздуха, УФ-индекс, ощущаемая температура,
 тепловой комфорт, сиинг и ночная облачность).
 
-<h4 align="center"><strong>02 — Функции</strong></h4>
+<h4><strong>02 — Функции</strong></h4>
 
 Код каждой астрономической функции, в отдельном zip-архиве, находится здесь:
 [Функции Aetheria — коды](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).
@@ -71,13 +71,13 @@
 
 **Всего: 33 функции.**
 
-<h4 align="center"><strong>03 — Виджеты</strong></h4>
+<h4><strong>03 — Виджеты</strong></h4>
 
 Семь астрономических виджетов на главном экране: наблюдение звёзд, Луна, Млечный Путь,
 дуга Солнца, планеты, МКС и спутники, а также Umbral и Lume (Солнце/Луна). Касание виджета
 открывает соответствующий раздел в приложении.
 
-<h4 align="center"><strong>04 — Оповещения и уведомления</strong></h4>
+<h4><strong>04 — Оповещения и уведомления</strong></h4>
 
 Всё необязательно, в **Настройки → Оповещения и уведомления**. У каждого оповещения свой
 экран с настройками, объяснением работы и кнопкой проверки.
@@ -90,7 +90,7 @@
 - **Наблюдение звёзд** — Предупреждает, когда ночь достигает выбранной вами оценки наблюдений
 - **Роса** — Предупреждает, когда роса может запотеть объектив (не чаще раза за ночь)
 
-<h4 align="center"><strong>05 — Внешний вид</strong></h4>
+<h4><strong>05 — Внешний вид</strong></h4>
 
 Современный и профессиональный внешний вид, на компонентах
 Material 3 Expressive: тема Система / Светлая / Тёмная, чёрный OLED, цвета фона
@@ -98,7 +98,7 @@ Material 3 Expressive: тема Система / Светлая / Тёмная, 
 Три шрифта: **По умолчанию** (Google Sans Flex), **Космический** (Space Grotesk) и
 **Дислексия** (OpenDyslexic, с увеличенными межбуквенными и межстрочными интервалами). Во «Внешнем виде» **вид карточки** может быть «Полупрозрачный», «Размытие» или «Непрозрачный».
 
-<h4 align="center"><strong>06 — Конфиденциальность</strong></h4>
+<h4><strong>06 — Конфиденциальность</strong></h4>
 
 - **Без учётных записей, без рекламы, без аналитики, без отслеживания.**
 - Местоположение служит только для расчёта неба и получения названия места.
@@ -113,7 +113,7 @@ Material 3 Expressive: тема Система / Светлая / Тёмная, 
   - [CARTO](https://carto.com) — тайлы карты (данные © OpenStreetMap, ODbL)
   - [GitHub](https://github.com/aetheria-by/aetheria/releases) — проверка обновлений (можно отключить)
 
-<h4 align="center"><strong>07 — Установка</strong></h4>
+<h4><strong>07 — Установка</strong></h4>
 
 1. Откройте **[список релизов](https://github.com/aetheria-by/aetheria/releases)** на телефоне, выберите версию и скачайте файл `app-release.apk`.
 2. Откройте скачанный файл. Если Android спросит, разрешите браузеру или файловому менеджеру **устанавливать неизвестные приложения**.
@@ -127,7 +127,7 @@ Material 3 Expressive: тема Система / Светлая / Тёмная, 
 *Настройки → Обновления*. Проверка — это один анонимный запрос к публичному API
 GitHub. Установка поверх работает, только если у нового APK та же подпись, что и у установленного.
 
-<h4 align="center"><strong>08 — Сборка</strong></h4>
+<h4><strong>08 — Сборка</strong></h4>
 
 Нужен **JDK 17 или новее**. Остальное (Gradle, Android Gradle Plugin,
 библиотеки и платформа Android SDK) скачивается автоматически при первой сборке.
@@ -187,11 +187,11 @@ WorkManager. Другие библиотеки —
 
 </details>
 
-<h4 align="center"><strong>09 — Сообщить об ошибке</strong></h4>
+<h4><strong>09 — Сообщить об ошибке</strong></h4>
 
 Откройте [issue в этом репозитории](https://github.com/aetheria-by/aetheria/issues).
 
-<h4 align="center"><strong>10 — Благодарности</strong></h4>
+<h4><strong>10 — Благодарности</strong></h4>
 
 - Данные и качество воздуха от **[Open-Meteo.com](https://open-meteo.com)**, лицензия
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), с Copernicus CAMS.
@@ -206,7 +206,7 @@ WorkManager. Другие библиотеки —
 - Размытие фона: **[backdrop](https://github.com/Kyant0/backdrop)** от Kyant0
   (Apache-2.0).
 
-<h4 align="center"><strong>11 — Лицензия</strong></h4>
+<h4><strong>11 — Лицензия</strong></h4>
 
 Код Aetheria на 100% принадлежит авторам Aetheria и переписан с нуля. Полный текст
 лицензии — в файле `LICENSE` в корне.
