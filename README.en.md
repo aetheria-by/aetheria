@@ -91,9 +91,8 @@ screen, with settings, an explanation of how it works and a test button.
 
 <h4><strong>05 — Appearance</strong></h4>
 
-Modern and professional appearance, using
-Material 3 Expressive components: System / Light / Dark theme, OLED black, colours
-from the wallpaper (Material You), rounded corners and cards in Translucent, Blur and Opaque modes.
+An interface of its own, drawn for the night and for absolute black: System / Light / Dark theme, OLED black, colours
+from the wallpaper, rounded corners and cards in Translucent, Blur and Opaque modes.
 Three fonts: **Default** (Google Sans Flex), **Spatial** (Space Grotesk) and
 **Dyslexia** (OpenDyslexic, with extra letter and line spacing). In Appearance, the **Card Look** can be Translucent, Blur or Opaque.
 
