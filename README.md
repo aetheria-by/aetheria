@@ -185,9 +185,24 @@ Abra um [issue neste repositório](https://github.com/aetheria-by/aetheria/issue
 
 Se o Aetheria te ajuda, podes apoiar o desenvolvimento com uma doação em cripto:
 
-- **Solana (SOL):** `A8b2z1SBF7hPHcfKnJz9KutVXxhNGP7atZ6feiKT5L9m`
-- **Bitcoin (BTC):** `bc1qgjh0hn90pr96gxeujve879s03x4xj253wpx0gw`
-- **Ethereum / EVM (ETH):** `0x81B9771802c51FB95DD0796048791e30337Ab059`
+<p align="center"><img alt="Solana (SOL)" src="https://img.shields.io/badge/Solana_%28SOL%29-9945FF?style=for-the-badge"></p>
+
+```
+A8b2z1SBF7hPHcfKnJz9KutVXxhNGP7atZ6feiKT5L9m
+```
+
+<p align="center"><img alt="Bitcoin (BTC)" src="https://img.shields.io/badge/Bitcoin_%28BTC%29-F7931A?style=for-the-badge"></p>
+
+```
+bc1qgjh0hn90pr96gxeujve879s03x4xj253wpx0gw
+```
+
+<p align="center"><img alt="Ethereum / EVM (ETH)" src="https://img.shields.io/badge/Ethereum_/_EVM_%28ETH%29-627EEA?style=for-the-badge"></p>
+
+```
+0x81B9771802c51FB95DD0796048791e30337Ab059
+```
+
 
 <h4><strong>11 — Créditos</strong></h4>
 
