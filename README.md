@@ -204,6 +204,6 @@ Se o Aetheria te ajuda, podes apoiar o desenvolvimento com uma doação em cript
 
 <h4><strong>12 — Licença</strong></h4>
 
-Todo o código deste app é licenciado sob a Licença Aetheria de Uso Não Comercial — ver o arquivo [LICENSE](LICENSE). É permitido tomar, ler, copiar, estudar, ensinar, modificar e publicar de novo, para uso profissional, científico, académico ou de curiosidade; a comercialização é proibida. Em geral, a Aetheria não exige crédito — só quando quem usa é uma empresa, para fins não comerciais (gratuitos). Os dados e os conteúdos de terceiros usados pelo app (mapas, catálogos) mantêm os créditos e as licenças deles — ver Créditos, acima, e o arquivo `NOTICE`.
+Todo o código deste aplicativo rege-se pela Licença Aetheria de Uso Não Comercial — ver o arquivo [LICENSE](LICENSE). É permitido tomá-lo, lê-lo, copiá-lo, estudá-lo, ensiná-lo, modificá-lo e publicá-lo de novo, para uso profissional, científico, acadêmico ou por mera curiosidade. A comercialização, no todo ou em parte, é proibida. Em regra, a Aetheria não exige crédito. Empresas não são bem-vindas: só podem usar o código nos termos estritos da licença — sem fins comerciais, gratuitamente e com crédito expresso. Os dados e conteúdos de terceiros empregados pelo aplicativo, mapas e catálogos, conservam os créditos e as licenças que lhes são próprios — ver Créditos, acima, e o arquivo `NOTICE`.
 
 © 2026 Aetheria
