@@ -92,8 +92,7 @@ pantalla, amb configuració, explicació del funcionament i botó de prova.
 
 <h4><strong>05 — Aparença</strong></h4>
 
-Aparença moderna i professional, amb els components del
-Material 3 Expressive: tema Sistema / Clar / Fosc, Negre OLED, colors del fons
+Una interfície pròpia, dibuixada per a la nit i per al negre absolut: tema Sistema / Clar / Fosc, Negre OLED, colors del fons
 (Material You), cantonades arrodonides i targetes en els modes Translúcid, Desenfocament i Opac.
 Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Grotesk) i **Dislèxia** (OpenDyslexic, amb més espai entre lletres i línies). A Aparença, l'**Aspecte de la targeta** pot ser Translúcid, Desenfocament o Opac.
 
