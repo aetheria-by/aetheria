@@ -2,7 +2,7 @@
 
 <h3 align="center"><strong>AETHERIA</strong></h3>
 
-<p align="center">**Aetheria** is an astronomy app for Android, centred on the night: the top of the screen is the sky — observing, the Moon, the Milky Way, planets, meteors, aurora, eclipses and satellites — with supporting data for observing. No accounts, no adverts, no tracking, no Google Play Services.</p>
+<p align="center"><strong>Aetheria</strong> is an astronomy app for Android, centred on the night: the top of the screen is the sky — observing, the Moon, the Milky Way, planets, meteors, aurora, eclipses and satellites — with supporting data for observing. No accounts, no adverts, no tracking, no Google Play Services.</p>
 
 <p align="center"><a href="https://github.com/aetheria-by/aetheria/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/aetheria-by/aetheria?style=for-the-badge&label=version&color=1a0000&labelColor=000000"></a> <a href="https://aetheria-by.github.io/aetheria-site/"><img alt="Site" src="https://img.shields.io/badge/site-aetheria-1a0000?style=for-the-badge&labelColor=000000"></a></p>
 
