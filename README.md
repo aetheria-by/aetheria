@@ -166,7 +166,7 @@ app/src/main/java/dev/aetheria/
 └── widget/     widgets em Jetpack Glance, atualização em segundo plano, arte dos widgets
 ```
 
-Feito com Kotlin, Jetpack Compose, Material 3 Expressive, Jetpack Glance e
+Feito com Kotlin, Jetpack Compose, interface própria, Jetpack Glance e
 WorkManager. As outras bibliotecas são o
 [material-color-utilities](https://github.com/jordond/MaterialKolor) para os esquemas
 de cor e o [Kyant0/backdrop](https://github.com/Kyant0/backdrop) para o desfoque
