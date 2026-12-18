@@ -9,7 +9,7 @@
 <p align="center"><a href="README.md"><img alt="🇧🇷 Português" src="https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7_Portugu%C3%AAs-009739?style=for-the-badge"></a> <a href="README.it.md"><img alt="🇮🇹 Italiano" src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B9_Italiano-CE2B37?style=for-the-badge"></a> <a href="README.ru.md"><img alt="🇷🇺 Русский" src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=for-the-badge"></a> <a href="README.en.md"><img alt="🇬🇧 English" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-012169?style=for-the-badge"></a> <a href="README.ca.md"><img alt="🇪🇸 Català" src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Catal%C3%A0-C60B1E?style=for-the-badge"></a></p>
 
 ---
-<h4 align="center"><strong>01 — L'aplicació</strong></h4>
+<h4><strong>01 — L'aplicació</strong></h4>
 
 La pantalla inicial reuneix l'essencial dels dos costats del cel, en 6 seccions:
 
@@ -30,7 +30,7 @@ d'objectes, simulador de camp de visió, diari d'observació i les targetes de s
 l'observació (nuvolositat, visibilitat, qualitat de l'aire, índex UV, sensació
 tèrmica, confort tèrmic, seeing i núvols de la nit).
 
-<h4 align="center"><strong>02 — Funcionalitats</strong></h4>
+<h4><strong>02 — Funcionalitats</strong></h4>
 
 El codi de cada funcionalitat d'astronomia, en un zip propi, és a
 [Funcionalitats d'Aetheria — codis](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).
@@ -71,13 +71,13 @@ El codi de cada funcionalitat d'astronomia, en un zip propi, és a
 
 **Total: 33 funcionalitats.**
 
-<h4 align="center"><strong>03 — Ginys</strong></h4>
+<h4><strong>03 — Ginys</strong></h4>
 
 Set ginys astronòmics a la pantalla inicial: observació d'estrelles, Lluna, Via Làctia,
 arc del Sol, planetes, ISS i satèl·lits, i Umbral & Lume (Sol/Lluna). Un toc en un giny
 obre la secció corresponent a l'app.
 
-<h4 align="center"><strong>04 — Alertes i notificacions</strong></h4>
+<h4><strong>04 — Alertes i notificacions</strong></h4>
 
 Tot opcional, a **Configuració → Alertes i notificacions**. Cada alerta té la seva
 pantalla, amb configuració, explicació del funcionament i botó de prova.
@@ -90,14 +90,14 @@ pantalla, amb configuració, explicació del funcionament i botó de prova.
 - **Observació d'estrelles** — Avisa quan la nit arriba a la puntuació d'observació que has triat
 - **Rosada** — Avisa quan la rosada pot entelar la lent (com a màxim 1 vegada per nit)
 
-<h4 align="center"><strong>05 — Aparença</strong></h4>
+<h4><strong>05 — Aparença</strong></h4>
 
 Aparença moderna i professional, amb els components del
 Material 3 Expressive: tema Sistema / Clar / Fosc, Negre OLED, colors del fons
 (Material You), cantonades arrodonides i targetes en els modes Translúcid, Desenfocament i Opac.
 Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Grotesk) i **Dislèxia** (OpenDyslexic, amb més espai entre lletres i línies). A Aparença, l'**Aspecte de la targeta** pot ser Translúcid, Desenfocament o Opac.
 
-<h4 align="center"><strong>06 — Privacitat</strong></h4>
+<h4><strong>06 — Privacitat</strong></h4>
 
 - **Sense comptes, sense anuncis, sense analítica, sense seguiment.**
 - La ubicació només serveix per calcular el cel i obtenir el nom del lloc.
@@ -112,7 +112,7 @@ Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Gr
   - [CARTO](https://carto.com) — rajoles del mapa (dades © OpenStreetMap, ODbL)
   - [GitHub](https://github.com/aetheria-by/aetheria/releases) — comprovació d'actualitzacions (es pot desactivar)
 
-<h4 align="center"><strong>07 — Instal·lació</strong></h4>
+<h4><strong>07 — Instal·lació</strong></h4>
 
 1. Obre la **[llista de versions](https://github.com/aetheria-by/aetheria/releases)** al mòbil, tria la versió i baixa el fitxer `app-release.apk`.
 2. Obre el fitxer baixat. Si l'Android et pregunta, permet que el navegador o el gestor de fitxers **instal·li aplicacions desconegudes**.
@@ -127,7 +127,7 @@ confirmar la instal·lació. Es pot desactivar la comprovació o fer-la manualme
 de GitHub. La instal·lació per sobre només funciona si l'APK nou té la mateixa signatura
 que l'instal·lat.
 
-<h4 align="center"><strong>08 — Compilació</strong></h4>
+<h4><strong>08 — Compilació</strong></h4>
 
 Cal un **JDK 17 o més recent**. La resta (Gradle, Android Gradle Plugin,
 biblioteques i la plataforma de l'Android SDK) es baixa automàticament a la primera compilació.
@@ -189,11 +189,11 @@ desenfocament del fons.
 
 </details>
 
-<h4 align="center"><strong>09 — Informa d'un error</strong></h4>
+<h4><strong>09 — Informa d'un error</strong></h4>
 
 Obre un [issue en aquest repositori](https://github.com/aetheria-by/aetheria/issues).
 
-<h4 align="center"><strong>10 — Crèdits</strong></h4>
+<h4><strong>10 — Crèdits</strong></h4>
 
 - Dades i qualitat de l'aire per **[Open-Meteo.com](https://open-meteo.com)**, llicència
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), amb Copernicus CAMS.
@@ -208,7 +208,7 @@ Obre un [issue en aquest repositori](https://github.com/aetheria-by/aetheria/iss
 - Desenfocament del fons: **[backdrop](https://github.com/Kyant0/backdrop)** de Kyant0
   (Apache-2.0).
 
-<h4 align="center"><strong>11 — Llicència</strong></h4>
+<h4><strong>11 — Llicència</strong></h4>
 
 El codi d'Aetheria és cent per cent dels autors d'Aetheria, reescrit des de zero. El
 text complet de la llicència és al fitxer `LICENSE` a l'arrel.
