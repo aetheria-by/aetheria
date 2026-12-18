@@ -1,21 +1,15 @@
-**Idiomes:**
+![Ondas gravitacionais](https://raw.githubusercontent.com/aetheria-by/aetheria-by/main/capa-ondas.png)
 
-| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
-|:---:|:---:|:---:|:---:|:---:|
+<h3 align="center">AETHERIA</h3>
 
-# Aetheria
+<p align="center">**Aetheria** és una aplicació d'astronomia per a Android, centrada en la nit: la part superior de la pantalla és el cel — observació, Lluna, Via Làctia, planetes, meteors, aurora, eclipsis i satèl·lits — amb les dades de suport per a observar. Sense comptes, sense anuncis, sense seguiment, sense Google Play Services.</p>
 
-> **Aetheria** és una aplicació d'astronomia per a Android, centrada en la nit: la
-> part superior de la pantalla és el cel — observació, Lluna, Via Làctia,
-> planetes, meteors, aurora, eclipsis i satèl·lits — amb les dades de suport per a observar. Sense comptes, sense anuncis, sense seguiment, sense Google Play Services.
+<p align="center"><a href="https://github.com/aetheria-by/aetheria/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/aetheria-by/aetheria?style=for-the-badge&label=versi%C3%B3&color=1a0000&labelColor=000000"></a> <a href="https://aetheria-by.github.io/aetheria-site/"><img alt="Site" src="https://img.shields.io/badge/web-aetheria-1a0000?style=for-the-badge&labelColor=000000"></a></p>
 
-El codi de l'aplicació és cent per cent nostre: reescrit des de zero pels autors d'Aetheria.
+<p align="center"><a href="README.md"><img alt="🇧🇷 Português" src="https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7_Portugu%C3%AAs-009739?style=for-the-badge"></a> <a href="README.it.md"><img alt="🇮🇹 Italiano" src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B9_Italiano-CE2B37?style=for-the-badge"></a> <a href="README.ru.md"><img alt="🇷🇺 Русский" src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=for-the-badge"></a> <a href="README.en.md"><img alt="🇬🇧 English" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-012169?style=for-the-badge"></a> <a href="README.ca.md"><img alt="🇪🇸 Català" src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Catal%C3%A0-C60B1E?style=for-the-badge"></a></p>
 
-Versió actual: **13.8.125** · Paquet `dev.aetheria` · Android 7.0+
-
-**Baixa:** [llista de versions](https://github.com/aetheria-by/aetheria/releases) — tria la versió i baixa l'APK.
-
-## L'aplicació
+---
+<h4 align="center">01 — L'aplicació</h4>
 
 La pantalla inicial reuneix l'essencial dels dos costats del cel, en 6 seccions:
 
@@ -36,7 +30,7 @@ d'objectes, simulador de camp de visió, diari d'observació i les targetes de s
 l'observació (nuvolositat, visibilitat, qualitat de l'aire, índex UV, sensació
 tèrmica, confort tèrmic, seeing i núvols de la nit).
 
-## Funcionalitats
+<h4 align="center">02 — Funcionalitats</h4>
 
 El codi de cada funcionalitat d'astronomia, en un zip propi, és a
 [Funcionalitats d'Aetheria — codis](https://github.com/aetheria-by/aetheria-by/blob/main/FUNCOES.md).
@@ -77,35 +71,33 @@ El codi de cada funcionalitat d'astronomia, en un zip propi, és a
 
 **Total: 33 funcionalitats.**
 
-## Ginys
+<h4 align="center">03 — Ginys</h4>
 
 Set ginys astronòmics a la pantalla inicial: observació d'estrelles, Lluna, Via Làctia,
 arc del Sol, planetes, ISS i satèl·lits, i Umbral & Lume (Sol/Lluna). Un toc en un giny
 obre la secció corresponent a l'app.
 
-## Alertes i notificacions
+<h4 align="center">04 — Alertes i notificacions</h4>
 
 Tot opcional, a **Configuració → Alertes i notificacions**. Cada alerta té la seva
 pantalla, amb configuració, explicació del funcionament i botó de prova.
 
-| Alerta | Què fa |
-|---|---|
-| **ISS** | Avisa quan un pas visible de la ISS, de Tiangong o de Hubble comença dins la pròxima hora |
-| **Pluja de meteors** | Avisa el dia del pic d'una pluja de meteors |
-| **Eclipsi** | Avisa la vigília i el dia d'un eclipsi visible des del Brasil |
-| **Aurora** | Vigila quan el Kp arriba al llindar de la teva latitud |
-| **Via Làctia** | Avisa quan hi ha finestra de la Via Làctia aquesta nit |
-| **Observació d'estrelles** | Avisa quan la nit arriba a la puntuació d'observació que has triat |
-| **Rosada** | Avisa quan la rosada pot entelar la lent (com a màxim 1 vegada per nit) |
+- **ISS** — Avisa quan un pas visible de la ISS, de Tiangong o de Hubble comença dins la pròxima hora
+- **Pluja de meteors** — Avisa el dia del pic d'una pluja de meteors
+- **Eclipsi** — Avisa la vigília i el dia d'un eclipsi visible des del Brasil
+- **Aurora** — Vigila quan el Kp arriba al llindar de la teva latitud
+- **Via Làctia** — Avisa quan hi ha finestra de la Via Làctia aquesta nit
+- **Observació d'estrelles** — Avisa quan la nit arriba a la puntuació d'observació que has triat
+- **Rosada** — Avisa quan la rosada pot entelar la lent (com a màxim 1 vegada per nit)
 
-## Aparença
+<h4 align="center">05 — Aparença</h4>
 
 Aparença moderna i professional, amb els components del
 Material 3 Expressive: tema Sistema / Clar / Fosc, Negre OLED, colors del fons
 (Material You), cantonades arrodonides i targetes en els modes Translúcid, Desenfocament i Opac.
 Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Grotesk) i **Dislèxia** (OpenDyslexic, amb més espai entre lletres i línies). A Aparença, l'**Aspecte de la targeta** pot ser Translúcid, Desenfocament o Opac.
 
-## Privacitat
+<h4 align="center">06 — Privacitat</h4>
 
 - **Sense comptes, sense anuncis, sense analítica, sense seguiment.**
 - La ubicació només serveix per calcular el cel i obtenir el nom del lloc.
@@ -120,7 +112,7 @@ Tres tipus de lletra: **Per defecte** (Google Sans Flex), **Espacial** (Space Gr
   - [CARTO](https://carto.com) — rajoles del mapa (dades © OpenStreetMap, ODbL)
   - [GitHub](https://github.com/aetheria-by/aetheria/releases) — comprovació d'actualitzacions (es pot desactivar)
 
-## Instal·lació
+<h4 align="center">07 — Instal·lació</h4>
 
 1. Obre la **[llista de versions](https://github.com/aetheria-by/aetheria/releases)** al mòbil, tria la versió i baixa el fitxer `app-release.apk`.
 2. Obre el fitxer baixat. Si l'Android et pregunta, permet que el navegador o el gestor de fitxers **instal·li aplicacions desconegudes**.
@@ -135,7 +127,7 @@ confirmar la instal·lació. Es pot desactivar la comprovació o fer-la manualme
 de GitHub. La instal·lació per sobre només funciona si l'APK nou té la mateixa signatura
 que l'instal·lat.
 
-## Compilació
+<h4 align="center">08 — Compilació</h4>
 
 Cal un **JDK 17 o més recent**. La resta (Gradle, Android Gradle Plugin,
 biblioteques i la plataforma de l'Android SDK) es baixa automàticament a la primera compilació.
@@ -197,11 +189,11 @@ desenfocament del fons.
 
 </details>
 
-## Informa d'un error
+<h4 align="center">09 — Informa d'un error</h4>
 
 Obre un [issue en aquest repositori](https://github.com/aetheria-by/aetheria/issues).
 
-## Crèdits
+<h4 align="center">10 — Crèdits</h4>
 
 - Dades i qualitat de l'aire per **[Open-Meteo.com](https://open-meteo.com)**, llicència
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), amb Copernicus CAMS.
@@ -216,7 +208,7 @@ Obre un [issue en aquest repositori](https://github.com/aetheria-by/aetheria/iss
 - Desenfocament del fons: **[backdrop](https://github.com/Kyant0/backdrop)** de Kyant0
   (Apache-2.0).
 
-## Llicència
+<h4 align="center">11 — Llicència</h4>
 
 El codi d'Aetheria és cent per cent dels autors d'Aetheria, reescrit des de zero. El
 text complet de la llicència és al fitxer `LICENSE` a l'arrel.
