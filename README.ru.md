@@ -2,7 +2,7 @@
 
 <h3 align="center"><strong>AETHERIA</strong></h3>
 
-<p align="center">**Aetheria** — приложение для астрономии на Android, сосредоточенное на ночи: вверху экрана — небо: наблюдения, Луна, Млечный Путь, планеты, метеоры, полярное сияние, затмения и спутники, с данными в помощь наблюдениям. Без учётных записей, без рекламы, без отслеживания, без Google Play Services.</p>
+<p align="center"><strong>Aetheria</strong> — приложение для астрономии на Android, сосредоточенное на ночи: вверху экрана — небо: наблюдения, Луна, Млечный Путь, планеты, метеоры, полярное сияние, затмения и спутники, с данными в помощь наблюдениям. Без учётных записей, без рекламы, без отслеживания, без Google Play Services.</p>
 
 <p align="center"><a href="https://github.com/aetheria-by/aetheria/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/aetheria-by/aetheria?style=for-the-badge&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=1a0000&labelColor=000000"></a> <a href="https://aetheria-by.github.io/aetheria-site/"><img alt="Site" src="https://img.shields.io/badge/%D1%81%D0%B0%D0%B9%D1%82-aetheria-1a0000?style=for-the-badge&labelColor=000000"></a></p>
 
