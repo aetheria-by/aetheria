@@ -183,7 +183,7 @@ app/src/main/java/dev/aetheria/
 └── widget/     Jetpack Glance widgets, background updates, widget art
 ```
 
-Built with Kotlin, Jetpack Compose, Material 3 Expressive, Jetpack Glance and
+Built with Kotlin, Jetpack Compose, own interface, Jetpack Glance and
 WorkManager. The other libraries are
 [material-color-utilities](https://github.com/jordond/MaterialKolor) for the
 colour schemes and [Kyant0/backdrop](https://github.com/Kyant0/backdrop) for
