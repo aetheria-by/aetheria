@@ -1,6 +1,6 @@
 ![Ondas gravitacionais](https://raw.githubusercontent.com/aetheria-by/aetheria-by/main/capa-ondas.png)
 
-<h3 align="center">AETHERIA</h3>
+<h3 align="center"><strong>AETHERIA</strong></h3>
 
 <p align="center">**Aetheria** é um aplicativo de astronomia para Android, centrado na noite: o topo da tela é o céu — observação, Lua, Via Láctea, planetas, meteoros, aurora, eclipses e satélites — com os dados de apoio para observar. Sem contas, sem anúncios, sem rastreamento, sem Google Play Services.</p>
 
@@ -9,7 +9,7 @@
 <p align="center"><a href="README.md"><img alt="🇧🇷 Português" src="https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7_Portugu%C3%AAs-009739?style=for-the-badge"></a> <a href="README.it.md"><img alt="🇮🇹 Italiano" src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B9_Italiano-CE2B37?style=for-the-badge"></a> <a href="README.ru.md"><img alt="🇷🇺 Русский" src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=for-the-badge"></a> <a href="README.en.md"><img alt="🇬🇧 English" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-012169?style=for-the-badge"></a> <a href="README.ca.md"><img alt="🇪🇸 Català" src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Catal%C3%A0-C60B1E?style=for-the-badge"></a></p>
 
 ---
-<h4 align="center">01 — O aplicativo</h4>
+<h4 align="center"><strong>01 — O aplicativo</strong></h4>
 
 A tela inicial reúne o essencial dos dois lados do céu, em 6 seções:
 
@@ -30,7 +30,7 @@ objetos, simulador de campo de visão, diário de observação e os cartões de 
 à observação (nebulosidade, visibilidade, qualidade do ar, índice UV,
 sensação térmica, conforto térmico, seeing e nuvens da noite).
 
-<h4 align="center">02 — Funções de astronomia</h4>
+<h4 align="center"><strong>02 — Funções de astronomia</strong></h4>
 
 - **Noite astronômica** — primeira e última luz calculadas pela elevação do Sol (−18°), não por horários fixos
 - **Hora dourada e hora azul** — pela elevação do Sol
@@ -56,13 +56,13 @@ sensação térmica, conforto térmico, seeing e nuvens da noite).
 - **Alerta de orvalho** — avisa quando o orvalho pode embaçar a lente
 - **Modo noturno vermelho** — preserva a visão noturna
 
-<h4 align="center">03 — Widgets</h4>
+<h4 align="center"><strong>03 — Widgets</strong></h4>
 
 Sete widgets astronômicos na tela inicial: observação de estrelas, Lua, Via Láctea,
 arco do Sol, planetas, ISS e satélites, e Umbral & Lume (Sol/Lua). Um toque num widget
 abre a seção correspondente no app.
 
-<h4 align="center">04 — Alertas e notificações</h4>
+<h4 align="center"><strong>04 — Alertas e notificações</strong></h4>
 
 Tudo opcional, em **Configurações → Alertas e notificações**. Cada alerta tem uma tela
 própria, com configurações, explicação do funcionamento e botão de teste.
@@ -75,14 +75,14 @@ própria, com configurações, explicação do funcionamento e botão de teste.
 - **Observação de estrelas** — Avisa quando a noite atinge o escore de observação que você escolheu
 - **Orvalho** — Avisa quando o orvalho pode embaçar a lente (no máximo 1 vez por noite)
 
-<h4 align="center">05 — Aparência</h4>
+<h4 align="center"><strong>05 — Aparência</strong></h4>
 
 Aparência moderna e profissional, com os componentes do
 Material 3 Expressive: tema Sistema / Claro / Escuro, Preto OLED, cores do plano
 de fundo (Material You), cantos arredondados e cartões nos modos Translúcido, Desfoque e Opaco.
 Três fontes: **Padrão** (Google Sans Flex), **Espacial** (Space Grotesk) e **Dislexia** (OpenDyslexic, com maior espaçamento entre letras e linhas).
 
-<h4 align="center">06 — Privacidade</h4>
+<h4 align="center"><strong>06 — Privacidade</strong></h4>
 
 - **Sem contas, sem anúncios, sem análise, sem rastreamento.**
 - A localização serve apenas para calcular o céu e obter o nome do lugar.
@@ -95,7 +95,7 @@ Três fontes: **Padrão** (Google Sans Flex), **Espacial** (Space Grotesk) e **D
   - [RainViewer](https://www.rainviewer.com) — radar no mapa
   - [GitHub](https://github.com/aetheria-by/aetheria/releases) — verificação de atualizações (pode ser desligada)
 
-<h4 align="center">07 — Instalar</h4>
+<h4 align="center"><strong>07 — Instalar</strong></h4>
 
 1. Abra a [lista de releases](https://github.com/aetheria-by/aetheria/releases) no celular, escolha a versão e baixe o arquivo `aetheria-<versão>.apk`.
 2. Abra o arquivo baixado. Se o Android perguntar, permita que o navegador ou o gerenciador de arquivos **instale apps desconhecidos**.
@@ -110,7 +110,7 @@ confirmar a instalação. É possível desligar a verificação ou fazê-la manu
 do GitHub. A instalação por cima só funciona se o APK novo tiver a mesma assinatura
 do instalado.
 
-<h4 align="center">08 — Compilar</h4>
+<h4 align="center"><strong>08 — Compilar</strong></h4>
 
 Precisa de um **JDK 17 ou mais recente**. O resto (Gradle, Android Gradle Plugin,
 bibliotecas e a plataforma do Android SDK) é baixado automaticamente na primeira build.
@@ -175,11 +175,11 @@ de fundo.
 
 </details>
 
-<h4 align="center">09 — Informar um bug</h4>
+<h4 align="center"><strong>09 — Informar um bug</strong></h4>
 
 Abra um [issue neste repositório](https://github.com/aetheria-by/aetheria/issues).
 
-<h4 align="center">10 — Envie-me um café</h4>
+<h4 align="center"><strong>10 — Envie-me um café</strong></h4>
 
 <p align="center"><img src="coffee.png" alt="Envie-me um café" width="120"></p>
 
@@ -189,7 +189,7 @@ Se o Aetheria te ajuda, podes apoiar o desenvolvimento com uma doação em cript
 - **Bitcoin (BTC):** `bc1qgjh0hn90pr96gxeujve879s03x4xj253wpx0gw`
 - **Ethereum / EVM (ETH):** `0x81B9771802c51FB95DD0796048791e30337Ab059`
 
-<h4 align="center">11 — Créditos</h4>
+<h4 align="center"><strong>11 — Créditos</strong></h4>
 
 - Dados e qualidade do ar por **[Open-Meteo.com](https://open-meteo.com)**, licença
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
@@ -202,7 +202,7 @@ Se o Aetheria te ajuda, podes apoiar o desenvolvimento com uma doação em cript
 - Desfoque de fundo: **[Kyant0/backdrop](https://github.com/Kyant0/backdrop)**
   (Apache License 2.0).
 
-<h4 align="center">12 — Licença</h4>
+<h4 align="center"><strong>12 — Licença</strong></h4>
 
 Todo o código deste app é licenciado sob a Licença Aetheria de Uso Não Comercial — ver o arquivo [LICENSE](LICENSE). É permitido tomar, ler, copiar, estudar, ensinar, modificar e publicar de novo, para uso profissional, científico, académico ou de curiosidade; a comercialização é proibida. Em geral, a Aetheria não exige crédito — só quando quem usa é uma empresa, para fins não comerciais (gratuitos). Os dados e os conteúdos de terceiros usados pelo app (mapas, catálogos) mantêm os créditos e as licenças deles — ver Créditos, acima, e o arquivo `NOTICE`.
 
