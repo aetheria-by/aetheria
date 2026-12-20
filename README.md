@@ -40,17 +40,17 @@ sensação térmica, conforto térmico, seeing e nuvens da noite).
 - **Aurora e atividade solar** — índice Kp em tempo real e para os próximos 3 dias (NOAA SWPC)
 - **Eclipses** — 24 eventos 2026–2030 (Espenak/NASA), com visibilidade no Brasil
 - **Apontador do céu** — guiado: o melhor alvo visível agora lidera, com a instrução direta ("Aponta o celular para NNO 329°, 88° acima do horizonte") e uma seta ao vivo que indica para onde virar e quanto subir ou descer; por baixo fica a lista do que está na direção para onde o celular aponta (planetas, Lua, núcleo da Via Láctea, objetos de Messier e constelações), com direção, altura, melhor hora para foto, equipamento necessário e dicas de foto
-- **Mapa do céu completo** — carta celeste desenhada e ao vivo, só linhas finas a ligar as estrelas e rótulos, sem figuras nem foto de fundo; estrelas, constelações, objetos de Messier, planetas, Lua e núcleo da Via Láctea, com −1 h / agora / +1 h
+- **Mapa do céu completo** — carta celeste desenhada e ao vivo, só linhas finas ligando as estrelas e rótulos, sem figuras nem foto de fundo; estrelas, constelações, objetos de Messier, planetas, Lua e núcleo da Via Láctea, com −1 h / agora / +1 h
 - **Calendário de eventos astronômicos** — eclipses, chuvas de meteoros, oposições e conjunções de planetas, elongações de Mercúrio e Vênus e passagens da ISS num só lugar, com lembretes
 - **Cometas brilhantes** — quando há um cometa visível, onde está, magnitude e melhor hora (elementos orbitais do JPL Small-Body Database)
 - **Catálogo Messier completo** — os 110 objetos com busca e filtro por tipo (nebulosa, aglomerado, galáxia), magnitude, tamanho, constelação e melhor época; tocar num objeto leva ao apontador guiado dele
 - **Busca de objetos** — pesquisar qualquer estrela, planeta, objeto Messier ou constelação e ir direto para ele, no apontador guiado ou na carta do céu
-- **Simulador de campo de visão** — distância focal e abertura do telescópio e sensor da câmera, para ver o enquadramento de cada alvo e planear a foto
+- **Simulador de campo de visão** — distância focal e abertura do telescópio e sensor da câmera, para ver o enquadramento de cada alvo e planejar a foto
 - **ISS ao vivo no mapa** — posição da estação em tempo real no mapa, com a trajetória, a linha dia/noite e as próximas passagens
-- **Nuvens hora a hora da noite** — gráfico da nebulosidade ao longo da noite astronômica, para planear a saída
-- **Nascer e pôr da Lua** — horas do nascer e do pôr da Lua e a percentagem iluminada, junto ao calendário lunar
-- **Diário de observação** — registar o que se viu, com data, lugar e notas, guardado só no aparelho, sem conta nem nuvem
-- **Seeing** — estabilidade do ar para astrofotografia esta noite, a partir de nebulosidade, vento e humidade
+- **Nuvens hora a hora da noite** — gráfico da nebulosidade ao longo da noite astronômica, para planejar a saída
+- **Nascer e pôr da Lua** — horas do nascer e do pôr da Lua e a porcentagem iluminada, junto ao calendário lunar
+- **Diário de observação** — registrar o que se viu, com data, lugar e notas, guardado só no aparelho, sem conta nem nuvem
+- **Seeing** — estabilidade do ar para astrofotografia esta noite, a partir de nebulosidade, vento e umidade
 - **Passagens de satélites** — ISS, Tiangong e Hubble, com hora, direção e elevação (TLEs do CelesTrak)
 - **Planejador de foto** — melhor noite e hora nos próximos 30 dias para Via Láctea, Lua ou planeta
 - **Alerta de orvalho** — avisa quando o orvalho pode embaçar a lente
