@@ -1,0 +1,11 @@
+New in 13.8.1:
+- Local sky memory, on the device anerly, wi the history o seein, Milky Way an dew for that place
+- Licht blackoot mode, extreme reid, nae white or blue licht, nae non-astronomical notifications, brichtness at minimum
+- Whit ye winna see, honest sayin whit winna be possible tae see the day an why
+- Amaist record in the diary: it wis amaist thare, but it cloodit ower; it appeared for 3 minutes an vanished; anerly oot the corner o the ee
+- Pynter wi stop an breathe, 15–20 seconds o amaist black screen wi anerly name an altitude
+- Invertit calendar, shawin the warst nichts o the month
+- Export the diary tae a local file, wi texts, audio an photos, an import it back, wi nae cloud an nae accoont
+- Total darkness windae o the nicht, wi countdown
+- Nicht list, wi targets chosen afore gaun oot an ticked aff whan found
+- Ee adaptation timer, 20–30 minutes on a reid screen
