@@ -7,9 +7,10 @@
     <meta name="description" content="Aetheria — aplicativo Android de astronomia: carta do céu, órbitas, catálogo Messier, diário de observação e AstroCalc. Sem conta, sem anúncios; tudo fica no aparelho." />
     <link rel="icon" href="data:," />
     <link rel="alternate" hreflang="pt" href="index.html" />
-    <link rel="alternate" hreflang="en" href="index.en.html" />
     <link rel="alternate" hreflang="it" href="index.it.html" />
     <link rel="alternate" hreflang="ru" href="index.ru.html" />
+    <link rel="alternate" hreflang="sco" href="index.sco.html" />
+    <link rel="alternate" hreflang="en" href="index.en.html" />
     <link rel="alternate" hreflang="ca" href="index.ca.html" />
     <title>Aetheria — astronomia no Android</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -540,6 +541,12 @@
         .split .ch{ opacity:1; transform:none; }
         .fade-item{ opacity:1; transform:none; }
       }
+
+      .langnav{ position:relative; z-index:5; display:flex; flex-wrap:wrap; gap:2px; justify-content:center; margin:36px auto 0; padding:0 16px; }
+      .langnav a{ font-size:13.5px; font-weight:500; color:var(--ink-dim); text-decoration:none; padding:8px 12px; border-radius:999px; white-space:nowrap; display:inline-flex; align-items:center; gap:7px; min-height:2.25rem; }
+      .langnav a:hover{ color:var(--ink); background:rgba(255,255,255,.08); }
+      .langnav a[aria-current="page"]{ color:var(--ink); background:rgba(255,255,255,.08); }
+      .langnav svg{ width:18px; height:11px; border-radius:2px; flex:none; }
     </style>
   </head>
   <body>
@@ -946,6 +953,8 @@
         </div>
       </section>
     </main>
+
+    <nav class="langnav" aria-label="Idiomas"><a href="index.html" aria-current="page">Português</a><a href="index.it.html">Italiano</a><a href="index.ru.html">Русский</a><a href="index.sco.html"><svg viewBox="0 0 60 36" aria-hidden="true"><rect width="60" height="36" fill="#0065BF"/><path d="M0 0 L60 36 M60 0 L0 36" stroke="#fff" stroke-width="7"/></svg>Scots</a><a href="index.en.html">English</a><a href="index.ca.html">Català</a></nav>
 
     <footer class="foot-end">AETHERIA · VERSÃO 13.8.124</footer>
 
